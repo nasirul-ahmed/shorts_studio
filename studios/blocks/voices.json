@@ -1,0 +1,32 @@
+{
+ "kai": {
+  "voice": "af_sky",
+  "pitch": 3,
+  "speed": 0.847624
+ },
+ "zuri": {
+  "voice": "af_heart",
+  "pitch": 4,
+  "speed": 0.80005
+ },
+ "milo": {
+  "voice": "am_puck",
+  "pitch": 5,
+  "speed": 0.762339
+ },
+ "nova": {
+  "voice": "af_nova",
+  "pitch": 2,
+  "speed": 0.872368
+ },
+ "old": {
+  "voice": "bm_george",
+  "pitch": -1,
+  "speed": 0.915376
+ },
+ "crowd": {
+  "voice": "af_jessica",
+  "pitch": 4,
+  "speed": 0.822909
+ }
+}

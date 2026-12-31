@@ -1,0 +1,31 @@
+{
+ "title": "Closing card",
+ "shots": [
+  {
+   "set": "cakeSet",
+   "dur": 5,
+   "camera": "hold",
+   "outro": true,
+   "cast": [
+    {
+     "who": "boy"
+    },
+    {
+     "who": "dragon"
+    }
+   ],
+   "props": [],
+   "fx": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Subscribe to our channel,"
+    },
+    {
+     "voice": "dragon",
+     "text": "for more videos!"
+    }
+   ]
+  }
+ ]
+}

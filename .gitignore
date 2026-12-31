@@ -1,0 +1,14 @@
+.env
+client_secrets.json
+venv/
+node_modules/
+models/
+state/
+channels/*/state/
+channels/*/runs/
+channels/*/ready_to_post/
+channels/*/needs_review/
+channels/*/recordings/
+__pycache__/
+*.zip
+channels/*/film_work/

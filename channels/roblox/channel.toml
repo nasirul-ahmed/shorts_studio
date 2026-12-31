@@ -1,0 +1,17 @@
+name     = "Wheres Kai Now"
+about    = "Funny stories told over the owner's own Roblox gameplay."
+studio   = "gameplay"
+recipe   = "noob_to_pro"             # or one_life
+topics   = ["ideas", "trends", "results"]
+
+make_at  = "18:00"
+publish  = "folder"
+approval = "ask"
+veto_hours = 3
+privacy  = "public"
+audience = "manual"                  # manual = uploads as private, you answer the kids question in YouTube Studio. auto = the studio answers
+category = "20"                      # Gaming
+region   = "IN"
+tags     = ["roblox", "roblox shorts", "gaming shorts", "funny gaming"]
+narrator = "am_puck"                 # other voices: am_adam, am_michael, af_bella, af_sky, bm_george
+game_sound = 0.0                     # 0 = mute the game (safest for music copyright), 0.2 = quiet

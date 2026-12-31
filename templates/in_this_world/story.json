@@ -1,0 +1,13 @@
+{
+ "shots": [
+  {"id": "X1", "dur": 3.5, "say": [
+    {"voice": "kai", "text": "In this world, your salary floats above your head.", "off_screen": true}
+  ]},
+  {"id": "X2", "dur": 3, "say": [
+    {"voice": "nova", "text": "Wait... yours says zero?"}
+  ]},
+  {"id": "X3", "dur": 3, "say": [
+    {"voice": "kai", "text": "It's my first day!"}
+  ]}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "shots": [
+  {
+   "id": "B1",
+   "dur": 3.5,
+   "say": [
+    {"voice": "kai", "text": "In this world, every lie makes you one metre taller.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "B2",
+   "dur": 2.5,
+   "say": [
+    {"voice": "kai", "text": "Milo forgot his homework.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "B3",
+   "dur": 3.5,
+   "say": [
+    {"voice": "milo", "text": "I did do it!"},
+    {"voice": "milo", "text": "My goldfish ate it!"}
+   ]
+  },
+  {
+   "id": "B4",
+   "dur": 3.5,
+   "say": [
+    {"voice": "nova", "text": "Milo... your head is touching the lights."}
+   ]
+  },
+  {
+   "id": "B5",
+   "dur": 3.5,
+   "say": [
+    {"voice": "kai", "text": "Three lies later, he didn't fit in the school.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "B6",
+   "dur": 3,
+   "say": [
+    {"voice": "milo", "text": "I'm fine! I like it up here!"}
+   ]
+  },
+  {
+   "id": "B7",
+   "dur": 4.5,
+   "say": [
+    {"voice": "milo", "text": "Okay! I forgot it."},
+    {"voice": "milo", "text": "I'm sorry."},
+    {"voice": "kai", "text": "He shrank right back.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "B8",
+   "dur": 5,
+   "say": [
+    {"voice": "kai", "text": "Then the principal said he never forgets anything...", "off_screen": true}
+   ]
+  }
+ ]
+}

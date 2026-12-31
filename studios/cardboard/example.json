@@ -1,0 +1,17 @@
+{
+ "title": "The Dragon's Silly Hiccups! 🐉",
+ "description": "Oh no, the little chocolate dragon can't stop hiccuping! His friends try everything until one kind idea works. A gentle cardboard stop-motion story about helping a friend, for children aged 3 to 7.\n\n#Shorts #KidsCartoon #StopMotion",
+ "tags": ["kids cartoon", "dragon cartoon", "hiccups", "stop motion for kids", "cardboard animation", "funny kids video", "chocolate dragon", "kindness for kids", "preschool story", "toddler cartoon", "kids shorts"],
+ "shots": [
+  {"set": "garden", "dur": 2.5, "camera": "push_in", "word": "HIC!", "fx": ["rays"], "cast": [{"who": "dragon", "do": "hiccup", "mood": "surprised", "enter": "pop_up"}], "say": [{"voice": "dragon", "text": "Hic! Oh no!"}]},
+  {"set": "garden", "dur": 3, "camera": "sway", "cast": [{"who": "boy", "do": "think", "mood": "puzzled", "look": "right", "enter": "run_in"}, {"who": "dragon", "do": "hiccup", "mood": "puzzled", "look": "left"}], "say": [{"voice": "boy", "text": "You have the hiccups! Let me help!"}]},
+  {"set": "beach", "dur": 3, "camera": "pull_out", "cast": [{"who": "boy", "do": "jump", "mood": "laughing"}, {"who": "dragon", "do": "jump", "mood": "happy"}], "say": [{"voice": "boy", "text": "Try jumping! One, two, three!"}]},
+  {"set": "beach", "dur": 2, "camera": "close_up", "focus": "dragon", "word": "HIC!", "fx": ["splash"], "cast": [{"who": "dragon", "do": "hiccup", "mood": "surprised"}], "say": []},
+  {"set": "snow", "dur": 3, "camera": "crane_down", "fx": ["snowfall"], "cast": [{"who": "boy", "do": "shiver", "mood": "surprised", "look": "right"}, {"who": "dragon", "do": "shiver", "mood": "puzzled"}], "props": [{"what": "snowman", "do": "still"}], "say": [{"voice": "narrator", "text": "They tried the snow. Brrr!"}]},
+  {"set": "space", "dur": 3, "camera": "push_in", "wipe": true, "word": "HIC!", "fx": ["sparkles"], "cast": [{"who": "boy", "do": "fly", "mood": "amazed"}, {"who": "dragon", "do": "fly", "mood": "surprised"}], "props": [{"what": "rocket", "do": "fly_up"}], "say": [{"voice": "narrator", "text": "They even tried the moon!"}]},
+  {"set": "meadow", "dur": 2.5, "camera": "hold", "cast": [{"who": "dragon", "do": "cry", "mood": "sad"}, {"who": "bunny", "do": "walk", "mood": "happy", "look": "left", "enter": "walk_in"}], "say": [{"voice": "bunny", "text": "I have an idea!"}]},
+  {"set": "meadow", "dur": 3, "camera": "push_in", "fx": ["hearts"], "cast": [{"who": "boy", "do": "cheer", "mood": "laughing"}, {"who": "dragon", "do": "laugh", "mood": "laughing"}, {"who": "bunny", "do": "cheer", "mood": "laughing"}], "say": [{"voice": "bunny", "text": "A big, happy group hug!"}]},
+  {"set": "meadow", "dur": 2.5, "camera": "close_up", "focus": "dragon", "cast": [{"who": "dragon", "do": "look_around", "mood": "amazed"}], "say": [{"voice": "dragon", "text": "My hiccups are gone!"}]},
+  {"set": "cakeSet", "dur": 2.5, "camera": "pull_out", "fx": ["confetti"], "cast": [{"who": "boy", "do": "wave", "mood": "laughing"}, {"who": "dragon", "do": "wave", "mood": "happy"}, {"who": "bunny", "do": "dance", "mood": "happy"}], "say": [{"voice": "boy", "text": "Hugs fix everything!"}]}
+ ]
+}

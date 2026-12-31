@@ -1,0 +1,75 @@
+{
+ "shots": [
+  {
+   "id": "C1",
+   "dur": 3.5,
+   "night": true,
+   "say": [
+    {"voice": "kai", "text": "In this world, you pick one door when you turn ten.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "C2",
+   "dur": 2.5,
+   "night": true,
+   "say": [
+    {"voice": "kai", "text": "You can never change it.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "C3",
+   "dur": 2,
+   "night": true,
+   "say": [
+    {"voice": "nova", "text": "Red makes you rich.", "speak": "Red, makes you rich."}
+   ]
+  },
+  {
+   "id": "C4",
+   "dur": 2,
+   "night": true,
+   "say": [
+    {"voice": "nova", "text": "Blue makes you famous."}
+   ]
+  },
+  {
+   "id": "C5",
+   "dur": 1.5,
+   "night": true,
+   "say": [
+    {"voice": "nova", "text": "Easy choice."}
+   ]
+  },
+  {
+   "id": "C6",
+   "dur": 3,
+   "night": true,
+   "say": [
+    {"voice": "zuri", "text": "Nobody picks the grey one, Kai!"}
+   ]
+  },
+  {
+   "id": "C7",
+   "dur": 4,
+   "night": true,
+   "say": [
+    {"voice": "kai", "text": "Then why is somebody knocking from inside?"}
+   ]
+  },
+  {
+   "id": "C8",
+   "dur": 3.5,
+   "night": true,
+   "say": [
+    {"voice": "kai", "text": "It was everyone we ever missed.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "C9",
+   "dur": 4.5,
+   "say": [
+    {"voice": "kai", "text": "The grey door leads home.", "off_screen": true}
+   ]
+  }
+ ]
+}

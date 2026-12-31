@@ -1,0 +1,19 @@
+# Days the writers may use as a topic in the week before.
+# "MM-DD" repeats every year. "YYYY-MM-DD" is for one year only: add next year's dates each December.
+day = [
+  { date = "01-01", name = "New Year", mood = "fresh starts and first tries" },
+  { date = "01-14", name = "Kite festival, Makar Sankranti and Pongal", mood = "flying kites and sharing sweets" },
+  { date = "02-14", name = "Kindness week", mood = "small kind surprises for friends" },
+  { date = "03-20", name = "First day of spring", mood = "things that grow slowly" },
+  { date = "04-22", name = "Earth Day", mood = "looking after nature" },
+  { date = "06-08", name = "World Oceans Day", mood = "friends under the sea" },
+  { date = "09-05", name = "Teachers' Day in India", mood = "learning from a friend" },
+  { date = "10-04", name = "World Space Week", mood = "a trip to the stars" },
+  { date = "11-14", name = "Children's Day in India", mood = "a day when children make the rules" },
+  { date = "12-25", name = "Christmas", mood = "making gifts by hand" },
+  { date = "2027-03-10", name = "Eid", mood = "sharing food and visiting friends" },
+  { date = "2027-03-22", name = "Holi", mood = "a day full of colours" },
+  { date = "2027-08-17", name = "Raksha Bandhan", mood = "brothers and sisters looking after each other" },
+  { date = "2027-09-12", name = "Onam", mood = "flower carpets and a big meal together" },
+  { date = "2027-10-29", name = "Diwali", mood = "little lights that beat the dark" },
+]

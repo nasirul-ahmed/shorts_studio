@@ -1,0 +1,12 @@
+{
+ "title": "I Only Had ONE Life Left 😭",
+ "description": "One jump, one life and absolutely no plan. Watch my very serious obstacle course attempt fall apart. Real gameplay, recorded by me.\n\n#Shorts #Obby #Gaming",
+ "tags": ["obby", "obstacle course", "funny gaming", "gaming shorts", "one life challenge", "fail", "parkour"],
+ "made_for_kids": true,
+ "audience_reason": "Bright, simple game and jokes that appeal strongly to children under 13",
+ "shots": [
+  {"at": 12, "dur": 2.5, "view": "full", "focus": "center", "effect": "punch", "word": "ONE LIFE!", "badge": "TRY 1", "say": [{"voice": "narrator", "text": "I have one life left. One!"}]},
+  {"at": 31, "dur": 3, "view": "full", "focus": "center", "effect": "zoom_in", "badge": "TRY 1", "say": [{"voice": "friend", "text": "Just don't look down."}, {"voice": "narrator", "text": "I looked down."}]},
+  {"at": 40, "dur": 2, "view": "framed", "focus": "center", "effect": "freeze", "word": "NOPE", "say": []}
+ ]
+}

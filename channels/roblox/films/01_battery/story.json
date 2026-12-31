@@ -1,0 +1,62 @@
+{
+ "shots": [
+  {
+   "id": "A1",
+   "dur": 3.5,
+   "say": [
+    {"voice": "kai", "text": "In this world, everyone has a battery over their head.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "A2",
+   "dur": 2.5,
+   "say": [
+    {"voice": "kai", "text": "Full battery, best life.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "A3",
+   "dur": 3,
+   "say": [
+    {"voice": "kai", "text": "Mine has been stuck at one percent since I was born.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "A4",
+   "dur": 3,
+   "say": [
+    {"voice": "crowd", "text": "Don't stand near him! He'll drain you!"}
+   ]
+  },
+  {
+   "id": "A5",
+   "dur": 4.5,
+   "say": [
+    {"voice": "kai", "text": "Then I saw an old man hit zero.", "off_screen": true},
+    {"voice": "kai", "text": "Everyone walked past.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "A6",
+   "dur": 4,
+   "say": [
+    {"voice": "kai", "text": "So I gave him my last one percent.", "off_screen": true}
+   ]
+  },
+  {
+   "id": "A7",
+   "dur": 3,
+   "say": [
+    {"voice": "old", "text": "Look up, kid."}
+   ]
+  },
+  {
+   "id": "A8",
+   "dur": 5,
+   "say": [
+    {"voice": "kai", "text": "One hundred?"},
+    {"voice": "kai", "text": "Giving it away was how you charge it!"}
+   ]
+  }
+ ]
+}

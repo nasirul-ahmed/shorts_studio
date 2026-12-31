@@ -1,0 +1,16 @@
+name     = "Cardboodles"
+about    = "Cardboard stop-motion adventures of a curious little boy and a tiny chocolate dragon."
+studio   = "cardboard"
+recipe   = "weekly_7_parts"          # or single_cartoon
+topics   = ["ideas", "trends", "results", "calendar"]
+
+make_at  = "15:00"                   # when the PC starts making the video
+publish  = "folder"                  # changed by: studio live / studio pause
+approval = "ask"                     # ask = waits for your tap, veto = posts after veto_hours unless rejected, auto = posts at once
+veto_hours = 3
+privacy  = "public"
+audience = "manual"                  # manual = uploads as private, you answer the kids question in YouTube Studio. auto = the studio answers
+category = "1"                       # Film & Animation
+region   = "IN"
+tags     = ["stop motion", "cardboard animation"]
+skip_words = ["kid", "kids"]          # tags and #hashtags with these words are never used
