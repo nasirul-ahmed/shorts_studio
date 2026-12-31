@@ -1,0 +1,468 @@
+{
+ "title": "The Party Under the Sea! 🫧",
+ "description": "Frog's birthday is at the bottom of the sea, but the balloon and the cake have other ideas. A bubbly story about a party that goes wrong and right. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "under the sea",
+  "birthday party",
+  "bubbles"
+ ],
+ "shots": [
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "BLUB!",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Welcome to my underwater birthday!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3.5,
+   "camera": "sway",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "do": "fly_up",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I brought a balloon! Oh. Bye, balloon."
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "The cake is getting soggy!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "frog",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "My party is floating away."
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "ACHOO!",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "sneeze",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Bubbles in my nose!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "WOW!",
+   "fx": [
+    "bubbles",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Do it again! A bubble show!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "crane_down",
+   "fx": [
+    "bubbles",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "spin",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Big ones, small ones, dancing ones!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3.5,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "do": "bounce",
+     "enter": "drop_in"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "A balloon! There's a party down there!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Can we come too?"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "bubbles",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "The lost balloon brought more friends!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "bubbles",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "eat_lollipop",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "eat_lollipop",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "And soggy cake is yummy!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "The Party Under the Sea! 🫧"
+}

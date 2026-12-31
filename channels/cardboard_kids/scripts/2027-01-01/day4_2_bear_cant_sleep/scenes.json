@@ -1,0 +1,400 @@
+{
+ "title": "Shh! Bear Can't Sleep! 🐻",
+ "description": "Bear is tired, but he just can't fall asleep. Everybody tries to help, loudly! A calm bedtime story. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "bedtime story",
+  "sleepy bear",
+  "calm cartoon"
+ ],
+ "shots": [
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "push_in",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "cry",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "I'm so tired. But I can't sleep."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "sway",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "idle",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I know! Let's dance until you're sleepy!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "hold",
+   "word": "BOOM!",
+   "fx": [
+    "snowfall",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "dance",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "Dance, Bear, dance!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "bear",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Now I'm even more awake!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "idle",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Listen to the sea. Shhh."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "hold",
+   "word": "SPLASH!",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "drop_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Hello, everybody!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "fly",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Let's count the stars. One. Two."
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Three. Four. Zzz."
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "laugh",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Oh! They fell asleep first!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "snowfall",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "walk",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "So Bear tucked everybody in."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "bear",
+   "word": "ZZZ",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Goodnight, my friends."
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Shh! Bear Can't Sleep! 🐻"
+}

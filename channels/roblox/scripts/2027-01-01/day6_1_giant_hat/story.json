@@ -1,0 +1,120 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In our town, it's always night.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We eat breakfast in the dark.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "My grandma says there was a sun once."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So I built the tallest ladder in the world.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The sky feels... like a blanket?"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I knocked.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Who's knocking on my hat?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "And then the sky came off.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Oh! Sorry! Is this your town?"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "So THAT'S what colour my house is!"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He visits every night now. At bedtime, he puts it back.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

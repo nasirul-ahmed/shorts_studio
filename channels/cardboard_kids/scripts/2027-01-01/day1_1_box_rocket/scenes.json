@@ -1,0 +1,436 @@
+{
+ "title": "How a Box Becomes a Rocket! 🚀",
+ "description": "The boy finds an empty box. The dragon sees a rocket. Where will they fly? A cardboard adventure about imagination. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "box to rocket",
+  "space story",
+  "imagination"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Look! A big, big box!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "sway",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "left",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Oh. It's empty."
+    },
+    {
+     "voice": "dragon",
+     "text": "No! It's a rocket!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "spin",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "You just have to believe it!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "hold",
+   "word": "WOW!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "grow",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "So they painted, and they glued."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "GO!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Three, two, one!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3.5,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "fly_up",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Up, up, up to the purple moon!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "wave",
+     "mood": "happy",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Hello! Did you bring any snacks?"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "eat_lollipop",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "dance",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Moon picnic!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "frog",
+   "fx": [],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Please don't go. It's quiet here."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "drop_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Then come home with us!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "pull_out",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "The best rocket ever was just a box!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "How a Box Becomes a Rocket! 🚀"
+}

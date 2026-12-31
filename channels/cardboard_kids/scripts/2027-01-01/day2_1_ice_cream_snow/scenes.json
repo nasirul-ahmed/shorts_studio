@@ -1,0 +1,438 @@
+{
+ "title": "Ice Cream Is Too Hot! 🍦",
+ "description": "A smiling ice cream is melting on the sunny beach. Quick, find somewhere cold! A funny story about helping. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "ice cream cartoon",
+  "beach",
+  "snow"
+ ],
+ "shots": [
+  {
+   "set": "beach",
+   "dur": 4.0,
+   "camera": "push_in",
+   "word": "OH NO!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Help! My ice cream is getting too hot!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "shiver",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Quick! We need somewhere cold!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "They tried the sea."
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "word": "BLUB!",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Too wet!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [
+    "candy_fountain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Try my warm chocolate river!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Warm? No, thank you!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "crane_down",
+   "word": "BRRR!",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "shiver",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "shiver",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Snow! Snow! Snow!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "snowfall",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "spin",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Look! It's happy now!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "snowfall",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "pop_up"
+    },
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "And it found a friend!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "still",
+     "enter": "none"
+    },
+    {
+     "what": "ice_cream",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "So... I can't eat it?"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    },
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Have a lollipop instead!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Ice Cream Is Too Hot! 🍦"
+}

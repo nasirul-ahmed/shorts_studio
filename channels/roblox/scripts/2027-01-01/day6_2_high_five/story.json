@@ -1,0 +1,119 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "High five!"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He left me hanging. So I waited.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "It's been six hours."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On day two, a bird moved in.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "We believe in you, hand boy!"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On day three, my arm started to shake.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Milo! Where have you BEEN?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I was waiting for him to come and play."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He ran the whole way.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It was the best high five in history.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Low five?"
+    }
+   ]
+  }
+ ]
+}

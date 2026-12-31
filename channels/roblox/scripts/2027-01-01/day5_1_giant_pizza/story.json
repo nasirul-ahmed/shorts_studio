@@ -1,0 +1,118 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "One pizza, please. Size... giant!"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He should have read the small print.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "SPLAT.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "My car is a topping!"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Worth it."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then the doorbell rang. The door was the sky.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Hello? Did you get my dinner?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I think we got each other's!"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He looked so hungry. So we did the only fair thing.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Sharing makes it taste bigger!"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Next time, I'll order drinks."
+    }
+   ]
+  }
+ ]
+}

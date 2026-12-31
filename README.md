@@ -137,7 +137,7 @@ When both channels have made a video you're happy with:
 - Cardboard starts at 15:00 and Roblox at 18:00. Change `make_at` in each `channel.toml`, then run the command again.
 - The PC must be on (or asleep and plugged in) and you must be signed in to Windows. A missed video is made when the PC is next on.
 - If the first film is still running, the second waits.
-- Telegram buttons are checked every 5 minutes.
+- Telegram buttons and commands are checked every minute.
 
 Stop everything with `.\studio schedule off`. Stop posting for one channel with `.\studio pause roblox`.
 
@@ -175,6 +175,7 @@ Every new video lands in its own channel's folder by itself. Rejected or faulty 
 - **You uploaded one by hand?** `.\studio posted roblox "channels\roblox\ready_to_post\<folder>" <YouTube link>`
 - **Get a finished video in Telegram with the buttons** (for videos made by hand): `.\studio approve roblox "channels\roblox\ready_to_post\<folder>"`
 - **Send all waiting videos to Telegram at once:** double-click `telegram_now.bat`. It checks for your taps every 30 seconds until all are answered.
+- **Ask from your phone:** send the bot `/pending`, `/send`, `/uploaded`, `/review` or `/help`. It answers within about a minute while the PC is on and you're signed in. `/send` gives you the videos with the buttons; nothing is uploaded until you tap **Post now**.
 - **Let Claude Code do it:** open this folder in `cmd`, type `claude`, and ask in plain words. It reads `CLAUDE.md` for the rules.
 - **Only check Telegram answers, without making daily videos:** `.\studio schedule approvals`
 

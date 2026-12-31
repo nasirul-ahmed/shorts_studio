@@ -1,0 +1,440 @@
+{
+ "title": "Wait! Elephant Isn't Ready! 🎉",
+ "description": "It's the New Year party, but Elephant is always late. Will his friends start without him? A story about waiting for a friend. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "new year",
+  "countdown",
+  "elephant cartoon"
+ ],
+ "shots": [
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "It's New Year! Start the countdown!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "hold",
+   "word": "3!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Three! Two!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "bunny",
+   "word": "STOP!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "Wait! Where is Elephant?"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "walk",
+     "mood": "puzzled",
+     "enter": "walk_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "I'm coming! I'm just slow!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "But I want the cake now!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "A party isn't a party without everyone."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "shiver",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "We came to get you!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "You stopped the party for me?"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "wipe": true,
+   "camera": "pull_out",
+   "word": "YAY!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Three! Two! One!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 4.5,
+   "camera": "hold",
+   "fx": [
+    "sparkles",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "My gift was heavy. It's a clock for me!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Happy New Year, right on time!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Wait! Elephant Isn't Ready! 🎉"
+}

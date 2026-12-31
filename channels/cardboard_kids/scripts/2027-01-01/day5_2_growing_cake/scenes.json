@@ -1,0 +1,435 @@
+{
+ "title": "Stop! The Cake Won't Stop Growing! 🎂",
+ "description": "The dragon adds one more sprinkle, and the cake gets bigger and bigger. Who can help? A silly story about sharing. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "giant cake",
+  "baking",
+  "sharing"
+ ],
+ "shots": [
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "My cake needs one more sprinkle!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "hold",
+   "word": "GROW!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "grow",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Dragon! What did you do?"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Maybe... ten more sprinkles."
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 4.0,
+   "camera": "pull_out",
+   "word": "BIGGER!",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "grow",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "It grew, and it grew, and it grew!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3.5,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "It's too big! We can't stop it!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.5,
+   "camera": "sway",
+   "word": "IDEA!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "We can't stop it. But we can eat it!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Bear! Are you hungry?"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Come quickly! And bring a spoon!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3.5,
+   "camera": "push_in",
+   "word": "YUM!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Everybody had a slice. And another one!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "It's just my size again!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "confetti",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Cake is better when it's shared!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Stop! The Cake Won't Stop Growing! 🎂"
+}

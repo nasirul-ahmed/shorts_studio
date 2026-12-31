@@ -1,0 +1,119 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Milo got the smallest part in the school play.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "There are no small trees."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He practised for a month.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "He told the teacher he drinks through his feet."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On the big night, everything went wrong.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "The castle's falling!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Everybody ran. But a tree doesn't run.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I. Am. A TREE!"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The whole room stood up.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "You can stop now, Milo."
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Shh. I have a nest."
+    }
+   ]
+  }
+ ]
+}

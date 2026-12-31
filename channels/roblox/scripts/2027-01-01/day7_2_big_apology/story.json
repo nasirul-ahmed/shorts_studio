@@ -1,0 +1,107 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I have done something terrible."
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He had cards. And a slideshow.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "In conclusion, I am sorry."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Milo... for what?"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "On Tuesday, I waved at you. But you weren't waving at me."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He'd been awake for four nights.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I didn't even notice."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "So... I'm free?"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "But I never said sorry for eating your last chip."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Milo sat down. \"Which chip?\"",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

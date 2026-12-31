@@ -1,0 +1,108 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Behold! I am invisible!"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He was not invisible.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Oh no! Where did Milo go?"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He was so happy, nobody could tell him.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Look, a floating sandwich!"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "All week, we bumped into him on purpose.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Being invisible is a bit lonely."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We could always see you, Milo."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "You all pretended? For ME?"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then somebody else laughed. And there was nobody there.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

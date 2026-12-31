@@ -1,0 +1,374 @@
+{
+ "title": "Bunny Only Dances When Nobody Looks 🐰",
+ "description": "Bunny is the best dancer in the meadow, but she is too shy to show anyone. A gentle story about being brave. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "shy bunny",
+  "dancing",
+  "be brave"
+ ],
+ "shots": [
+  {
+   "set": "meadow",
+   "dur": 4.0,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Bunny is the best dancer in the meadow."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "hold",
+   "word": "FREEZE!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "amazed",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Bunny! Were you dancing?"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "bunny",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "idle",
+     "mood": "sad",
+     "look": "down",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "No! I was... swatting a bee."
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 4.0,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "dance",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "It's the big dance party! Where is Bunny?"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "wipe": true,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "What if everybody laughs at me?"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "walk",
+     "mood": "happy",
+     "enter": "walk_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I'm shy too. I dance very badly. Look!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "OOPS!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "spin",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "You're so wobbly!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "And it was still fun!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "walk",
+     "mood": "puzzled",
+     "enter": "walk_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "Okay. But hold my paw."
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "WOW!",
+   "fx": [
+    "rays",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Go, Bunny! Go!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "bunny",
+   "fx": [
+    "hearts",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "bunny",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "They're not laughing. They're dancing with me!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Bunny Only Dances When Nobody Looks 🐰"
+}

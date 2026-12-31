@@ -1,0 +1,110 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I threw a coin in the wishing well. It threw it back.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "There's a note on it."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It said, \"Three hundred years. Everyone wants something. Nobody says hi.\"",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Oh. Um... hi."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The water did a little dance.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So I came back every day. I told it jokes.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Are you talking to a hole?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 6.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then a new note came up. \"Your turn. One wish. A real one.\"",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I wish you had more friends."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The next morning, there was a queue. And everyone said hi.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

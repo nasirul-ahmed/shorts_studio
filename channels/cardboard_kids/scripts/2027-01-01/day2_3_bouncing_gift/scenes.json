@@ -1,0 +1,444 @@
+{
+ "title": "Who Is Inside the Bouncing Gift? 🎁",
+ "description": "A present is hopping round the garden. Everybody has a guess, and everybody is wrong! A surprise story about friends. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "surprise gift",
+  "guessing game",
+  "funny animals"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "BOING!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "surprised",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "That present is jumping!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Who is inside?"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "A cake! I hope it's a cake!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Catch it! It's hopping away!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "think",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "I think it's a very big ball."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 4.0,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "run",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "It hopped all the way to the sea!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "word": "SHH!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Let's just say hello."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Hello, present! You can come out!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "POP!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "gift",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Surprise! It's me!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "idle",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "You're the first ones who said hello!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "confetti",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "A friend is better than cake!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Who Is Inside the Bouncing Gift? 🎁"
+}

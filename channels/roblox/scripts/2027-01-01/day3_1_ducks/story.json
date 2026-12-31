@@ -1,0 +1,111 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In this world, if you interrupt someone, a duck appears.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Guys, I need to tell you..."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Wait! Look at my new shoes!"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "But it's really..."
+    },
+    {
+     "voice": "nova",
+     "text": "I'm hungry!"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "By lunch, we had a duck problem.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "They're driving the bus!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Everybody stop! Let Zuri talk."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "I was trying to say... they leave if you listen."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "And they did.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Great! So, is it lunch yet?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The new boy said goodbye the day we met.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Um... don't you mean hello?"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He already knew my name. And my favourite sandwich.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On Tuesday he said, \"Duck.\" So I ducked.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "How do you know everything?"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He said, \"My days go backwards. Your first day is my last.\"",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So every day, I knew him more. And he knew me less.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then one morning, he didn't know me at all.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Hi. I'm Kai. You're going to love it here."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It was the best hello I ever said.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

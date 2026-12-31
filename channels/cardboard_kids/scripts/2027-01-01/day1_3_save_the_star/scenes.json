@@ -1,0 +1,469 @@
+{
+ "title": "Help! A Little Star Fell Down! ⭐",
+ "description": "A tiny star lands in the garden and wants to go home. Can the friends fly high enough? A gentle rescue story. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "star rescue",
+  "bedtime story",
+  "space cartoon"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "POP!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "fly_up",
+     "enter": "drop_in"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Ow! Something fell on my head!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "It's a little star!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "She wants to go home."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "hold",
+   "word": "JUMP!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "jump",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I'll jump her back up!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "hiccup",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "That didn't work at all."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "fly",
+     "mood": "happy",
+     "enter": "fly_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "I can fly! A little bit!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Phew. That's as high as I go."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "shake",
+     "enter": "pop_up"
+    },
+    {
+     "what": "star",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Wait! What about my toy rocket?"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 4.5,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "bounce",
+     "enter": "none"
+    },
+    {
+     "what": "star",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Past the clouds and all the way to the moon!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "FLY!",
+   "fx": [
+    "sparkles",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "fly_up",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Up you go, little star!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "She's home!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "sleep",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Goodnight, little star."
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Help! A Little Star Fell Down! ⭐"
+}

@@ -1,0 +1,110 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Monday heard what we say about him. So he quit.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "No more Mondays!"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So Sunday started again. And again. And again.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I have eaten nine Sunday lunches."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "My birthday is on Tuesday. It can't come."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We found him in the park, feeding birds.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Please come back. Nothing can start without you."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He said, \"Nobody ever starts with a smile.\"",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So we threw him a party.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He came back. Then Wednesday asked, \"Where's mine?\"",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

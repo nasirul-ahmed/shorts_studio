@@ -1,0 +1,124 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On show and tell day, the giant's pocket moved.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I brought my sock!"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Tiny, what did you bring?"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Promise you won't scream."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": []
+  },
+  {
+   "id": "S6",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "It's a town. A teeny tiny town!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It had streets, trees, even a little school.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Wait. That's OUR school."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "And outside it stood a tiny me.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I waved. He waved.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then he pointed up. So we all looked up.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Um... hello! Is it show and tell up there too?"
+    }
+   ]
+  }
+ ]
+}

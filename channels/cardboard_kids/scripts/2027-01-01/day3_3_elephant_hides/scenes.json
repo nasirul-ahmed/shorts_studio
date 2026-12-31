@@ -1,0 +1,397 @@
+{
+ "title": "Elephant Is Too Big to Hide! 🐘",
+ "description": "Everyone can see Elephant when they play hide and seek. Then one friend really gets lost. A story about being special. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "hide and seek",
+  "elephant cartoon",
+  "feelings"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "HIDE!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Ready or not, here I come!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "egg",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Found you, Elephant!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "point",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "I can see you, Elephant!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "elephant",
+   "fx": [],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "I'm too big for this game."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Has anyone seen Chick?"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "look_around",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Hello? I hid too far away!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 4.0,
+   "camera": "sway",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "jump",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "I'm big! I can look over the hills!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "FOUND!",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "run",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "I see you, little Chick!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "chick",
+   "fx": [
+    "hearts",
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "I saw YOU first! You're so big!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "pull_out",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Big is just perfect!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "hold",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "egg",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "Again! This time, YOU all hide behind me!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Elephant Is Too Big to Hide! 🐘"
+}

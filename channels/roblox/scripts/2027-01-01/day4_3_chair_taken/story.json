@@ -1,0 +1,120 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Sorry, this chair is taken."
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "She said it every day. But nobody ever came.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Is it for a ghost?"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Is it for a second lunch?"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Even the most popular kid asked.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Taken."
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then a new girl walked in, holding her tray very tight.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "There were no seats left.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Hey! I saved your chair."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "On my first day, she saved it for me too.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The next day, there were two empty chairs.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

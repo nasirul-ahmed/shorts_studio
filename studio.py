@@ -80,14 +80,17 @@ def schedule(on, make=True):
         q = lambda s: "'" + str(s).replace("'", "''") + "'"; py = C.BASE / "venv" / "Scripts" / "pythonw.exe"
         base = "-StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Hours 6)"
         task = lambda name, args, trig, extra="": ps.append(f"Register-ScheduledTask -Force -TaskName {q(name)} -Settings (New-ScheduledTaskSettingsSet {base}{extra}) -Trigger ({trig}) -Action (New-ScheduledTaskAction -Execute {q(py)} -Argument {q(chr(34) + str(C.BASE / 'studio.py') + chr(34) + ' ' + args)} -WorkingDirectory {q(C.BASE)}) | Out-Null")
-        task(names[0], "approvals", "New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 5)")
+        task(names[0], "approvals", "New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 1)")
         for i in C.all_ids() if make else []: task(f"ShortsStudio_{i}", f"make {i} --log", f"New-ScheduledTaskTrigger -Daily -At {q(C.channel(i).make_at)}", " -WakeToRun")
     r = subprocess.run(["powershell", "-NoProfile", "-Command", "; ".join(ps)], capture_output=True, text=True)
     if r.returncode: print("Windows refused:", r.stderr[-600:]); return 1
     if not on: print("The schedule is off. Nothing is made or posted by itself."); return 0
-    if not make: print("Your Telegram answers are checked every 5 minutes. No videos are made by themselves."); return 0
+    from core import run as R, telegram
+    try: telegram.menu(R.COMMANDS)
+    except RuntimeError as e: print(f"The menu in Telegram wasn't updated: {e}")
+    if not make: print("Your Telegram answers and commands are checked every minute. No videos are made by themselves."); return 0
     for i in C.all_ids(): c = C.channel(i); print(f"  {c.make_at}  {c.name}")
-    print("On, while you're signed in to Windows. A missed time starts when the PC is next on. Telegram answers are checked every 5 minutes."); return 0
+    print("On, while you're signed in to Windows. A missed time starts when the PC is next on. Telegram answers and commands are checked every minute."); return 0
 
 
 def show(c):

@@ -1,0 +1,405 @@
+{
+ "title": "Dragon Ate the Last Ice Cream 🍦",
+ "description": "The little dragon did something naughty, and his tummy feels funny. It isn't the ice cream! A kind story about saying sorry. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "saying sorry",
+  "telling the truth",
+  "feelings"
+ ],
+ "shots": [
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "GONE!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Who ate my ice cream?"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Not me! It was... a seagull!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "word": "GULP!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "hiccup",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "My tummy feels funny."
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3.5,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "fly",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Mister Fish, did you see a seagull?"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 4.5,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "walk",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "walk",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "They looked, and looked. Dragon got slower and slower."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Dragon? Is something wrong?"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 4.5,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "It was me. I ate it. I'm so sorry!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Thank you for telling me."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "My tummy feels better! It was the fib!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 4.5,
+   "camera": "pull_out",
+   "word": "TA-DA!",
+   "fx": [
+    "candy_fountain",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "grow",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I made you a new one. A BIG one!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Three spoons, please!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Dragon Ate the Last Ice Cream 🍦"
+}

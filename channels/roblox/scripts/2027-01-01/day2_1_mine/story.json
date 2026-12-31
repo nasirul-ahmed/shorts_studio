@@ -1,0 +1,109 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In this world, saying \"mine\" makes things heavier.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So everybody shares.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "No! This sandwich is mine!"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Mine! Mine! Mine!"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Ten people couldn't lift it.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Milo, my tummy is empty."
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Okay. It's ours."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "And it got so light, it flew!",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "This is OUR school!"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Oops.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

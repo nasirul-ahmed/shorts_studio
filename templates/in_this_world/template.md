@@ -4,7 +4,9 @@ One strange rule changes ordinary life, and one person finds out what it really 
 
 **Also fits:** "In this town...", "What if everyone...", "Everyone has a...".
 
-## Pattern (8-9 shots, 28-32 seconds)
+**Length:** 30-59 seconds including the 4.5 second ending. The story decides: a quick joke is near 30, a mystery or a weekly part can be near 59. Use 8-14 shots and stretch the steps below. Never pad.
+
+## Pattern (the times show a 30 second film)
 
 | Part | Seconds | What happens |
 |---|---|---|

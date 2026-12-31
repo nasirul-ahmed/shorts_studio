@@ -1,0 +1,436 @@
+{
+ "title": "The Snowman Who Wanted a Swim! ⛄",
+ "description": "A snowman dreams of the beach, but the sun is too hot. His friends have a clever idea. A funny story about making wishes work. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "snowman cartoon",
+  "beach day",
+  "clever idea"
+ ],
+ "shots": [
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Boy! The snowman wants a holiday!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "A snowman? At the beach?"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "walk",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "So off they went!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "word": "DRIP!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "look_around",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Uh oh. He's dripping!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Back to the snow! Quick!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "sway",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "He really wanted a beach."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "boy",
+   "word": "IDEA!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Then we'll bring the beach to him!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "dance",
+     "mood": "laughing",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    },
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bunny",
+     "text": "I brought cold ice cream!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 4.5,
+   "camera": "crane_down",
+   "word": "SPLASH!",
+   "fx": [
+    "snowfall",
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "jump",
+     "mood": "laughing",
+     "enter": "drop_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    },
+    {
+     "what": "balloon",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Last one in the snow pool is a pickle!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "pull_out",
+   "fx": [
+    "snowfall",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "spin",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "It was the coldest beach party ever."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [
+    "snowfall",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "shiver",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "shiver",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Now I need a holiday somewhere warm!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "The Snowman Who Wanted a Swim! ⛄"
+}

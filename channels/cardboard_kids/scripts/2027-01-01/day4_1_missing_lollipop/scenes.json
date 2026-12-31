@@ -1,0 +1,417 @@
+{
+ "title": "Who Took the Giant Lollipop? 🍭",
+ "description": "The biggest lollipop in the meadow is gone! The little detectives follow the clues. A mystery with a kind surprise. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "mystery",
+  "lollipop",
+  "detective story"
+ ],
+ "shots": [
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "GONE!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "surprised",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "My giant lollipop! It's gone!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Don't worry. We are detectives now."
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "word": "CLUE!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "look_around",
+     "mood": "puzzled",
+     "look": "down",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Look. Sparkly sugar on the ground!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 4.0,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [
+    "candy_fountain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "walk",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "It wasn't me. I'm on a carrot diet!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 4.0,
+   "camera": "push_in",
+   "fx": [
+    "candy_fountain"
+   ],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Then why is your nose blue?"
+    },
+    {
+     "voice": "bear",
+     "text": "That's blueberries!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3.5,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "point",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Something big and round went that way!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "AHA!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "spin",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Cat! You have the lollipop!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "cat",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "I wanted to paint it for his birthday."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "My birthday? You remembered?"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "YAY!",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "spin",
+     "enter": "none"
+    },
+    {
+     "what": "cake",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "And everybody got a lick!"
+    }
+   ]
+  },
+  {
+   "set": "cakeSet",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Case closed! Yum!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Who Took the Giant Lollipop? 🍭"
+}

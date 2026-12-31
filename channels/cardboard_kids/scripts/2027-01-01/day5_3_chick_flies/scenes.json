@@ -1,0 +1,386 @@
+{
+ "title": "Chick Wants to Fly to the Moon! 🐥",
+ "description": "Chick has very small wings and a very big dream. A story about trying again with a little help from friends. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "flying chick",
+  "never give up",
+  "moon story"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3.5,
+   "camera": "push_in",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "proud",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "I'm going to fly to the moon!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "word": "FLAP!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "With those little wings?"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "chick",
+   "word": "OOPS!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Ow. That was not the moon."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "wipe": true,
+   "camera": "hold",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "run",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Jump like me! Boing!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "SPLASH!",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Now I'm a wet chick!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "shiver",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "happy",
+     "enter": "walk_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "You tried twice. That's very brave!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "chick",
+   "fx": [
+    "snowfall",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "look_around",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Can I try three times?"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "jump",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "This time, we'll help!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "FLY!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "balloon",
+     "do": "fly_up",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "I'm doing it! I'm flying!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 4.0,
+   "camera": "crane_down",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    },
+    {
+     "what": "balloon",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Higher than the trees. Higher than the clouds!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "chick",
+   "fx": [
+    "sparkles",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "chick",
+     "do": "wave",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "chick",
+     "text": "Hello, moon! I'm Chick!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Chick Wants to Fly to the Moon! 🐥"
+}

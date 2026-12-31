@@ -1,0 +1,407 @@
+{
+ "title": "Can Anyone Make Cat Laugh? 😹",
+ "description": "Cat never laughs. Not at jokes, not at dances. Then something small goes wrong. A funny story about being yourself. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "funny cat",
+  "make me laugh",
+  "silly dance"
+ ],
+ "shots": [
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "HA HA!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Cat! I have the funniest joke!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "What's brown and sticky? A stick!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "cat",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "sleepy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Hmm. No."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "wipe": true,
+   "camera": "hold",
+   "word": "WIGGLE!",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Look at my wobbly dance!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "cat",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Very nice. Still no."
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "spin",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "shiver",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "spin",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "I'm a snowy ballerina!"
+    }
+   ]
+  },
+  {
+   "set": "snow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "snowfall"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Maybe my laugh is broken."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "That's okay. We like you just like this."
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "HIC!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "hiccup",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Oh! Excuse me! Hic!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "pull_out",
+   "word": "HA HA!",
+   "fx": [
+    "confetti",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "And out came the biggest laugh of all!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [
+    "confetti",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "I just needed to laugh at ME!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Can Anyone Make Cat Laugh? 😹"
+}

@@ -1,0 +1,446 @@
+{
+ "title": "How a Box Becomes a Submarine! 🌊",
+ "description": "Splash! The magic box is going under the sea to find something shiny. A cardboard adventure about treasure and friends. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "box to submarine",
+  "sea adventure",
+  "treasure"
+ ],
+ "shots": [
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Today, this box is a submarine!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "But it has no windows!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "boy",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Close your eyes. Now can you see them?"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "word": "DIVE!",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Down, down, down they went!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "bubbles",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "look_around",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Something is shining down there!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "push_in",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "fly",
+     "mood": "surprised",
+     "enter": "pop_up",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "wave",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "It's my star. But it's stuck!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "sway",
+   "word": "PULL!",
+   "fx": [
+    "bubbles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Everybody pull! One, two, three!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "word": "POP!",
+   "fx": [
+    "bubbles",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "fly_up",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "We did it!"
+    }
+   ]
+  },
+  {
+   "set": "underwater",
+   "dur": 4.0,
+   "camera": "pull_out",
+   "fx": [
+    "bubbles",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "dance",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "spin",
+     "enter": "none"
+    },
+    {
+     "what": "golden_box",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "Now the whole sea can see at night!"
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "splash"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "And then they opened their eyes."
+    }
+   ]
+  },
+  {
+   "set": "beach",
+   "dur": 3.5,
+   "camera": "hold",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "point",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "open",
+     "enter": "none"
+    },
+    {
+     "what": "star",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Wait. The star is in the box!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "How a Box Becomes a Submarine! 🌊"
+}

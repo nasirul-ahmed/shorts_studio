@@ -1,0 +1,433 @@
+{
+ "title": "Too Small to Help? 🐉",
+ "description": "Everyone is too busy for the smallest dragon. Then the big box gets stuck! A story about how small helpers matter. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "small but mighty",
+  "helping",
+  "dragon cartoon"
+ ],
+ "shots": [
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "STUCK!",
+   "fx": [
+    "candy_fountain"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "elephant",
+     "text": "Oh no! The box won't open!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3.5,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "happy",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "think",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Can I help? Can I? Can I?"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "point",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Sorry, little one. You're too small."
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I wish I was big."
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "wipe": true,
+   "camera": "pull_out",
+   "word": "PUSH!",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "elephant",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "jump",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Elephant pushed. Bear pulled."
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "bear",
+   "fx": [],
+   "cast": [
+    {
+     "who": "bear",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Phew! It didn't move one bit."
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "walk",
+     "mood": "happy",
+     "enter": "walk_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Dragon, what can only YOU do?"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3.5,
+   "camera": "close_up",
+   "focus": "dragon",
+   "word": "IDEA!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "think",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "I can fit in the tiny keyhole!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "CLICK!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "spin",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "idle",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "idle",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Turn, turn, and click!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3.5,
+   "camera": "pull_out",
+   "word": "YAY!",
+   "fx": [
+    "candy_rain",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "golden_box",
+     "do": "open",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "You're not too small. You're just right!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "candy_rain",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Small dragon! Big help!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Too Small to Help? 🐉"
+}

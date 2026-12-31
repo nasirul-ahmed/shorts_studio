@@ -1,0 +1,429 @@
+{
+ "title": "Oh No! The Candy Belt Won't Stop! 🍬",
+ "description": "The factory belt is going faster and faster. Three friends, one big candy mess! A funny story about working together. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "candy factory",
+  "silly chase",
+  "teamwork"
+ ],
+ "shots": [
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "HELP!",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Why is the floor running away?"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "I pressed the red button!"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "cat",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "laugh",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "And the blue one. And the green one."
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "hold",
+   "word": "FASTER!",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "bounce",
+     "enter": "none"
+    },
+    {
+     "what": "ice_cream",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Look out! Lollipop!"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3.5,
+   "camera": "pull_out",
+   "fx": [
+    "candy_rain",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "spin",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "spin",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "spin",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Round, and round, and round they went!"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "boy",
+   "word": "IDEA!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Everybody run the OTHER way!"
+    }
+   ]
+  },
+  {
+   "set": "conveyor",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "PUSH!",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "run",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "All together! One, two, three!"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "word": "STOP!",
+   "fx": [
+    "candy_fountain",
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "And the belt went... pfff."
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "candy_rain"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "look_around",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "run",
+     "mood": "surprised",
+     "enter": "run_in",
+     "look": "camera",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "lollipop",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "bear",
+     "text": "Who made all this candy?"
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 4.0,
+   "camera": "close_up",
+   "focus": "cat",
+   "fx": [],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "cat",
+     "text": "It was me. I'm sorry. I'll clean up."
+    }
+   ]
+  },
+  {
+   "set": "factory",
+   "dur": 3.5,
+   "camera": "pull_out",
+   "fx": [
+    "candy_rain",
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "cat",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "bear",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "eat_lollipop",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "We'll ALL help you clean up. Yum!"
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Oh No! The Candy Belt Won't Stop! 🍬"
+}

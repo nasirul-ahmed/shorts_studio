@@ -1,0 +1,112 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "My best friend is a giant. He loves hide and seek.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "You'll never find me!"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Should we tell him?"
+    },
+    {
+     "voice": "zuri",
+     "text": "Don't you dare."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So we searched for two hours.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Wow. He's SO good at this."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "My turn! Ready or not!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He found Milo. Then Nova. Then Zuri.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Kai? Did I lose you?"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I'm on your head!"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 6.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He said I was the best hider ever. I didn't say a word.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

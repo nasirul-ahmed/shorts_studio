@@ -1,0 +1,122 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We built a robot to win the science fair.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He can't cook.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He can't run.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "He lost a race to a chair."
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "But when I dropped my tray, he clapped.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "When Zuri sang badly, he clapped.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "At the fair, the other robots could fly.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "And last place goes to..."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Wait. Everybody clap!"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He'd never heard it before. Not for him.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He clapped back so hard, his hands fell off.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

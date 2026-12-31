@@ -48,11 +48,26 @@ def send_video(video, caption, pid):
         small.unlink(missing_ok=True)
 
 
+def say_long(text):
+    """Splits a long list at line ends, because one message holds 4000 characters."""
+    part = ""
+    for line in text.split("\n"):
+        if part and len(part) + len(line) > 3800: say(part); part = ""
+        part += line + "\n"
+    if part.strip(): say(part.rstrip())
+
+
+def menu(commands):
+    """Shows the commands behind the Menu button in the chat."""
+    call("setMyCommands", commands=[{"command": k, "description": v} for k, v in commands.items()])
+
+
 def presses():
-    """Button presses since the last check, as (yes/no, id)."""
-    out, off = [], load(OFFSET, 0)
+    """What you did since the last check: button presses as (yes/no, id), and the messages you typed."""
+    out, typed, off = [], [], load(OFFSET, 0)
     for u in call("getUpdates", offset=off, timeout=0, allowed_updates=["callback_query", "message"]):
-        off = u["update_id"] + 1; q = u.get("callback_query")
+        off = u["update_id"] + 1; q = u.get("callback_query"); m = u.get("message") or {}
+        if m.get("text") and str(C.TG_CHAT) == str(m.get("from", {}).get("id")) == str(m.get("chat", {}).get("id")): typed.append(m["text"])      # nobody else can give commands
         if q and str(q["from"]["id"]) == str(C.TG_CHAT) and ":" in (q.get("data") or ""):
             out.append(tuple(q["data"].split(":", 1)))
             try:
@@ -60,7 +75,7 @@ def presses():
             except RuntimeError:
                 pass                                        # presses older than a few minutes can't be answered, but still count
     save(OFFSET, off)
-    return out
+    return out, typed
 
 
 def setup():

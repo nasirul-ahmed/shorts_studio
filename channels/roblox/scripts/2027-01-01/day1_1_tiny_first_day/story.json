@@ -1,0 +1,123 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Our new student didn't fit in the school.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Um... who turned off the sun?"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": []
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Nobody move! He can smell homework!"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Everyone hid. Then I saw his name tag.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Hello. Is this... room four?"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He tried to sit down.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Is it raining?"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "Everybody ran away from me."
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It's okay! I was scared on my first day too!"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "You were scared? I was scared of YOU!"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I gave him my pencil. He gave me his.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

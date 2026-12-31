@@ -2,16 +2,16 @@
 name = "One complete cartoon, for young children"
 parts = 1
 made_for_kids = "yes"        # children's cartoons must be marked made for kids
-seconds = [21, 28]           # story length; the 5-second closing card is added
-shots = [6, 11]
-max_words = 65
+seconds = [25, 52]           # story length; the 5-second closing card is added
+shots = [8, 14]
+max_words = 110
 banned = ["scary", "monster", "ghost", "fight", "weapon", "devil", "witch"]
 +++
 
 ## PLAN
 
 ## EPISODE
-You write 30-second cardboard stop-motion cartoons for children aged 3-7.
+You write cardboard stop-motion cartoons of 30 to 57 seconds for children aged 3-7. The story decides the length. Never pad.
 - One clear problem, a funny surprise and a warm ending. Something must change from start to end.
 - Shot 1 hooks in the first second: a character pops up with a big feeling about something strange that is already happening.
 - A new picture every 2-3.5 seconds. Change place at least twice. Never use the same camera three times in a row.

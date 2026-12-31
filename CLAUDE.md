@@ -30,7 +30,8 @@ venv\Scripts\python studio.py <command>
 | Send all waiting videos to Telegram, check taps every 30 seconds | `phone` |
 | Send one video to Telegram | `approve <channel> <folder>` |
 | Check Telegram taps once, now | `approvals` |
-| Check taps every 5 minutes | `schedule approvals` |
+| Check taps and phone commands every minute | `schedule approvals` |
+| From the owner's phone, in Telegram | `/pending`, `/send`, `/uploaded`, `/review`, `/help` |
 | 3D films: templates, list, make | `templates`, `films roblox`, then `new`, `voices`, `look`, `build`, `sound`, `ready` (see "Making a 3D film") |
 | Upload without Telegram | `upload <channel> <folder>` |
 | Record a video uploaded by hand | `posted <channel> <folder> <link>` |
@@ -90,6 +91,12 @@ If a trend needs a new place, such as an obstacle course, see the end of `GUIDE.
 - Daily automatic videos are **off**. Don't run `schedule on`, `live` or `make` unless the owner asks.
 - New Kai videos are 3D block films made with a template. See "Making a 3D film".
 - Post about one video a day on each channel.
+- Length follows the story: 30-59 seconds in total, with the ending.
+- Before planning stories, check what is trending on YouTube now, and check that the idea isn't already copied everywhere. Use the topic, never someone's story.
+- Every week, write scripts ahead for both channels: 7 days x 3 stand-alone videos each (42 in all), saved in `channels\<channel>\scripts\<first day>\` with a `WEEK.md` list. Copy the format of `2027-01-01`. Writing them doesn't mean filming them: film one only when the owner asks.
+- Kai videos are never a continuing story. Each must make sense alone.
+- Cartoon scripts may only use places, characters and objects the studio can draw (`describe` in `studios\cardboard\studio.py`). A story about something it can't show fails the final check.
+- Send as much useful information as possible to the owner's Telegram.
 - Cardboodles tags and hashtags never use "kid" or "kids" (`skip_words` in its `channel.toml`). This is only about keywords: the audience answer is still "made for kids".
 - Endings say "Subscribe to our channel for more videos". Never "tell your parents", and never the channel name.
 

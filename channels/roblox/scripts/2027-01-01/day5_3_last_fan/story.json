@@ -1,0 +1,110 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In my town, every single person is famous.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "No photos, please!"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "There are ten thousand stars. And one fan.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "You're the baker! Can I have your autograph?"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "She remembered everyone's best day.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then one morning, she didn't come out.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Who's going to notice us?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We found her at home. Nobody had ever asked for HER autograph.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Excuse me. Are you THE Zuri?"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "That day, there was one star. And ten thousand fans.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

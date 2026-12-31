@@ -1,0 +1,110 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In our town, the LAST one to finish wins.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Three. Two. One. Go!",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "I haven't blinked since breakfast."
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Day two.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I'm not even trying. This is just me!"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then we heard the ice cream truck.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "Nobody. Move."
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Everybody ran.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Wait. Then who's last?"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He was tying his shoe. He doesn't even have shoes.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

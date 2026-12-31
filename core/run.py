@@ -6,6 +6,10 @@ from pathlib import Path
 
 from core import backlog, checks, config as C, publish, research, story, telegram, topics, youtube
 from core.store import load, lock, save
+from core.tools import probe
+
+
+INTERRUPTED = "check_youtube_first.txt"
 
 
 def step(text):
@@ -34,8 +38,9 @@ def write(c, wish=None):
 def ask(c, d, ep):
     """Sends one finished folder to your phone with the Post now / Reject buttons."""
     pid = f"{datetime.now():%y%m%d%H%M%S%f}"[:15]; due = time.time() + c.veto_hours * 3600 if c.approval == "veto" else None; kids = "you choose it in YouTube Studio" if c.manual else "made for kids" if ep["made_for_kids"] else "not made for kids"
+    title, desc, tags = publish.texts(c, ep); info = f"Length: {probe(d / 'video.mp4')[0]:.0f} seconds\nFolder: {d.name}\n\n{desc[:450]}\n\nTags: {', '.join(tags)[:200]}"
     note = f"Posts by itself at {datetime.fromtimestamp(due):%H:%M} unless you reject it." if due else "Waiting for your answer."; sent = True
-    try: telegram.send_video(d / "video.mp4", f"🎬 {c.name}\n{ep['title']}\nAudience: {kids}\n{note}", pid)
+    try: telegram.send_video(d / "video.mp4", f"🎬 {c.name}\n{ep['title']}\nAudience: {kids}\n{note}\n\n{info}", pid)
     except Exception as e: due, sent = None, False; step(f"Couldn't reach your phone, so it waits for you: {e}")        # never post something you had no chance to see
     save(C.PENDING, load(C.PENDING, []) + [{"id": pid, "channel": c.id, "folder": str(d), "title": ep["title"], "due": due, "season": ep.get("season"), "part": ep.get("part"), "state": "waiting"}]); return sent
 
@@ -91,7 +96,7 @@ def phone(every=30):
         c = C.channel(cid)
         for d in sorted(c.ready.iterdir()):
             if (d / "video.mp4").exists() and (d / "episode.json").exists() and not (d / "uploaded.txt").exists() and str(d) not in waiting: step(f"Sending to Telegram: {publish.read_folder(d)[1]['title']}"); approve(c, d)
-    step(f"Checking Telegram every {every} seconds. Keep this window open. Closing it goes back to every 5 minutes.")
+    step(f"Checking Telegram every {every} seconds. Keep this window open. Closing it goes back to every minute.")
     while load(C.PENDING, []):
         try:
             with lock(C.STATE / "approvals.lock", stale=3600): approvals()
@@ -100,17 +105,65 @@ def phone(every=30):
     step("Every video has been answered. You can close this window."); return 0
 
 
+COMMANDS = {"pending": "Videos not on YouTube yet", "send": "Get those videos with the buttons", "uploaded": "Latest uploads and their links", "review": "Held back videos, and why", "help": "What you can type"}
+
+
+def listing(states):
+    return [(C.channel(i), [r for r in backlog.rows(C.channel(i)) if r["state"] in states]) for i in C.all_ids()]
+
+
+def pending_text():
+    text, n = "", 0
+    for c, rows in listing(("Waiting in Telegram", "Not uploaded")):
+        text += f"\n\n{c.name}: {len(rows) or 'nothing'} pending"; n += len(rows)
+        for r in rows: text += f"\n- {r['title']}\n  {'Needs a check in YouTube Studio: its upload was interrupted' if (r['folder'] / INTERRUPTED).exists() else 'Waiting for your tap' if r['state'] == 'Waiting in Telegram' else 'Not sent to you yet'}, made {r['made']}"
+    return "📋 Pending uploads" + text + ("\n\nSend /send to get them with the buttons." if n else "\n\nEverything is uploaded.")
+
+
+def uploaded_text():
+    text = "✅ Latest uploads"
+    for c, rows in listing(("Uploaded",)):
+        rows.sort(key=lambda r: (r["folder"] / "uploaded.txt").stat().st_mtime if r["folder"] else 0, reverse=True); text += f"\n\n{c.name}: {len(rows)} uploaded"
+        for r in rows[:10]: text += f"\n- {r['title']}\n  {r['uploaded']}  {r['link']}"
+    return text + "\n\nI can't see whether a video is public. Check that in YouTube Studio."
+
+
+def review_text():
+    text = "🔎 Held back videos"
+    for c, rows in listing(("Needs review",)):
+        text += f"\n\n{c.name}: {len(rows) or 'none'}"
+        for r in rows: text += f"\n- {r['title']}\n  Why: {(r['note'] or 'no reason saved')[:400]}"
+    return text
+
+
+def send_waiting():
+    """/send: every video that isn't on YouTube, with fresh buttons. Nothing is uploaded here."""
+    n = 0
+    for c, rows in listing(("Waiting in Telegram", "Not uploaded")):
+        for r in rows:
+            if (r["folder"] / INTERRUPTED).exists(): telegram.say(f"⚠️ {r['title']}\nI didn't send this one. Its upload was interrupted, so it may already be on YouTube. Check YouTube Studio first."); continue
+            n += approve(c, r["folder"]) == 0
+    telegram.say(f"Sent {n} video{'' if n == 1 else 's'}. Use these new buttons, not older ones." if n else "Nothing to send.")
+
+
+def command(text):
+    k = text.strip().split()[0].lstrip("/").split("@")[0].lower() if text.strip() else ""
+    if k == "send": send_waiting()
+    elif k in ("pending", "uploaded", "review"): telegram.say_long({"pending": pending_text, "uploaded": uploaded_text, "review": review_text}[k]())
+    else: telegram.say("Shorts Studio understands:\n" + "\n".join(f"/{a}  {b}" for a, b in COMMANDS.items()) + "\n\nA video is uploaded only when you tap Post now.")
+
+
 def approvals():
-    """Every few minutes: act on your button presses, then post anything whose waiting time is over."""
-    if not load(C.PENDING, []): return 0
-    answers = {pid: a for a, pid in telegram.presses()}       # if Telegram can't be reached this stops here, so nothing is posted unseen
+    """Every minute: act on your button presses, post anything whose waiting time is over, then answer your commands."""
+    before = load(C.PENDING, []); taps, typed = telegram.presses(); answers = {pid: a for a, pid in taps}       # if Telegram can't be reached this stops here, so nothing is posted unseen
+    if set(answers) - {x["id"] for x in before}: telegram.say("That button is old: the video was already answered or sent again. Send /pending to see what's waiting.")
 
     def change(pid, **kw):
         rows = load(C.PENDING, []); save(C.PENDING, [r | kw if r["id"] == pid else r for r in rows] if kw else [r for r in rows if r["id"] != pid])
 
     for x in load(C.PENDING, []):
         a, d, c = answers.get(x["id"]), Path(x["folder"]), C.channel(x["channel"])
-        if x["state"] == "uploading": telegram.say(f"⚠️ {c.name}: the upload of {x['title']} was interrupted. Check YouTube Studio; the video is in {d}"); change(x["id"]); continue       # never risk posting twice
+        if x["state"] == "uploading": telegram.say(f"⚠️ {c.name}: the upload of {x['title']} was interrupted. Check YouTube Studio; the video is in {d}"); d.is_dir() and (d / INTERRUPTED).write_text("The upload was interrupted. Check YouTube Studio before sending this video again.", encoding="utf-8"); change(x["id"]); continue       # never risk posting twice
         if a == "no":
             new = c.review / d.name; shutil.move(str(d), str(new)); (new / "problems.txt").write_text("You rejected it in Telegram", encoding="utf-8"); change(x["id"])
             again = x.get("season") and story.redo(c, x["season"], x["part"]); telegram.say(f"❌ {c.name}: not posted\n{x['title']}" + ("\nThis part will be written again next time." if again else ""))
@@ -119,4 +172,6 @@ def approvals():
             try: send(c, d)
             except Exception as e: change(x["id"], state="waiting", due=None); telegram.say(f"⚠️ {c.name}: couldn't upload {x['title']}\n{type(e).__name__}: {str(e)[:250]}\nFix it, then press Post now again."); continue
             change(x["id"]); telegram.say(f"✅ {c.name}: {'uploaded' if c.manual else 'posted'} ({c.posts_as})\n{x['title']}\n{(d / 'uploaded.txt').read_text('utf-8')}" + (f"\n\n{youtube.TODO}" if c.manual else ""))
-    backlog.update(); return 0
+    if load(C.PENDING, []) != before: backlog.update()
+    for t in dict.fromkeys(typed): command(t)
+    return 0

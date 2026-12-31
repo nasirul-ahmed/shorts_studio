@@ -1,0 +1,414 @@
+{
+ "title": "Frog Jumped All the Way to the Moon! 🐸",
+ "description": "Frog jumps too high and lands on the moon. How will he get down? A silly space story about friends who never give up. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "dragon cartoon",
+  "preschool story",
+  "short cartoon",
+  "jumping frog",
+  "moon jump",
+  "space cartoon"
+ ],
+ "shots": [
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "push_in",
+   "word": "BOING!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "I can jump higher than anybody!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "sway",
+   "fx": [
+    "rays"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "cheer",
+     "mood": "amazed",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Higher, Frog! Higher!"
+    }
+   ]
+  },
+  {
+   "set": "meadow",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "frog",
+   "word": "READY?",
+   "fx": [],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "think",
+     "mood": "proud",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Watch this one!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "wipe": true,
+   "camera": "crane_down",
+   "word": "OOPS!",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "fly",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "That was too high!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "hold",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "cry",
+     "mood": "sad",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "float",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Hello? I can't jump down!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.5,
+   "wipe": true,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "look_around",
+     "mood": "puzzled",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "point",
+     "mood": "surprised",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "He's on the moon! I can see his feet!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 3,
+   "camera": "sway",
+   "word": "GO!",
+   "fx": [],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "run",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "shake",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Hold on, Frog! We're coming!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3.5,
+   "camera": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "cast": [
+    {
+     "who": "boy",
+     "do": "fly",
+     "mood": "happy",
+     "enter": "fly_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "fly",
+     "mood": "happy",
+     "enter": "fly_in",
+     "look": "camera",
+     "exit": "none"
+    },
+    {
+     "who": "frog",
+     "do": "cheer",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "You came all this way for me?"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "close_up",
+   "focus": "dragon",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Of course! And we brought sandwiches!"
+    }
+   ]
+  },
+  {
+   "set": "space",
+   "dur": 3,
+   "camera": "pull_out",
+   "word": "BOING!",
+   "fx": [
+    "sparkles",
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "jump",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "star",
+     "do": "bounce",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "But first, one last moon jump!"
+    }
+   ]
+  },
+  {
+   "set": "garden",
+   "dur": 4.0,
+   "camera": "hold",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "frog",
+     "do": "wave",
+     "mood": "happy",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "boy",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "laugh",
+     "mood": "laughing",
+     "look": "camera",
+     "enter": "none",
+     "exit": "none"
+    }
+   ],
+   "props": [
+    {
+     "what": "rocket",
+     "do": "still",
+     "enter": "none"
+    }
+   ],
+   "say": [
+    {
+     "voice": "frog",
+     "text": "Next time, I'll jump a little bit less."
+    }
+   ]
+  }
+ ],
+ "made_for_kids": true,
+ "idea": null,
+ "subject": "Frog Jumped All the Way to the Moon! 🐸"
+}

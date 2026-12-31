@@ -1,0 +1,121 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Red means stop. Green means go.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Today, it turned purple.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "What does purple MEAN?"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The light tapped its foot.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "I think it wants us to dance."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "crowd",
+     "text": "We're late for work!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "But it wouldn't change. So one old man got out.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "old",
+     "text": "I used to be good at this!"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then everybody got out.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It turned green. Nobody left.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Now it turns purple every day at five.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}
