@@ -1,7 +1,7 @@
 """Music writer and the final mix for 3D films. A film's own sound.py can use everything here and in core/sound.py."""
 import numpy as np
 import soundfile as sf
-from scipy.signal import butter, sosfilt
+from scipy.signal import butter, fftconvolve, sosfilt
 
 from core.sound import SR, Fx, bells, boing, knock, osc, pop, puff, render_midi, slide, whoosh, write_midi  # noqa: F401
 
@@ -52,18 +52,23 @@ riser = lambda x, d: (x.noise(d, 600, 5000) * .5 + slide(200, 1500, d) * .3) * (
 
 
 def load(folder):
-    env = dict(globals()); exec(compile((folder / "sound.py").read_text("utf-8"), str(folder / "sound.py"), "exec"), env); return env
+    env = dict(globals())
+    if (folder / "sound.py").exists(): exec(compile((folder / "sound.py").read_text("utf-8"), str(folder / "sound.py"), "exec"), env)
+    return env
 
 
 def mix(tl, folder, work):
     """Returns the film's sound: music ducks under the voices."""
     env, n = load(folder), int(tl["duration"] * SR); S = {s["id"]: s for s in tl["shots"]}; T = {k: (s["t0"], s["t1"]) for k, s in S.items()}
-    mu = env["music"](T, lambda k: T[k][0], ["I", "V", "vi", "IV"]).render(work)[:n]; mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); x = Fx(n, work)
+    from studios.blocks import autosound as auto               # a film without sound.py, or with only half of it, gets the rest by itself
+    mu = (env["music"](T, lambda k: T[k][0], ["I", "V", "vi", "IV"]) if "music" in env else auto.music(T, None, None, tl["shots"])).render(work)[:n]; mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); x = Fx(n, work)
     P = lambda k, a, u, g=.5, p=0.: x.put(a, S[k]["t0"] + u, g, p)
     say = lambda k, i: S[k]["say"][i]["t"] - S[k]["t0"]; fin = lambda k, i: say(k, i) + S[k]["say"][i]["len"]
     steps = lambda k, a, b, st, g=.22: [P(k, knock(x, 150 + 40 * (j % 2)), q, g) for j, q in enumerate(np.arange(a, b, st))]
-    env["sfx"](S, x, P, say, fin, steps, [84, 88, 91, 96, 100, 103], [96, 100, 103, 108]); v = np.zeros((n, 2))
+    if "sfx" in env: env["sfx"](S, x, P, say, fin, steps, [84, 88, 91, 96, 100, 103], [96, 100, 103, 108])
+    else: auto.sfx(tl["shots"], auto.cues(work), x, P)
+    v = np.zeros((n, 2))
     for s in tl["shots"]:
         for q in s["say"]: a = sf.read(work / q["file"], always_2d=True)[0]; i = int(q["t"] * SR); a = a / np.sqrt((a[np.abs(a) > .02] ** 2).mean()) * .15; e = min(n, i + len(a)); v[i:e] += a[:e - i]
-    v = sosfilt(butter(2, 110, "high", fs=SR, output="sos"), v, axis=0); w = int(.22 * SR); env_ = np.convolve(np.abs(v[:, 0]) > .02, np.ones(w) / w, "same").clip(0, 1); d = np.minimum(1, env_ * 1.6)[:, None]
+    v = sosfilt(butter(2, 110, "high", fs=SR, output="sos"), v, axis=0); w = int(.22 * SR); env_ = fftconvolve((np.abs(v[:, 0]) > .02).astype(float), np.ones(w) / w, "same").clip(0, 1); d = np.minimum(1, env_ * 1.6)[:, None]
     o = mu * .42 * (1 - .66 * d) + np.tanh(x.bus) * .34 * (1 - .4 * d) + v; k = int(.05 * SR); o[-k:] *= np.linspace(1, 0, k)[:, None]; return o

@@ -1,0 +1,38 @@
+{
+ "cast": {
+  "note1": {"kind": "note", "text": "HI?", "size": 0.8},
+  "note2": {"kind": "note", "text": "YOUR\nTURN", "size": 1.1},
+  "coin": {"size": 1.1}, "coin2": {"kind": "coin", "size": 1.1}
+ },
+ "sets": {
+  "glade": {"place": "forest", "add": [{"thing": "well", "id": "well", "at": [1.2, -2.2], "size": 1.05}]}
+ },
+ "shots": [
+  {"id": "S1", "dur": 6, "set": "glade", "music": "magic", "on": {"kai": {"at": [-1.3, -0.4], "hold": "coin", "face": "well"}},
+   "do": [{"who": "kai", "does": "throw", "to": [1.2, 1, -2.2], "at": 0.7}, {"fx": "splash", "on": "well", "at": 1.6}, {"who": "coin", "does": "slide", "to": [-1.3, 2.7, -0.2], "for": 0.7, "at": 2.7}, {"who": "kai", "does": "dizzy", "at": "after coin"}, {"fx": "stars", "on": "kai", "at": "after coin"}],
+   "camera": "full kai well push",
+   "say": [{"voice": "kai", "text": "I threw a coin in the wishing well. It threw it back.", "off_screen": true}]},
+  {"id": "S2", "dur": 3, "set": "glade", "on": {"kai": {"hold": "note1", "mood": "confused", "face": "camera"}}, "camera": "mid kai push",
+   "say": [{"voice": "kai", "text": "There's a note on it."}]},
+  {"id": "S3", "dur": 5.5, "set": "glade", "time": "evening", "weather": "fireflies", "music": "sad", "on": ["kai"], "do": [{"who": "kai", "does": "read", "at": 0.3, "for": 3}, {"who": "kai", "mood": "sad", "at": "word Nobody"}],
+   "say": [{"voice": "kai", "text": "It said, \"Three hundred years. Everyone wants something. Nobody says hi.\"", "off_screen": true}]},
+  {"id": "S4", "dur": 3, "set": "glade", "time": "evening", "weather": "fireflies", "music": "warm", "on": {"kai": {"at": "in front of well", "hold": "nothing", "mood": "shy"}}, "do": [{"who": "kai", "does": "wave", "at": "word hi"}],
+   "say": [{"voice": "kai", "text": "Oh. Um... hi."}]},
+  {"id": "S5", "dur": 3.5, "set": "glade", "time": "evening", "weather": "fireflies", "music": "magic", "on": {"kai": {"at": [-1.3, -0.6], "mood": "happy", "face": "well"}}, "do": [{"fx": "splash", "on": "well", "at": 0.4}, {"fx": "splash", "on": "well", "at": 1.2}, {"fx": "sparkle", "on": "well", "at": 1.8}, {"who": "kai", "does": "clap", "at": 1.2}],
+   "camera": "full kai well push",
+   "say": [{"voice": "kai", "text": "The water did a little dance.", "off_screen": true}]},
+  {"id": "S6", "dur": 5, "set": "glade", "weather": "rain", "time": "grey", "card": "EVERY DAY", "on": {"kai": {"hold": "umbrella", "at": [-1.1, -0.6], "face": "well"}}, "do": [{"who": "kai", "does": "laugh", "at": "word jokes"}],
+   "say": [{"voice": "kai", "text": "So I came back every day. I told it jokes.", "off_screen": true}]},
+  {"id": "S7", "dur": 3.5, "set": "glade", "music": "funny", "on": {"kai": {"hold": "nothing", "at": [-0.6, -0.4]}, "milo": {"at": [-2.6, 0.2], "hold": "ice_cream", "mood": "confused"}}, "do": [{"who": "milo", "does": "enter", "at": 0}, {"who": "milo", "does": "emote", "emote": "?", "at": "after line 1 - 0.5"}],
+   "camera": "mid milo kai",
+   "say": [{"voice": "milo", "text": "Are you talking to a hole?"}]},
+  {"id": "S8", "dur": 6.5, "set": "glade", "time": "evening", "music": "magic", "on": {"kai": {"at": [-1.4, -0.6], "mood": "surprised", "face": "well"}, "note2": [0.9, 0.7, -0.9]}, "do": [{"who": "note2", "does": "rise", "by": 1.6, "for": 1.8, "at": 0.2}, {"fx": "sparkle", "on": "note2", "at": 0.4}, {"fx": "rays", "on": "note2", "at": 2}],
+   "camera": ["full kai well", {"shot": "close", "on": ["note2"], "at": "word Your", "move": "push"}],
+   "say": [{"voice": "kai", "text": "Then a new note came up. \"Your turn. One wish. A real one.\"", "off_screen": true}]},
+  {"id": "S9", "dur": 3.5, "set": "glade", "time": "evening", "music": "warm", "on": {"kai": {"hold": "coin2", "mood": "love", "face": "camera"}}, "camera": "close kai push",
+   "say": [{"voice": "kai", "text": "I wish you had more friends."}]},
+  {"id": "S10", "dur": 5.5, "set": "glade", "music": "happy", "weather": "petals", "on": {"kai": {"at": [-1.5, 0.2], "mood": "happy"}, "granny": [-2.6, -1.6], "nova": [0.1, 0.4], "milo": [2.9, -0.6], "zuri": [-0.6, -1.6]}, "crowd": {"n": 6, "does": "wave", "mood": "happy", "near": 3.6}, "do": [{"who": "nova", "does": "wave", "at": 0.6}, {"who": "zuri", "does": "wave", "at": 1}, {"who": "milo", "does": "wave", "at": 1.6}, {"who": "granny", "does": "wave", "at": 0.4}, {"fx": "splash", "on": "well", "at": 2}, {"fx": "confetti", "on": "well", "at": "word everyone"}, {"who": "kai", "does": "cheer", "at": "word everyone"}],
+   "camera": "high kai nova well milo push",
+   "say": [{"voice": "kai", "text": "The next morning, there was a queue. And everyone said hi.", "off_screen": true}]}
+ ]
+}

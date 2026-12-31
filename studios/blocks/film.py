@@ -1,4 +1,5 @@
-"""3D block films. A film is a folder in channels/<channel>/films with story.json, shots.js, sound.py and post.json."""
+"""3D block films. A film is a folder in channels/<channel>/films with story.json (the screenplay) and post.json.
+shots.js (shots drawn by hand) and sound.py (own music and effects) are only needed when a film wants something the engine doesn't do by itself."""
 import json
 import os
 import re
@@ -9,7 +10,9 @@ import numpy as np
 import soundfile as sf
 
 from core import config as C
+from core.store import lock
 from core.tools import NODE, ff
+from studios.blocks.screenplay import check, directed, words
 
 HERE = C.BASE / "studios" / "blocks"
 ENDING, TEMPLATES, FPS, SR = HERE / "ending", C.BASE / "templates", 30, 48000
@@ -18,14 +21,14 @@ ENDING, TEMPLATES, FPS, SR = HERE / "ending", C.BASE / "templates", 30, 48000
 def read(p): return json.loads(p.read_text("utf-8"))
 
 
-def places(c, film):
+def folders(c, film):
     d = ENDING if film == "ending" else c.dir / "films" / film
     if not (d / "story.json").exists(): raise SystemExit(f"{c.name} has no film called '{film}'. Run: studio films {c.id}")
     w = c.sub("film_work") / film; w.mkdir(exist_ok=True); return d, w
 
 
 def timeline(c, film):
-    d, w = places(c, film); f = w / "timeline.json"
+    d, w = folders(c, film); f = w / "timeline.json"
     if not f.exists() or f.stat().st_mtime < (d / "story.json").stat().st_mtime: raise SystemExit(f"The story is new or has changed. Run: studio voices {c.id} {film}")
     return d, w, read(f)
 
@@ -40,7 +43,7 @@ def new(c, film, template):
     t, d = TEMPLATES / (template or ""), c.dir / "films" / film
     if not template or not (t / "template.md").exists(): print("Add --template and one of these:"); templates(); return 1
     if d.exists(): raise SystemExit("That film already exists")
-    shutil.copytree(t, d, ignore=shutil.ignore_patterns("template.md")); print(f"Read {t / 'template.md'}\nThen edit the four files in {d}"); return 0
+    shutil.copytree(t, d, ignore=shutil.ignore_patterns("template.md")); print(f"Read {t / 'template.md'}\nThen write story.json and post.json in {d}. Everything a screenplay can use: studio words"); return 0
 
 
 def films(c):
@@ -54,36 +57,79 @@ def films(c):
 def voices(c, film):
     """Voices first: how long each line takes decides how long each shot is."""
     from core import timeline as TL
-    d, w = places(c, film); ep = read(d / "story.json"); who = {k: (v["voice"], v["pitch"], v["speed"]) for k, v in read(HERE / "voices.json").items()}; ids = [s["id"] for s in ep["shots"]]; code = (d / "shots.js").read_text("utf-8")
+    d, w = folders(c, film); ep = read(d / "story.json"); who = {k: (v["voice"], v["pitch"], v["speed"]) for k, v in read(HERE / "voices.json").items()}; ids = [s["id"] for s in ep["shots"]]; code = (d / "shots.js").read_text("utf-8") if (d / "shots.js").exists() else ""; cast_voices(ep, who)
     if len(set(ids)) != len(ids): raise SystemExit("Two shots have the same id in story.json")
-    for i in ids:
-        if not re.search(rf"^\s*{re.escape(i)}\s*\(", code, re.M): raise SystemExit(f"story.json has shot {i}, but shots.js doesn't")
+    for i in [s["id"] for s in ep["shots"] if not directed(s)]:
+        if not re.search(rf"^\s*{re.escape(i)}\s*\(", code, re.M): raise SystemExit(f"Shot {i} has no \"set\" or \"place\" in story.json, and shots.js doesn't draw it either")
+    if ep.get("style") not in (None, "toy", "avatar"): raise SystemExit("\"style\" in story.json can be \"avatar\" (the block look) or \"toy\" (the first look)")
+    if any(map(directed, ep["shots"])):
+        bad = check(ep, list(who), code)
+        if bad: raise SystemExit("The screenplay has mistakes:\n- " + "\n- ".join(bad) + "\nEverything you can use: studio words")
     for s in ep["shots"]:
         for q in s.setdefault("say", []):
             if q["voice"] not in who: raise SystemExit(f"Unknown voice '{q['voice']}'. You have: {', '.join(who)}")
-    TL.speak(ep, w / "v", who); tl = TL.compile_episode(ep); tl.update(fps=FPS, ending=bool(ep.get("ending"))); lips = {}
+    lines = [q for s in ep["shots"] for q in s["say"]]; said = [[q.get("speak") or q["text"], list(who[q["voice"]])] for q in lines]; memo = w / "v" / "said.json"; old = read(memo) if memo.exists() else {}
+    if json.loads(json.dumps(said)) == old.get("said") and all((w / f).exists() for f, _ in old["files"]):          # only the pictures changed: the recorded voices stay
+        for q, (f, n) in zip(lines, old["files"]): q["file"], q["len"] = f, n
+    else: TL.speak(ep, w / "v", who); memo.write_text(json.dumps({"said": said, "files": [[q["file"], q["len"]] for q in lines]}), encoding="utf-8")
+    tl = TL.compile_episode(ep); tl.update(fps=FPS, style=ep.get("style"), ending=bool(ep.get("ending")), cast=ep.get("cast") or {}, sets=ep.get("sets") or {}); lips = {}
     for s in tl["shots"]:
         for q in s["say"]:
             if q.get("off_screen"): continue              # a voice over the picture: nobody's mouth moves
-            a = np.abs(sf.read(w / q["file"])[0]); n = SR // FPS; e = np.array([a[i:i + n].mean() for i in range(0, len(a), n)]); e = np.convolve(e / np.percentile(e, 92), [.25, .5, .25], "same").clip(0, 1); lips.setdefault(q["voice"], []).append([q["t"], [round(float(x), 2) for x in e]])
+            a = np.abs(sf.read(w / q["file"])[0]); n = SR // FPS; e = np.array([a[i:i + n].mean() for i in range(0, len(a), n)]); e = np.convolve(e / np.percentile(e, 92), [.25, .5, .25], "same").clip(0, 1); lips.setdefault(q.get("who") or q["voice"], []).append([q["t"], [round(float(x), 2) for x in e]])
     tl["lips"] = lips; (w / "timeline.json").write_text(json.dumps(tl), encoding="utf-8")
     for s in tl["shots"]: print(f"  {s['id']}  {s['t0']:5.1f} - {s['t1']:5.1f}  " + " / ".join(q["text"] for q in s["say"]))
     print(f"{tl['duration']} seconds, plus the 4.5 second ending")
 
 
+def cast_voices(ep, who):
+    """A line may name a person instead of a voice: {"who": "tiny", "text": "..."}. The person's voice is in the cast: a name from voices.json, or its own settings."""
+    for k, c in (ep.get("cast") or {}).items():
+        if isinstance(c, dict) and isinstance(c.get("voice"), dict): v = c["voice"]; who[k] = (v["voice"], v.get("pitch", 0), v.get("speed", .85))
+    for s in ep["shots"]:
+        for q in s.setdefault("say", []):
+            if "voice" in q: continue
+            k = q.get("who"); c = (ep.get("cast") or {}).get(k); v = c.get("voice") if isinstance(c, dict) else None; q["voice"] = k if isinstance(v, dict) or not v and k in who else v or f"none for {k}"
+
+
 def render(d, w, *args):
-    if subprocess.run([NODE, str(HERE / "engine" / "render.mjs"), str(w / "timeline.json"), str(d / "shots.js"), *map(str, args)]).returncode: raise SystemExit("Drawing failed. The message above says why. A mistake in shots.js shows as 'film.js'.")
+    if subprocess.run([NODE, str(HERE / "engine" / "render.mjs"), str(w / "timeline.json"), str(d / "shots.js"), *map(str, args)]).returncode: raise SystemExit("Drawing failed. The message above says why. It names the shot in story.json, or 'film.js' for a mistake in shots.js.")
 
 
 def look(c, film, times=None):
     """Still pictures on one sheet, to check before the slow part."""
     from PIL import Image, ImageDraw
+    d, w = folders(c, film); f = w / "timeline.json"
+    if not f.exists() or f.stat().st_mtime < (d / "story.json").stat().st_mtime: voices(c, film)
     d, w, tl = timeline(c, film); T = [str(float(t)) for t in (times.split(",") if times else [f"{s['t0'] + (s['t1'] - s['t0']) * k:.2f}" for s in tl["shots"] for k in (.12, .5, .88)])]
     if max(map(float, T)) >= tl["duration"]: raise SystemExit(f"This film ends at {tl['duration']} seconds")
     render(d, w, w / "stills", "--stills", ",".join(T)); cols = min(6, len(T)); W, H = 270, 480; sheet = Image.new("RGB", (W * cols, H * -(-len(T) // cols))); g = ImageDraw.Draw(sheet)
     for i, t in enumerate(T):
         s = next(s["id"] for s in tl["shots"] if float(t) < s["t1"]); x, y = i % cols * W, i // cols * H; sheet.paste(Image.open(w / "stills" / f"{t}.jpg").resize((W, H)), (x, y)); g.rectangle((x, y, x + 74, y + 14), fill="black"); g.text((x + 4, y + 2), f"{s}  {t}s", fill="yellow")
     sheet.save(w / "look.jpg", quality=90); print("Open", w / "look.jpg")
+
+
+def places(only=None, time="day"):
+    """Draws every finished place from every ready camera onto one sheet for each place."""
+    all_ = {n: p["views"] for n, p in words()["places"].items()}
+    names = [n.strip() for n in only.split(",")] if only else list(all_)
+    for n in names:
+        if n not in all_: raise SystemExit(f"No place called '{n}'. There are: {', '.join(all_)}")
+    w = C.BASE / "studios" / "blocks" / "places"; w.mkdir(exist_ok=True); run = w / f"work_{time}_{names[0]}"; run.mkdir(exist_ok=True)
+    shots = [{"id": f"P{i}", "place": n, "time": time, "t0": i * 10, "t1": i * 10 + 10, "say": [], "night": time == "night"} for i, n in enumerate(names)]
+    (run / "timeline.json").write_text(json.dumps({"shots": shots, "duration": len(names) * 10, "fps": FPS, "lips": {}, "captions": [], "ending": False}), encoding="utf-8"); (run / "shots.js").write_text((HERE / "catalog.js").read_text("utf-8"), encoding="utf-8")
+    T = [(n, v, f"{i * 10 + k + .5}") for i, n in enumerate(names) for k, v in enumerate(all_[n])]; render(run, run, run / "stills", "--stills", ",".join(t for *_, t in T))
+    for n in names:
+        mine = [(v, t) for m, v, t in T if m == n]; sheet(run / "stills", [(t, f"{n}: {v}") for v, t in mine], w / f"{n}_{time}.jpg", 3 if len(mine) < 7 else 4, 360, 640)
+    print("Open", w)
+
+
+def sheet(stills, items, out, cols=6, W=270, H=480):
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (W * min(cols, len(items)), H * -(-len(items) // cols))); g = ImageDraw.Draw(im)
+    for i, (t, label) in enumerate(items):
+        x, y = i % cols * W, i // cols * H; im.paste(Image.open(stills / f"{t}.jpg").resize((W, H)), (x, y)); g.rectangle((x, y, x + 8 + 6 * len(label), y + 14), fill="black"); g.text((x + 4, y + 2), label, fill="yellow")
+    im.save(out, quality=90)
 
 
 def sound(c, film):
@@ -99,6 +145,10 @@ def sound(c, film):
 
 def build(c, film):
     """Voices, every picture, sound, ending."""
+    with lock(C.STATE / "filming.lock", wait=3 * 3600): _build(c, film)
+
+
+def _build(c, film):
     voices(c, film); d, w, _ = timeline(c, film); tmp = w / "silent_part.mp4"; render(d, w, tmp, "--workers", C.RENDER_WORKERS); os.replace(tmp, w / "silent.mp4"); sound(c, film)
 
 
@@ -107,7 +157,7 @@ def ready(c, film):
     from core import backlog, publish
     d, w, _ = timeline(c, film); v, p = w / "final.mp4", read(d / "post.json"); to = c.ready / (p.get("posted_as") or film)
     if to.exists(): raise SystemExit(f"{to} is already there. Nothing was copied.")
-    if not v.exists() or v.stat().st_mtime < max((d / f).stat().st_mtime for f in ("story.json", "shots.js", "sound.py")): raise SystemExit(f"There is no finished video of the latest version. Run: studio build {c.id} {film}")
+    if not v.exists() or v.stat().st_mtime < max((d / f).stat().st_mtime for f in ("story.json", "shots.js", "sound.py") if (d / f).exists()): raise SystemExit(f"There is no finished video of the latest version. Run: studio build {c.id} {film}")
     if not isinstance(p.get("made_for_kids"), bool): raise SystemExit("post.json: set made_for_kids to true or false. True for children's cartoons, false only if the video is really for teens or adults")
     if "CHANGE" in json.dumps(p): raise SystemExit("post.json still has text marked CHANGE")
     to.mkdir(); shutil.copy2(v, to / "video.mp4"); (to / "episode.json").write_text(json.dumps(p, ensure_ascii=False, indent=1), encoding="utf-8"); title, desc, tags = publish.texts(c, p)

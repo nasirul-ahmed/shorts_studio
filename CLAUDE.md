@@ -32,7 +32,10 @@ venv\Scripts\python studio.py <command>
 | Check Telegram taps once, now | `approvals` |
 | Check taps and phone commands every minute | `schedule approvals` |
 | From the owner's phone, in Telegram | `/pending`, `/send`, `/uploaded`, `/review`, `/help` |
+| Everything a 3D screenplay can use: people, animals, things, actions, moods, places | `words`, or `words castle` for one place's spots |
+| 3D places: draw them all, to choose from | `places`, or `places city,school --at night`. Pictures go to `studios\blocks\places` |
 | 3D films: templates, list, make | `templates`, `films roblox`, then `new`, `voices`, `look`, `build`, `sound`, `ready` (see "Making a 3D film") |
+| Film all unfilmed Cardboodles scripts of a week, one after another (run in the background) | `batch cardboard_kids <week folder>`, with `--count 3` for only three |
 | Upload without Telegram | `upload <channel> <folder>` |
 | Record a video uploaded by hand | `posted <channel> <folder> <link>` |
 | Sign in to a channel (needs the owner at the browser) | `login <channel>` |
@@ -60,11 +63,14 @@ This is for **any** Roblox-style video, whatever the trend. "In this world" is o
 
 **2. Write the script** following the template's pattern. Show the owner a table of shots, words and pictures. **Wait for his yes.**
 
-**3. Start the film** with the next number: `new roblox 04_salary --template in_this_world`. Read `studios\blocks\GUIDE.md`, then write `story.json` and `shots.js`.
+**3. Start the film** with the next number: `new roblox 04_salary --template in_this_world`. Read `studios\blocks\GUIDE.md` and run `words`, then write `story.json`: a **screenplay** with cast, sets, and for each shot who is there, what they do and what they say. The engine directs it. Don't write `shots.js` or `sound.py` unless the owner wants something the screenplay can't say.
+- **Every shot happens in a real place.** A school looks like a school, a home has rooms and furniture.
+- **Missing something?** Add the person, thing, action or place to the engine, so every later film has it. Don't build it for one film. This is a filmmaking engine, not a collection of scenes.
+- Leave out `camera` first. Write it only where the automatic choice isn't good.
 
-**4. Test pictures:** `voices roblox 04_salary`, then `look roblox 04_salary`. Open `channels\roblox\film_work\04_salary\look.jpg` and really look: heads or labels cut off, people inside each other, faces behind captions, wrong expressions, empty frames. Fix and repeat. Use `--at 3.2,3.6` for fast moments. Then show the owner. **Wait for his yes.**
+**4. Test pictures:** `look roblox 04_salary` (it records the voices itself when the words change). Open `channels\roblox\film_work\04_salary\look.jpg` and really look: heads or labels cut off, people inside each other, faces behind captions, trees or lamps in front of faces, wrong expressions, empty frames. Fix every `note:` it prints. Fix and repeat. Use `--at 3.2,3.6` for fast moments. Then show the owner. **Wait for his yes.**
 
-**5. Build:** write `sound.py`, then run `build roblox 04_salary` in the background. It's slow; estimate the time from the first progress lines. If only the sound changes later, run `sound`.
+**5. Build:** run `build roblox 04_salary` in the background. It's slow; estimate the time from the first progress lines. If only the sound changes later, run `sound`.
 
 **6. Check** `final.mp4`: length, some frames, and that there is sound. Ask the owner to watch it with sound.
 
@@ -77,7 +83,7 @@ This is for **any** Roblox-style video, whatever the trend. "In this world" is o
 3. Show the owner the pattern and one story idea. Wait for his yes.
 4. Make the first film with it. Then add that film under Examples and improve the template with what you learned.
 
-If a trend needs a new place, such as an obstacle course, see the end of `GUIDE.md`.
+If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 
 ## Audience rule
 
@@ -119,6 +125,9 @@ If a trend needs a new place, such as an obstacle course, see the end of `GUIDE.
 | `core\story.py`, `core\topics.py`, `core\research.py` | Topics and scripts |
 | `core\checks.py`, `core\backlog.py` | Final checks, `BACKLOG.html` |
 | `studios\cardboard`, `studios\gameplay`, `studios\blocks` | Filming for each style. `blocks` is the 3D engine and uses the cardboard engine's packages |
+| `studios\blocks\engine\env` | 3D worlds: surfaces, nature, streets, buildings, furniture, moving parts, finished places |
+| `studios\blocks\engine\director` | Turns `story.json` into shots: cast, props, acting, effects, camera, memory between shots |
+| `studios\blocks\screenplay.py`, `autosound.py` | Checks the screenplay; music and effects from the actions |
 | `templates\` | Patterns for 3D films |
 | `channels\<channel>\films\` | The source of each 3D film |
 | `recipes\*.md` | Kinds of story |
@@ -129,7 +138,8 @@ Before changing code, say what will change and copy the file. Afterwards run `do
 ## When something fails
 
 - **Taps do nothing:** run `approvals` once. If it prints nothing, no tap reached this PC, so tap again. Telegram keeps taps for 24 hours.
-- **"Another film is still being made" while checking taps:** a check is already running, or one was closed halfway. If nothing is running, ask the owner before removing `state\approvals.lock`.
+- **"Telegram is already being checked":** another check is running. It's free again when that one ends, even after a crash. Never delete a `.lock` file.
+- **"The words and pictures don't match":** the script check, before filming, found something viewers can't see. Fix `scenes.json`. Use `--anyway` only if the owner wants it filmed as it is.
 - **YouTube sign-in expired:** the owner runs `login <channel>` again.
 - **"Stopped: signed in to ...":** the wrong channel was chosen. Run `login` again. Never bypass this check.
 - **Anything else:** run `doctor` and read the error on screen.

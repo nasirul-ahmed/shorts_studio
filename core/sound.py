@@ -5,7 +5,7 @@ import zlib
 import mido
 import numpy as np
 import soundfile as sf
-from scipy.signal import butter, sosfilt
+from scipy.signal import butter, fftconvolve, sosfilt
 
 from core import config as C
 from core.tools import NODE, ff
@@ -109,7 +109,7 @@ def make_sound(tl, title, folder, effects, bed=None, **style):
         for q in s["say"]:
             a = sf.read(folder / q["file"], always_2d=True)[0]; i = int(q["t"] * SR); e = min(n, i + len(a)); voice[i:e] += a[: e - i]
     voice = sosfilt(butter(2, 110, "high", fs=SR, output="sos"), voice, axis=0); win = int(.22 * SR)
-    env = np.convolve(np.abs(voice[:, 0]) > .02, np.ones(win) / win, "same").clip(0, 1); duck = np.minimum(1, env * 1.6)[:, None]
+    env = fftconvolve((np.abs(voice[:, 0]) > .02).astype(float), np.ones(win) / win, "same").clip(0, 1); duck = np.minimum(1, env * 1.6)[:, None]
     mix = music * .5 * (1 - .68 * duck) + effects(tl, n, folder) * .4 * (1 - .45 * duck) + voice + (0 if bed is None else np.pad(bed[:n], ((0, max(0, n - len(bed))), (0, 0))) * (1 - .6 * duck)); f = int(.12 * SR); mix[-f:] *= np.linspace(1, 0, f)[:, None]
     raw, out = folder / "mix_raw.wav", folder / "mix.wav"; sf.write(raw, np.tanh(mix * 1.1), SR)
     ff("-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", out)

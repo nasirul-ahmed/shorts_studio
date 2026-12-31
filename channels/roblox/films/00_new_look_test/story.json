@@ -1,0 +1,20 @@
+{
+ "style": "avatar",
+ "sets": {"park": {"place": "park"}},
+ "shots": [
+  {"id": "S1", "dur": 3, "set": "park", "music": "funny", "on": {"nova": {"at": "right"}, "kai": {"at": [-6, -1.4]}},
+   "do": [{"who": "kai", "does": "walk", "to": "left", "at": 0}, {"who": "nova", "does": "wave", "at": 1.4}],
+   "camera": "wide kai nova push"},
+  {"id": "S2", "dur": 2.5, "set": "park", "camera": "mid kai nova hold",
+   "do": [{"who": "nova", "does": "point", "to": "kai", "at": "word walk"}],
+   "say": [{"who": "nova", "text": "Why do you walk like that?", "mood": "confused", "to": "kai"}]},
+  {"id": "S3", "dur": 2, "set": "park", "camera": "close kai push",
+   "do": [{"who": "kai", "does": "look_down", "at": "after line 1 - 0.3"}],
+   "say": [{"who": "kai", "text": "Nova... look at your hands.", "mood": "neutral", "to": "nova"}]},
+  {"id": "S4", "dur": 2, "set": "park", "camera": "face nova push",
+   "do": [{"who": "nova", "mood": "surprised", "at": 0.5}, {"who": "nova", "does": "gasp", "at": 0.5}],
+   "say": [{"who": "nova", "text": "I'm a block?!", "to": "camera"}]},
+  {"id": "S5", "dur": 3, "set": "park", "camera": "full kai nova hold",
+   "do": [{"who": "nova", "does": "faint", "at": 0.3}, {"who": "kai", "does": "jump", "at": 1.0}, {"who": "kai", "mood": "surprised", "at": 1.0}]}
+ ]
+}

@@ -1,13 +1,21 @@
 {
+ "cast": {
+  "rich": {"kind": "boss", "label": "$200K"},
+  "busy": {"kind": "teacher", "label": "$90K"}
+ },
+ "sets": {
+  "street": {"place": "city", "options": {"traffic": 0}},
+  "class": {"place": "classroom", "options": {"board": "MONEY"}}
+ },
  "shots": [
-  {"id": "X1", "dur": 3.5, "say": [
-    {"voice": "kai", "text": "In this world, your salary floats above your head.", "off_screen": true}
-  ]},
-  {"id": "X2", "dur": 3, "say": [
-    {"voice": "nova", "text": "Wait... yours says zero?"}
-  ]},
-  {"id": "X3", "dur": 3, "say": [
-    {"voice": "kai", "text": "It's my first day!"}
-  ]}
+  {"id": "X1", "dur": 3.5, "set": "street", "on": ["busy", "kai", "rich"],
+   "do": [{"who": "kai", "does": "label", "text": "$0", "at": "word salary"}, {"who": "kai", "mood": "surprised", "at": "word salary"}],
+   "say": [{"voice": "kai", "text": "In this world, your salary floats above your head.", "off_screen": true}]},
+  {"id": "X2", "dur": 3, "set": "class", "on": {"nova": "left", "kai": {"at": "right", "mood": "shy"}},
+   "do": [{"who": "nova", "does": "point", "to": "kai", "at": "word yours"}],
+   "say": [{"voice": "nova", "text": "Wait... yours says zero?", "mood": "confused"}]},
+  {"id": "X3", "dur": 3, "place": "park", "time": "evening", "music": "happy", "on": ["kai", "zuri"],
+   "do": [{"who": "kai", "does": "cheer", "at": "after line 1 - 0.8"}, {"who": "zuri", "does": "clap", "at": "after line 1 - 0.8"}, {"fx": "confetti", "at": "after line 1 - 0.8"}],
+   "say": [{"voice": "kai", "text": "It's my first day!", "mood": "happy"}]}
  ]
 }

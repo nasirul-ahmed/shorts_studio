@@ -1,0 +1,108 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Whatever Nova says on the weather, happens.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Today, a small chance of pancakes."
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We had a very good breakfast.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Ask for syrup! ASK FOR SYRUP!"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "But one day, somebody laughed at her hair.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Tomorrow... everybody gets their OWN cloud."
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Nova, are you okay?"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Nobody ever asks how MY weather is."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So we asked her every day.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5.0,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "Tomorrow, sunny. With a very small chance of cows."
+    }
+   ]
+  }
+ ]
+}

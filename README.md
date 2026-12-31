@@ -115,8 +115,10 @@ It shows you the script first, then test pictures, then makes the video.
 | Step | Command |
 |---|---|
 | See the templates | `.\studio templates` |
+| See the ready-made places | `.\studio places`, or `.\studio places city,school --at night`. Pictures go to `studios\blocks\places` |
 | Start | `.\studio new roblox 04_salary --template in_this_world` |
-| Write | Edit `story.json`, `shots.js`, `sound.py`, `post.json` in `channels\roblox\films\04_salary` |
+| See everything a story can use | `.\studio words`, or `.\studio words castle` for one place |
+| Write | Edit `story.json` (the screenplay) and `post.json` in `channels\roblox\films\04_salary` |
 | Voices and timing | `.\studio voices roblox 04_salary` |
 | Test pictures | `.\studio look roblox 04_salary`, then open `channels\roblox\film_work\04_salary\look.jpg` |
 | Make it (slow) | `.\studio build roblox 04_salary` |
@@ -196,7 +198,9 @@ Every video has a folder in `channels\<channel>\runs` with one file for each ste
 | `timeline.json`, `mix.wav`, `video.mp4` | Voices, timing, music, film | No |
 | `sheet.jpg` | 15 frames for the final check | Once per video |
 
-**Fix one scene yourself:** `.\studio write cardboard_kids` stops after the script. Edit `scenes.json`, then `.\studio film cardboard_kids <that folder>`. Filming again never asks Claude for a new script.
+**Fix one scene yourself:** `.\studio write cardboard_kids` stops after the script. Edit `scenes.json`, then `.\studio film cardboard_kids <that folder>`. Filming again never asks Claude for a new script, but Claude checks that the words match the pictures first.
+
+**Film a whole week of Cardboodles scripts:** `.\studio batch cardboard_kids channels\cardboard_kids\scripts\2027-01-01`. It skips videos already filmed and scripts with problems, and tells you in Telegram at the end. Add `--count 3` to make only three.
 
 ## Change things
 
@@ -225,7 +229,8 @@ Copy a folder in `channels`, delete its `state`, `runs`, `ready_to_post`, `needs
 | "isn't signed in to YouTube" or `invalid_grant` | `.\studio login <channel>`. If it happens weekly, publish the Google app (Part 2, step 4) |
 | "belongs to ..." | The sign-in is for another channel. Run `.\studio login <channel>` and pick the right one |
 | "no unused gameplay left" | Add a recording |
-| "Another film is still being made" but nothing is running | Delete `state\filming.lock` |
+| "Another film is still being made" | Wait. The next film starts when it ends, even after a crash |
+| "The words and pictures don't match" | Fix that shot in `scenes.json`, or add `--anyway` to film it as it is |
 | Cardboard filming is slow | The log's `Graphics:` line should name your graphics card, not SwiftShader |
 | Many videos held back | Open `problems.txt` in `needs_review` |
 

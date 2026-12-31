@@ -1,0 +1,110 @@
+{
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In this world, the sun can't set until everyone hears goodnight.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Tonight, it got stuck.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "nova",
+     "text": "It's midnight! Who did we forget?"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 6.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I said goodnight to my neighbour. The dog. Even a lamp post.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "zuri",
+     "text": "It's still not moving!"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "milo",
+     "text": "Goodnight, my left shoe!"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 5.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then I climbed up and saw it. The sun looked sad.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Goodnight, Sun."
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It smiled. And down it went.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.0,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Nobody had ever said it to him.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

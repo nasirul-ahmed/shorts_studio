@@ -11,9 +11,12 @@
   studio story     <channel>             show the current story and what comes next
   studio write     <channel>             stop after the script, so you can read or edit scenes.json
   studio film      <channel> <folder>    film a run's scenes.json (again)
+  studio batch     <channel> <folder>    film every script in a week's folder that isn't filmed yet  [--count 3]
   studio upload    <channel> <folder>    upload a finished folder  [--privacy private]
 
   studio templates                       list the video patterns for 3D films
+  studio places                          draw every ready-made 3D place, to choose from  [city,school] [--at night]
+  studio words                           list every person, animal, thing, action, mood and place a 3D film can use  [castle]
   studio films     <channel>             list 3D films and how far each one is
   studio new       <channel> <film> --template <name>   start a 3D film
   studio voices    <channel> <film>      record its voices and work out the timing
@@ -121,7 +124,7 @@ def run(argv):
 def main(argv):
     if not argv: return menu()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, usage="studio <command> [channel] ...")
-    p.add_argument("command", choices="doctor channels telegram login make plan story write film upload live pause schedule outro approvals phone approve posted backlog templates films new voices look build sound ready".split()); p.add_argument("target", nargs="?"); p.add_argument("folder", nargs="?", type=Path); p.add_argument("link", nargs="?"); p.add_argument("--idea"); p.add_argument("--template"); p.add_argument("--at"); p.add_argument("--privacy", choices=("private", "unlisted", "public")); p.add_argument("--log", action="store_true", help=argparse.SUPPRESS)
+    p.add_argument("command", choices="doctor channels telegram login make plan story write film batch upload live pause schedule outro approvals phone approve posted backlog templates places words films new voices look build sound ready".split()); p.add_argument("target", nargs="?"); p.add_argument("folder", nargs="?", type=Path); p.add_argument("link", nargs="?"); p.add_argument("--idea"); p.add_argument("--template"); p.add_argument("--at"); p.add_argument("--count", type=int); p.add_argument("--anyway", action="store_true", help="film even if the script check finds a problem"); p.add_argument("--privacy", choices=("private", "unlisted", "public")); p.add_argument("--log", action="store_true", help=argparse.SUPPRESS)
     a = p.parse_args(argv); k = a.command
     if k == "doctor": return doctor()
     if k == "channels": [print(f"{i:20} {C.channel(i).name}") for i in C.all_ids()]; return 0
@@ -129,13 +132,15 @@ def main(argv):
     if k == "schedule": return schedule(a.target != "off", a.target != "approvals") if a.target in ("on", "off", "approvals") else p.error("use: studio schedule on, approvals or off")
     if k == "backlog": from core.backlog import show as b; b(); return 0
     if k == "outro": from studios.cardboard.studio import make_outro; print("Saved", make_outro()); return 0
+    if k == "places": from studios.blocks.film import places; places(a.target, a.at or "day"); return 0
+    if k == "words": from studios.blocks.screenplay import show; show(a.target); return 0
     if k == "templates": from studios.blocks.film import templates; templates(); return 0
     from core import run as R, story
     if k == "phone": return R.phone()
     if k == "approvals":
         from core.store import lock
         try:
-            with lock(C.STATE / "approvals.lock", stale=3600): return R.approvals()
+            with lock(C.STATE / "approvals.lock", busy="Telegram is already being checked."): return R.approvals()
         except RuntimeError as e: print(e); return 0
     if not a.target: p.error(f"which channel? You have: {', '.join(C.all_ids())}")
     c = C.channel(a.target)
@@ -154,6 +159,10 @@ def main(argv):
         if r["parts"] == 1: print(f"The recipe {c.recipe} makes stand-alone videos, so there is nothing to plan."); return 1
         R.new_story(c, r, a.idea); return 0
     if k == "write": d = R.write(c, a.idea); print(f"Read or edit: {d / 'scenes.json'}\nThen run: studio film {c.id} \"{d}\""); return 0
+    if k == "batch":
+        if c.studio != "cardboard": print(f"{c.name} films need their own shots.js, so they are made one by one: studio new"); return 1
+        if not a.folder or not a.folder.is_dir(): p.error(f"give the week's folder, for example {c.dir / 'scripts'}\\2027-01-01")
+        return R.batch(c, a.folder.resolve(), a.count, a.anyway)
     if k in ("film", "upload", "approve", "posted"):
         if not a.folder or not a.folder.is_dir(): p.error(f"give the folder, for example {c.runs if k == 'film' else c.ready}\\...")
         if k == "approve": return R.approve(c, a.folder.resolve())
@@ -164,6 +173,9 @@ def main(argv):
         if k == "upload": return R.send(c, a.folder.resolve(), a.privacy)
         ep = load(a.folder / "scenes.json"); rec = story.recipe(c.recipe); bad = [b for b in story.problems(ep, rec, C.studio(c), c, {})]
         if bad: print("scenes.json needs fixes:\n- " + "\n- ".join(bad)); return 1
+        if not a.anyway:
+            print("Checking the script"); bad = story.picture_problems(ep, C.studio(c), c, {})
+            if bad: print("Not filmed. The words and pictures don't match:\n- " + "\n- ".join(bad) + "\nFix scenes.json, or add --anyway to film it as it is."); return 1
         return 0 if R.film(c, a.folder.resolve()) else 1
     if k == "make": return 0 if R.make(c, a.idea) else 1
 

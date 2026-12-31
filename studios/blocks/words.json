@@ -1,0 +1,1174 @@
+{
+ "key": "4a4db0dbc07135a4fe9565b029d3b11640e8dcf3",
+ "people": [
+  "kai",
+  "zuri",
+  "milo",
+  "nova",
+  "boss",
+  "grandpa",
+  "granny",
+  "teacher",
+  "doctor",
+  "chef",
+  "king",
+  "queen",
+  "guard",
+  "police",
+  "farmer",
+  "astronaut",
+  "wizard",
+  "pirate",
+  "ninja",
+  "person",
+  "child",
+  "dog",
+  "puppy",
+  "cat",
+  "black_cat",
+  "cow",
+  "sheep",
+  "pig",
+  "rabbit",
+  "fox",
+  "bear",
+  "lion",
+  "tiger",
+  "horse",
+  "unicorn",
+  "mouse",
+  "elephant",
+  "dinosaur",
+  "dragon",
+  "duck",
+  "chicken",
+  "chick",
+  "penguin",
+  "bird",
+  "owl",
+  "parrot",
+  "robot",
+  "alien",
+  "zombie",
+  "ghost",
+  "slime",
+  "monster",
+  "snowman"
+ ],
+ "things": [
+  "ball",
+  "book",
+  "box",
+  "gift",
+  "phone",
+  "laptop",
+  "pizza",
+  "sandwich",
+  "burger",
+  "cake",
+  "ice_cream",
+  "donut",
+  "cookie",
+  "apple",
+  "banana",
+  "carrot",
+  "popcorn",
+  "toast",
+  "egg",
+  "cup",
+  "bottle",
+  "fish",
+  "bone",
+  "balloon",
+  "umbrella",
+  "flower",
+  "letter",
+  "note",
+  "sign",
+  "map",
+  "banner",
+  "blackboard",
+  "screen",
+  "pencil",
+  "trophy",
+  "coin",
+  "key",
+  "gem",
+  "chest",
+  "lantern",
+  "torch",
+  "candle",
+  "wand",
+  "sword",
+  "broom",
+  "hammer",
+  "camera",
+  "microphone",
+  "guitar",
+  "drum",
+  "bell",
+  "clock",
+  "suitcase",
+  "bag",
+  "pillow",
+  "blanket",
+  "teddy",
+  "star",
+  "heart",
+  "cloud",
+  "sun",
+  "moon",
+  "well",
+  "campfire",
+  "tent",
+  "rocket",
+  "ufo",
+  "boat",
+  "plane",
+  "machine",
+  "podium",
+  "stage",
+  "portal",
+  "throne",
+  "crate",
+  "rocks"
+ ],
+ "big_things": [
+  "chair",
+  "bench",
+  "sofa",
+  "armchair",
+  "bed",
+  "officeChair",
+  "table",
+  "schoolDesk",
+  "officeDesk",
+  "bookshelf",
+  "tv",
+  "wardrobe",
+  "floorLamp",
+  "potPlant",
+  "rug",
+  "lockers",
+  "till",
+  "booth",
+  "picture",
+  "toys",
+  "wardBed",
+  "tree",
+  "pine",
+  "palm",
+  "blossom",
+  "bush",
+  "rock",
+  "hedge",
+  "fountain",
+  "slide",
+  "swings",
+  "bin",
+  "postbox",
+  "hydrant",
+  "cone",
+  "barrier",
+  "planter",
+  "streetlight",
+  "trafficLight",
+  "busStop",
+  "fence",
+  "house",
+  "shop",
+  "cafe",
+  "car",
+  "taxi",
+  "bus",
+  "truck",
+  "van"
+ ],
+ "wear": [
+  "crown",
+  "hat",
+  "party_hat",
+  "wizard_hat",
+  "chef_hat",
+  "helmet",
+  "cap",
+  "bow",
+  "halo",
+  "glasses",
+  "sunglasses",
+  "moustache",
+  "scarf",
+  "cape",
+  "medal",
+  "badge",
+  "tie"
+ ],
+ "moods": [
+  "neutral",
+  "happy",
+  "excited",
+  "sad",
+  "crying",
+  "angry",
+  "scared",
+  "surprised",
+  "worried",
+  "shy",
+  "proud",
+  "smug",
+  "tired",
+  "bored",
+  "love",
+  "confused",
+  "sick",
+  "brave",
+  "sleepy",
+  "evil"
+ ],
+ "does": [
+  "walk",
+  "run",
+  "sneak",
+  "enter",
+  "exit",
+  "follow",
+  "chase",
+  "upstairs",
+  "slide",
+  "roll",
+  "fly",
+  "float",
+  "jump_to",
+  "fall_from_sky",
+  "teleport",
+  "wave",
+  "point",
+  "nod",
+  "shake_head",
+  "shrug",
+  "clap",
+  "cheer",
+  "think",
+  "facepalm",
+  "hands_on_hips",
+  "cross_arms",
+  "bow",
+  "salute",
+  "beg",
+  "stop",
+  "hush",
+  "whisper",
+  "count",
+  "hand_up",
+  "laugh",
+  "cry",
+  "gasp",
+  "shiver",
+  "stomp",
+  "faint",
+  "sigh",
+  "yawn",
+  "sneeze",
+  "dizzy",
+  "jump",
+  "hop",
+  "spin",
+  "flip",
+  "dance",
+  "sit",
+  "kneel",
+  "stand",
+  "lie",
+  "sleep",
+  "nap",
+  "trip",
+  "hide",
+  "peek",
+  "stretch",
+  "freeze",
+  "wobble",
+  "shake",
+  "knock",
+  "squash",
+  "pop_up",
+  "appear",
+  "vanish",
+  "grow",
+  "shrink",
+  "rise",
+  "sink",
+  "eat",
+  "drink",
+  "read",
+  "type",
+  "write",
+  "dig",
+  "sweep",
+  "pull",
+  "push",
+  "lift",
+  "play_guitar",
+  "sing",
+  "look_around",
+  "look_up",
+  "look_down",
+  "wake",
+  "high_five",
+  "hug",
+  "shake_hands",
+  "pat",
+  "bump",
+  "take",
+  "pick_up",
+  "give",
+  "drop",
+  "put_down",
+  "throw",
+  "show",
+  "turn",
+  "look_at",
+  "wait",
+  "feel",
+  "emote",
+  "label",
+  "battery",
+  "wear",
+  "take_off"
+ ],
+ "needs_other": [
+  "high_five",
+  "hug",
+  "shake_hands",
+  "pat",
+  "bump"
+ ],
+ "effects": [
+  "confetti",
+  "sparkle",
+  "smoke",
+  "dust",
+  "fire",
+  "splash",
+  "boom",
+  "stars",
+  "hearts",
+  "coins",
+  "rays",
+  "ring",
+  "lightning",
+  "flash",
+  "shake",
+  "dark",
+  "lights_on",
+  "night_falls",
+  "sun_rises",
+  "evening_falls",
+  "clouds_over"
+ ],
+ "weather": [
+  "rain",
+  "snow",
+  "leaves",
+  "petals",
+  "ash",
+  "fireflies",
+  "bubbles",
+  "embers",
+  "wind"
+ ],
+ "emotes": [
+  "!",
+  "?",
+  "...",
+  "zzz",
+  "love",
+  "angry",
+  "idea",
+  "music"
+ ],
+ "camera": [
+  "face",
+  "close",
+  "mid",
+  "full",
+  "wide",
+  "low",
+  "high",
+  "top",
+  "side",
+  "back",
+  "over",
+  "pov"
+ ],
+ "camera_moves": [
+  "push",
+  "pull",
+  "left",
+  "right",
+  "up",
+  "down",
+  "orbit",
+  "hold",
+  "shake",
+  "follow"
+ ],
+ "floor": [
+  "left",
+  "right",
+  "far left",
+  "far right",
+  "middle",
+  "centre",
+  "center",
+  "front",
+  "back",
+  "back left",
+  "back right",
+  "front left",
+  "front right",
+  "off left",
+  "off right",
+  "off back",
+  "off front"
+ ],
+ "times": [
+  "day",
+  "evening",
+  "night",
+  "grey"
+ ],
+ "env": [
+  "rng",
+  "shade",
+  "info",
+  "surface",
+  "Builder",
+  "thing",
+  "light",
+  "World",
+  "make",
+  "place",
+  "ground",
+  "tufts",
+  "flowers",
+  "tree",
+  "bush",
+  "hedge",
+  "rock",
+  "mountain",
+  "hill",
+  "horizon",
+  "clouds",
+  "water",
+  "river",
+  "road",
+  "crossRoad",
+  "streetlight",
+  "trafficLight",
+  "bench",
+  "bin",
+  "hydrant",
+  "postbox",
+  "planter",
+  "fence",
+  "car",
+  "traffic",
+  "busStop",
+  "sign",
+  "cone",
+  "barrier",
+  "parking",
+  "fountain",
+  "slide",
+  "swings",
+  "umbrella",
+  "cafe",
+  "skyline",
+  "window",
+  "wall",
+  "doorway",
+  "roof",
+  "flatRoof",
+  "awning",
+  "stairs",
+  "railing",
+  "balcony",
+  "_shell",
+  "shop",
+  "flats",
+  "office",
+  "house",
+  "schoolFront",
+  "hospitalFront",
+  "diner",
+  "food",
+  "room",
+  "outlook",
+  "chair",
+  "schoolDesk",
+  "board",
+  "bookshelf",
+  "lockers",
+  "sofa",
+  "armchair",
+  "table",
+  "tv",
+  "rug",
+  "floorLamp",
+  "pendant",
+  "picture",
+  "potPlant",
+  "kitchen",
+  "bed",
+  "bedside",
+  "wardrobe",
+  "toys",
+  "wardBed",
+  "curtainRail",
+  "shopShelf",
+  "till",
+  "booth",
+  "officeDesk",
+  "officeChair",
+  "clock",
+  "bunting",
+  "door",
+  "slidingDoor",
+  "gate",
+  "lift",
+  "mover",
+  "spinner",
+  "bridge",
+  "ramp"
+ ],
+ "places": {
+  "city": {
+   "spots": [
+    "crossing",
+    "left",
+    "right",
+    "shops",
+    "shops2",
+    "cafe",
+    "corner",
+    "park",
+    "park2"
+   ],
+   "views": [
+    "street",
+    "wide",
+    "shops",
+    "corner",
+    "cafe",
+    "low",
+    "park"
+   ],
+   "stairs": false
+  },
+  "suburb": {
+   "spots": [
+    "gate",
+    "path",
+    "left",
+    "right",
+    "porch",
+    "road",
+    "lawn"
+   ],
+   "views": [
+    "home",
+    "wide",
+    "two",
+    "road",
+    "lawn"
+   ],
+   "stairs": false
+  },
+  "home": {
+   "spots": [
+    "sofa",
+    "living",
+    "living2",
+    "door",
+    "stairs",
+    "kitchen",
+    "kitchen2",
+    "bed",
+    "bed2",
+    "landing",
+    "landing2"
+   ],
+   "views": [
+    "all",
+    "living",
+    "kitchen",
+    "bedroom",
+    "landing",
+    "stairs"
+   ],
+   "stairs": true
+  },
+  "school": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "door",
+    "steps"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "two",
+    "low",
+    "side",
+    "gate"
+   ],
+   "stairs": false
+  },
+  "classroom": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "board",
+    "front",
+    "desk1",
+    "desk2",
+    "door"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "board",
+    "windows",
+    "door",
+    "close"
+   ],
+   "stairs": false
+  },
+  "hallway": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "lockers",
+    "low"
+   ],
+   "stairs": false
+  },
+  "hospital": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "door"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "two"
+   ],
+   "stairs": false
+  },
+  "ward": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "bed1",
+    "bed2",
+    "beside"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "bed",
+    "bed1"
+   ],
+   "stairs": false
+  },
+  "supermarket": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "till",
+    "aisle"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "aisle",
+    "till"
+   ],
+   "stairs": false
+  },
+  "restaurant": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "counter",
+    "stool"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "counter"
+   ],
+   "stairs": false
+  },
+  "office": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "boss"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "boss"
+   ],
+   "stairs": false
+  },
+  "lobby": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "lift",
+    "up1",
+    "up2"
+   ],
+   "views": [
+    "all",
+    "front",
+    "floor1",
+    "floor2"
+   ],
+   "stairs": true
+  },
+  "park": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "fountain",
+    "fountain2",
+    "bench"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "fountain"
+   ],
+   "stairs": false
+  },
+  "beach": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "water"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "sea"
+   ],
+   "stairs": false
+  },
+  "river": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "bridge",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "bridge"
+   ],
+   "stairs": false
+  },
+  "obby": {
+   "spots": [
+    "start",
+    "left",
+    "right",
+    "finish",
+    "finish2",
+    "spinner"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "back",
+    "finish"
+   ],
+   "stairs": false
+  },
+  "studio": {
+   "spots": [
+    "middle",
+    "desk",
+    "left",
+    "right",
+    "front"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "close"
+   ],
+   "stairs": false
+  },
+  "rooftop": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "edge"
+   ],
+   "views": [
+    "front",
+    "wide",
+    "over"
+   ],
+   "stairs": false
+  },
+  "forest": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "jungle": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "desert": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "snow": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "farm": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "moon": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "volcano": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "underwater": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "castle": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "candy": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "cave": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "clouds": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "stadium": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "far"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "bedroom": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "bed",
+    "window",
+    "desk"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "livingroom": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "sofa",
+    "tv"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "kitchen": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "stove"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "library": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "desk"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "lab": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "machine",
+    "bench"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "throne_room": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "throne",
+    "carpet"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "spaceship": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back",
+    "controls"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "theatre": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "gym": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  },
+  "haunted_house": {
+   "spots": [
+    "middle",
+    "left",
+    "right",
+    "back"
+   ],
+   "views": [
+    "front",
+    "wide"
+   ],
+   "stairs": false
+  }
+ }
+}

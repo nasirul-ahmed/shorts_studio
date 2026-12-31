@@ -120,7 +120,43 @@ def problems(ep, r, st, c, ctx):
     return bad + st.validate(ep, c, ctx) + unsuitable(said, r)
 
 
+def picture_problems(ep, st, c, ctx):
+    """Reads the script before filming: can a viewer see what the words talk about? Costs one short question to Claude."""
+    if not getattr(st, "MATCH", "") or not C.AI_REVIEW: return []
+    shots = [{"shot": i, **{k: v for k, v in s.items() if v not in ([], None, "", "none")}} for i, s in enumerate(ep["shots"], 1)]
+    r = ask_json(f"""Check the script of a short film before it is filmed. Will the pictures show the story that the words tell?
+
+HOW THE PICTURES WORK
+{st.MATCH}
+
+WHAT CAN BE FILMED
+{st.describe(c, ctx)}
+
+First name the one to three things or characters the story is mainly about: who or what has the problem, and what they want or lose. For each, say in which shots it can really be seen. Then list the problems.
+
+A problem is serious only if a viewer who watches the whole film can't follow the story:
+- Something the story is mainly about is never seen, or can't be seen the way the words need.
+- The problem is solved in words only: the last shots show it still unsolved, such as something that went home still standing there.
+Everything else is not serious: one shot that doesn't fit, how something moves, an object mentioned once, a joke's detail. Imagination and pretend play, feelings, sounds, and a narrator filling a gap aren't problems at all.
+
+TITLE: {ep['title']}
+SHOTS: {json.dumps(shots, ensure_ascii=False)}
+
+Reply with JSON only: {{"about": [{{"thing": "", "seen": "in which shots, or never"}}], "problems": [{{"text": "shot 4: short plain sentence, and how to fix it with what can be filmed", "serious": true or false}}]}}""", lambda d: [] if isinstance(d.get("problems"), list) and all(isinstance(p, dict) and isinstance(p.get("text"), str) and isinstance(p.get("serious"), bool) for p in d["problems"]) else ["problems must be a list of objects with text and serious"], tries=2, what="script check")
+    for p in r["problems"]:
+        if not p["serious"]: print(f"  note: {p['text']}", flush=True)
+    return [p["text"] for p in r["problems"] if p["serious"]]
+
+
 def write(c, r, topic, season=None, tries=4):
+    asked = 0
+
+    def check(e):
+        nonlocal asked
+        bad = problems(e, r, st, c, ctx)
+        if bad or asked == 2: return bad                    # after two rounds the check of the finished film decides
+        asked += 1; return picture_problems(e, st, c, ctx)
+
     st = C.studio(c); ctx = st.prepare(c); hist = [h["title"] for h in load(c.history, [])][-20:]
     kids = '\n- made_for_kids: true if children under 13 are a main audience (young characters, simple language, child-like themes), false only if it is clearly made for teens or older. When unsure, true. Put the reason in "audience_reason".' if r["made_for_kids"] == "per_video" else ""
     ep = ask_json(f"""{r['episode']}
@@ -138,7 +174,7 @@ LIMITS: {r['shots'][0]}-{r['shots'][1]} shots, 1.5-5 s each, {r['seconds'][0]}-{
 EXAMPLE OF THE FORMAT. Never reuse its story.
 {st.example()}
 
-Reply with the JSON object only.""", lambda e: problems(e, r, st, c, ctx), images=ctx.get("images", ()), tries=tries, what="script")
+Reply with the JSON object only.""", check, images=ctx.get("images", ()), tries=tries, what="script")
     ep["made_for_kids"] = True if r["made_for_kids"] == "yes" else ep["made_for_kids"]; ep["idea"], ep["subject"] = topic.get("idea"), topic.get("subject")
     if season:
         n = season["next"]; ep["title"] = f"{season['episodes'][n - 1]['title']} | {season['title']} Part {n}"[:98]; ep["description"] = f"Part {n} of {season['parts']} of \"{season['title']}\".\n\n{ep['description']}"; ep["season"], ep["part"] = season["id"], n

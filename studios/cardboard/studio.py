@@ -128,6 +128,11 @@ def filmed(c, ep, ctx=None):
 REVIEW = """This is a cardboard stop-motion Short for children aged 3-7. The last few frames are the standard closing card with a subscribe sign; judge the story before it.
 Fail it only for a real problem: a main character's face hidden or cut off in several frames, unreadable captions, an empty picture, a story that makes no sense, or anything frightening, unkind, unsafe for a child to copy, or resembling a known character or brand."""
 FREEZE = 1.0
+MATCH = """- Each shot shows ONLY its place, characters and props. Anything else that is talked about can't be seen. The place descriptions are complete: a place has no other objects.
+- In "space" the characters stand ON the moon: it is only the purple ground under them. The moon is never seen as a round thing in the sky, has no face, and can't be looked at, covered, woken or put to sleep. The planets and stars there are painted background.
+- Every character always has a normal soft shadow on the ground. Shadows can't be missing, move or act.
+- A prop that is "still", "bounce", "shake", "float" or "spin" stays where it is. "fly_up" leaves the picture. Two props move separately: one never rides in or on another.
+- Characters can't hold, wear or carry props, but they can stand beside them. An opened prop shows no contents, unless a character or prop in the same shot pops up."""
 
 
 def doctor(line):

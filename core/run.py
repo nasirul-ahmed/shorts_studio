@@ -75,6 +75,28 @@ def film(c, d):
     step(f"Done in {(time.time() - t0) / 60:.1f} min: {where}"); return not bad
 
 
+def batch(c, week, count=None, anyway=False):
+    """Films every script in a week's folder that hasn't been filmed, one after another. One bad script doesn't stop the rest."""
+    r, st = story.recipe(c.recipe), C.studio(c); todo = [d for d in sorted(week.iterdir()) if (d / "scenes.json").exists()]; done, skipped, failed = [], [], 0
+    if not todo: print(f"There are no scripts with a scenes.json in {week}"); return 1
+    for d in todo:
+        if count and len(done) >= count: break
+        ep = load(d / "scenes.json"); made = [h for h in load(c.history, []) if h["title"] == ep.get("title")]
+        if any(not h["held"] for h in made) or any(x["title"] == ep.get("title") and x["state"] != "Needs review" for x in backlog.rows(c)): step(f"{d.name}: already filmed"); continue
+        if made and f"{datetime.fromtimestamp((d / 'scenes.json').stat().st_mtime):%Y-%m-%d %H:%M}" <= made[-1]["made"]: skipped.append(f"{d.name}: held back before, and the script hasn't changed since"); step(skipped[-1]); continue
+        bad = story.problems(ep, r, st, c, {})
+        if not bad and not anyway: step(f"{d.name}: checking the script"); bad = story.picture_problems(ep, st, c, {})
+        if bad: skipped.append(f"{d.name}: {'; '.join(bad)}"); step(f"Not filmed. {skipped[-1]}"); continue
+        run = c.runs / f"{d.name}_{datetime.now():%m%d%H%M%S}"; run.mkdir(); save(run / "scenes.json", ep); step(f"Filming {d.name}: {ep['title']}")
+        try: ok = film(c, run); failed = 0
+        except Exception as e:
+            ok = False; failed += 1; skipped.append(f"{d.name}: {type(e).__name__}: {str(e)[:200]}"); step(f"Stopped. {skipped[-1]}")
+            if failed == 2: step("Two in a row went wrong, so the rest wait."); break
+            continue
+        done.append(d.name) if ok else skipped.append(f"{d.name}: held back after filming, see needs_review")
+    text = f"🎞 {c.name}: {len(done)} filmed" + ("\n\nNot ready:\n- " + "\n- ".join(skipped) if skipped else ""); step(text); telegram.say_long(text); return 1 if skipped else 0
+
+
 def make(c, wish=None):
     if film(c, write(c, wish)): return True
     step("Trying once more with a new script"); return film(c, write(c, wish))
@@ -99,7 +121,7 @@ def phone(every=30):
     step(f"Checking Telegram every {every} seconds. Keep this window open. Closing it goes back to every minute.")
     while load(C.PENDING, []):
         try:
-            with lock(C.STATE / "approvals.lock", stale=3600): approvals()
+            with lock(C.STATE / "approvals.lock", busy="Telegram is already being checked."): approvals()
         except RuntimeError as e: step(str(e))              # the 5-minute check is busy, or Telegram can't be reached: try again
         if load(C.PENDING, []): time.sleep(every)
     step("Every video has been answered. You can close this window."); return 0

@@ -13,3 +13,4 @@ channels/*/recordings/
 __pycache__/
 *.zip
 channels/*/film_work/
+studios/blocks/places/
