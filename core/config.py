@@ -44,6 +44,7 @@ class Channel:
     region: str = "IN"
     tags: list = field(default_factory=list)
     skip_words: list = field(default_factory=list)  # tags and #hashtags with these words are left out
+    look: str = ""                                  # cardboard only: "handmade" writes new scripts for the handmade look
     about: str = ""                                 # one or two sentences the writer sees
     narrator: str = ""                              # voice, empty = the studio's own
     game_sound: float = 0.0                         # gameplay only: 0 is silent, 0.2 is quiet

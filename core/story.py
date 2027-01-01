@@ -109,7 +109,7 @@ def problems(ep, r, st, c, ctx):
         for q in s["say"]:
             k = len(str(q.get("text", "")).split()); n += k
             if not 1 <= k <= 16: bad.append(f"shot {i}: each line must be 1-16 words")
-            if q.get("voice") not in st.VOICES: bad.append(f"shot {i}: unknown voice {q.get('voice')!r}")
+            if q.get("voice") not in st.VOICES and q.get("voice") not in (ep.get("cast") or {}): bad.append(f"shot {i}: unknown voice {q.get('voice')!r}")
             if "subscribe" in str(q.get("text")).lower(): bad.append(f"shot {i}: nobody says subscribe, the closing card does")
         if len(str(s.get("word") or "")) > 12: bad.append(f"shot {i}: word must be 12 characters or fewer")
     if not ep["shots"][0]["say"]: bad.append("the first shot needs a spoken line")
@@ -123,14 +123,15 @@ def problems(ep, r, st, c, ctx):
 def picture_problems(ep, st, c, ctx):
     """Reads the script before filming: can a viewer see what the words talk about? Costs one short question to Claude."""
     if not getattr(st, "MATCH", "") or not C.AI_REVIEW: return []
+    how, what = st.rules(ep, c, ctx) if hasattr(st, "rules") else (st.MATCH, st.describe(c, ctx))
     shots = [{"shot": i, **{k: v for k, v in s.items() if v not in ([], None, "", "none")}} for i, s in enumerate(ep["shots"], 1)]
     r = ask_json(f"""Check the script of a short film before it is filmed. Will the pictures show the story that the words tell?
 
 HOW THE PICTURES WORK
-{st.MATCH}
+{how}
 
 WHAT CAN BE FILMED
-{st.describe(c, ctx)}
+{what}
 
 First name the one to three things or characters the story is mainly about: who or what has the problem, and what they want or lose. For each, say in which shots it can really be seen. Then list the problems.
 
@@ -172,7 +173,7 @@ LIMITS: {r['shots'][0]}-{r['shots'][1]} shots, 1.5-5 s each, {r['seconds'][0]}-{
 - title: under 60 characters, true to the video, one emoji at most. description: 2-3 honest sentences, then 3 hashtags including #Shorts. tags: 8-15.{kids}
 
 EXAMPLE OF THE FORMAT. Never reuse its story.
-{st.example()}
+{st.example(c) if hasattr(st, "rules") else st.example()}
 
 Reply with the JSON object only.""", check, images=ctx.get("images", ()), tries=tries, what="script")
     ep["made_for_kids"] = True if r["made_for_kids"] == "yes" else ep["made_for_kids"]; ep["idea"], ep["subject"] = topic.get("idea"), topic.get("subject")

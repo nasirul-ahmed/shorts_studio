@@ -21,7 +21,7 @@ def check(st, c, ep, video, want, folder):
     sheet = folder / "sheet.jpg"; ff("-i", video, "-vf", f"fps={15 / dur:.5f},scale=300:-1,tile=5x3", "-frames:v", 1, sheet)
     if C.AI_REVIEW and C.LLM != "ollama":
         lines = " / ".join(q["text"] for s in ep["shots"] for q in s["say"])
-        r = ask_json(f"""{st.REVIEW}
+        r = ask_json(f"""{st.review(ep) if hasattr(st, "review") else st.REVIEW}
 The picture is a contact sheet of 15 frames in order. Title: {ep['title']}. Spoken lines: {lines}
 Reply with JSON only: {{"ok": true or false, "problems": ["short plain sentences"]}}""", lambda d: [] if isinstance(d.get("ok"), bool) else ["ok must be true or false"], images=[sheet], tries=2, what="review")
         if not r["ok"]: bad += ["review: " + p for p in r.get("problems") or ["no reason given"]]

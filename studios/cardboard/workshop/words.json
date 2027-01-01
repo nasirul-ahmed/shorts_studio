@@ -1,0 +1,1075 @@
+{
+ "cast": {
+  "boy": "curious little boy, the hero",
+  "dragon": "tiny chocolate dragon, his best friend",
+  "girl": "brave girl with pigtails",
+  "friend": "boy with curly hair and glasses",
+  "mum": "kind mother",
+  "dad": "funny father with a moustache",
+  "grandma": "grandmother with a grey bun and glasses",
+  "grandpa": "grandfather with a white beard",
+  "teacher": "cheerful teacher",
+  "baker": "shopkeeper with a chef hat and apron",
+  "bunny": "pink rabbit",
+  "bear": "orange bear",
+  "cat": "purple cat",
+  "chick": "little yellow chick",
+  "elephant": "small blue elephant",
+  "frog": "green frog",
+  "puppy": "brown and white puppy",
+  "mouse": "tiny grey mouse",
+  "fox": "clever orange fox",
+  "penguin": "small penguin",
+  "lion": "gentle young lion"
+ },
+ "wear": [
+  "glasses",
+  "party_hat",
+  "crown",
+  "chef_hat",
+  "cap",
+  "straw_hat",
+  "wool_hat",
+  "explorer_hat",
+  "space_helmet",
+  "flower",
+  "bow",
+  "scarf",
+  "cape",
+  "backpack",
+  "apron",
+  "bow_tie"
+ ],
+ "hair": [
+  "tuft",
+  "bob",
+  "long",
+  "bun",
+  "pigtails",
+  "curly",
+  "sides",
+  "spiky"
+ ],
+ "do": [
+  "idle",
+  "cheer",
+  "wave",
+  "point",
+  "think",
+  "look_around",
+  "shiver",
+  "laugh",
+  "sleep",
+  "cry",
+  "jump",
+  "dance",
+  "spin",
+  "fly",
+  "float",
+  "sneeze",
+  "hiccup",
+  "eat_lollipop",
+  "sit",
+  "lie",
+  "kneel",
+  "sneak",
+  "clap",
+  "hug",
+  "nod",
+  "shake_head",
+  "shrug",
+  "hands_on_hips",
+  "cover_mouth",
+  "cover_ears",
+  "peek",
+  "reach",
+  "reach_up",
+  "push",
+  "pull",
+  "knock",
+  "craft",
+  "paint",
+  "stir",
+  "read",
+  "eat",
+  "show",
+  "hold_up",
+  "sweep",
+  "climb",
+  "fall_over",
+  "bow",
+  "stomp",
+  "gasp",
+  "walk",
+  "run"
+ ],
+ "mood": [
+  "happy",
+  "excited",
+  "amazed",
+  "laughing",
+  "puzzled",
+  "sleepy",
+  "sad",
+  "surprised",
+  "proud",
+  "worried",
+  "cross",
+  "scared",
+  "shy",
+  "cheeky",
+  "calm",
+  "determined",
+  "loving",
+  "yummy"
+ ],
+ "look": [
+  "camera",
+  "up",
+  "down",
+  "left",
+  "right",
+  "up_left",
+  "up_right",
+  "down_left",
+  "down_right"
+ ],
+ "enter": [
+  "none",
+  "pop_up",
+  "drop_in",
+  "zoom_in",
+  "walk_in",
+  "run_in",
+  "fly_in"
+ ],
+ "exit": [
+  "none",
+  "run_out",
+  "walk_out",
+  "fly_out"
+ ],
+ "things": {
+  "box": {
+   "about": "plain cardboard box, can open",
+   "opens": true,
+   "hold": "two",
+   "w": 1.5
+  },
+  "golden_box": {
+   "about": "treasure chest, can open",
+   "opens": true,
+   "hold": "two",
+   "w": 1.9
+  },
+  "gift": {
+   "about": "present with a bow, can open",
+   "opens": true,
+   "hold": "two",
+   "w": 1.4
+  },
+  "egg": {
+   "about": "big spotted egg, can open",
+   "opens": true,
+   "hold": null,
+   "w": 1.3
+  },
+  "cake": {
+   "about": "huge rainbow cake, can open",
+   "opens": true,
+   "hold": null,
+   "w": 3.4
+  },
+  "birthday_cake": {
+   "about": "small cake with a candle",
+   "opens": false,
+   "hold": "two",
+   "w": 1
+  },
+  "balloon": {
+   "about": "red balloon on a string",
+   "opens": false,
+   "hold": "balloon",
+   "w": 1.1
+  },
+  "star": {
+   "about": "smiling star",
+   "opens": false,
+   "hold": "two",
+   "w": 1.7
+  },
+  "lollipop": {
+   "about": "giant lollipop",
+   "opens": false,
+   "hold": "one",
+   "w": 1.5
+  },
+  "lolly": {
+   "about": "small lollipop",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "ice_cream": {
+   "about": "big smiling ice cream",
+   "opens": false,
+   "hold": "one",
+   "w": 1.2
+  },
+  "snowman": {
+   "about": "friendly snowman",
+   "opens": false,
+   "hold": null,
+   "w": 1.35
+  },
+  "rocket": {
+   "about": "cardboard rocket",
+   "opens": false,
+   "hold": null,
+   "w": 1.35
+  },
+  "box_rocket": {
+   "about": "rocket made from a brown box, with crayon windows",
+   "opens": false,
+   "hold": null,
+   "w": 1.6
+  },
+  "box_boat": {
+   "about": "boat made from a brown box, with a paper sail",
+   "opens": false,
+   "hold": null,
+   "w": 2
+  },
+  "box_car": {
+   "about": "car made from a brown box, with plate wheels",
+   "opens": false,
+   "hold": null,
+   "w": 2.1
+  },
+  "box_castle": {
+   "about": "small castle made from boxes",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "book": {
+   "about": "big picture book",
+   "opens": false,
+   "hold": "two",
+   "w": 0.8
+  },
+  "ball": {
+   "about": "striped ball",
+   "opens": false,
+   "hold": "two",
+   "w": 0.8
+  },
+  "teddy": {
+   "about": "teddy bear toy",
+   "opens": false,
+   "hold": "two",
+   "w": 0.7
+  },
+  "cup": {
+   "about": "mug",
+   "opens": false,
+   "hold": "one",
+   "w": 0.45
+  },
+  "plate": {
+   "about": "plate of cookies",
+   "opens": false,
+   "hold": "two",
+   "w": 0.9
+  },
+  "cookie": {
+   "about": "one big cookie",
+   "opens": false,
+   "hold": "one",
+   "w": 0.6
+  },
+  "apple": {
+   "about": "red apple",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "orange": {
+   "about": "orange",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "pear": {
+   "about": "green pear",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "banana": {
+   "about": "banana",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "carrot": {
+   "about": "carrot",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "seed": {
+   "about": "tiny seed",
+   "opens": false,
+   "hold": "one",
+   "w": 0.3
+  },
+  "flower": {
+   "about": "one flower",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "pot_plant": {
+   "about": "flower pot with a sprout",
+   "opens": false,
+   "hold": "two",
+   "w": 0.7
+  },
+  "watering_can": {
+   "about": "watering can",
+   "opens": false,
+   "hold": "one",
+   "w": 0.9
+  },
+  "scissors": {
+   "about": "big safe scissors",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "glue": {
+   "about": "bottle of glue",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "paintbrush": {
+   "about": "paint brush",
+   "opens": false,
+   "hold": "one",
+   "w": 0.3
+  },
+  "pencil": {
+   "about": "big pencil",
+   "opens": false,
+   "hold": "one",
+   "w": 0.3
+  },
+  "spoon": {
+   "about": "wooden spoon",
+   "opens": false,
+   "hold": "one",
+   "w": 0.3
+  },
+  "bowl": {
+   "about": "mixing bowl",
+   "opens": false,
+   "hold": "two",
+   "w": 0.9
+  },
+  "pot": {
+   "about": "cooking pot",
+   "opens": false,
+   "hold": "two",
+   "w": 0.9
+  },
+  "key": {
+   "about": "golden key",
+   "opens": false,
+   "hold": "one",
+   "w": 0.4
+  },
+  "magnifier": {
+   "about": "magnifying glass",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "torch": {
+   "about": "flashlight",
+   "opens": false,
+   "hold": "one",
+   "w": 0.5
+  },
+  "letter": {
+   "about": "envelope with a heart",
+   "opens": false,
+   "hold": "two",
+   "w": 0.7
+  },
+  "map": {
+   "about": "treasure map",
+   "opens": false,
+   "hold": "two",
+   "w": 1
+  },
+  "drawing": {
+   "about": "child's drawing of a friend",
+   "opens": false,
+   "hold": "two",
+   "w": 0.8
+  },
+  "paper_plane": {
+   "about": "folded paper plane",
+   "opens": false,
+   "hold": "one",
+   "w": 0.9
+  },
+  "kite": {
+   "about": "kite with a tail",
+   "opens": false,
+   "hold": "balloon",
+   "w": 1.2
+  },
+  "umbrella": {
+   "about": "yellow umbrella",
+   "opens": false,
+   "hold": "one",
+   "w": 1.7
+  },
+  "drum": {
+   "about": "toy drum",
+   "opens": false,
+   "hold": "two",
+   "w": 0.9
+  },
+  "crown": {
+   "about": "paper crown",
+   "opens": false,
+   "hold": "two",
+   "w": 0.7
+  },
+  "bucket": {
+   "about": "sand bucket",
+   "opens": false,
+   "hold": "one",
+   "w": 0.6
+  },
+  "basket": {
+   "about": "picnic basket",
+   "opens": false,
+   "hold": "two",
+   "w": 1
+  },
+  "blanket": {
+   "about": "patchwork blanket",
+   "opens": false,
+   "hold": "two",
+   "w": 1.6
+  },
+  "toy_train": {
+   "about": "wooden toy train",
+   "opens": false,
+   "hold": "two",
+   "w": 1.6
+  },
+  "blocks": {
+   "about": "pile of toy blocks",
+   "opens": false,
+   "hold": null,
+   "w": 1
+  },
+  "sun": {
+   "about": "smiling paper sun",
+   "opens": false,
+   "hold": null,
+   "w": 2
+  },
+  "moon": {
+   "about": "sleepy paper moon",
+   "opens": false,
+   "hold": null,
+   "w": 1.6
+  },
+  "campfire": {
+   "about": "paper campfire",
+   "opens": false,
+   "hold": null,
+   "w": 1
+  },
+  "tent": {
+   "about": "small paper tent",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "table": {
+   "about": "wooden table",
+   "opens": false,
+   "hold": null,
+   "w": 2.2
+  },
+  "chair": {
+   "about": "small chair",
+   "opens": false,
+   "hold": null,
+   "w": 0.8
+  },
+  "bed": {
+   "about": "cosy bed with a blanket and pillow",
+   "opens": false,
+   "hold": null,
+   "w": 3.1
+  },
+  "sofa": {
+   "about": "soft sofa",
+   "opens": false,
+   "hold": null,
+   "w": 2.9
+  },
+  "desk": {
+   "about": "desk with a drawer",
+   "opens": false,
+   "hold": null,
+   "w": 1.9
+  },
+  "school_desk": {
+   "about": "school desk",
+   "opens": false,
+   "hold": null,
+   "w": 1.3
+  },
+  "shelf": {
+   "about": "shelf with books and toys",
+   "opens": false,
+   "hold": null,
+   "w": 1.7
+  },
+  "wardrobe": {
+   "about": "wardrobe with two doors, can open",
+   "opens": true,
+   "hold": null,
+   "w": 1.8
+  },
+  "floor_lamp": {
+   "about": "tall lamp",
+   "opens": false,
+   "hold": null,
+   "w": 0.9
+  },
+  "rug": {
+   "about": "round rug",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "stove": {
+   "about": "kitchen stove, can open",
+   "opens": true,
+   "hold": null,
+   "w": 1.3
+  },
+  "fridge": {
+   "about": "blue fridge, can open",
+   "opens": true,
+   "hold": null,
+   "w": 1.2
+  },
+  "counter": {
+   "about": "kitchen counter with a sink",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "blackboard": {
+   "about": "green school board",
+   "opens": false,
+   "hold": null,
+   "w": 3
+  },
+  "shop_counter": {
+   "about": "shop counter with a till",
+   "opens": false,
+   "hold": null,
+   "w": 2.8
+  },
+  "fruit_stand": {
+   "about": "fruit stand",
+   "opens": false,
+   "hold": null,
+   "w": 2.2
+  },
+  "clock": {
+   "about": "wall clock",
+   "opens": false,
+   "hold": null,
+   "w": 0.9
+  },
+  "picture": {
+   "about": "picture frame",
+   "opens": false,
+   "hold": null,
+   "w": 0.9
+  },
+  "bench": {
+   "about": "park bench",
+   "opens": false,
+   "hold": null,
+   "w": 2
+  },
+  "slide": {
+   "about": "playground slide",
+   "opens": false,
+   "hold": null,
+   "w": 2.6
+  },
+  "swing": {
+   "about": "swing that moves",
+   "opens": false,
+   "hold": null,
+   "w": 2.2
+  },
+  "sandpit": {
+   "about": "sandpit",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "tree": {
+   "about": "apple tree",
+   "opens": false,
+   "hold": null,
+   "w": 2.2
+  },
+  "round_tree": {
+   "about": "tree made of green paper discs",
+   "opens": false,
+   "hold": null,
+   "w": 1.8
+  },
+  "pine": {
+   "about": "pine tree",
+   "opens": false,
+   "hold": null,
+   "w": 1.7
+  },
+  "bush": {
+   "about": "round bush",
+   "opens": false,
+   "hold": null,
+   "w": 1.5
+  },
+  "flowers": {
+   "about": "group of flowers",
+   "opens": false,
+   "hold": null,
+   "w": 1
+  },
+  "mushroom": {
+   "about": "big red mushroom",
+   "opens": false,
+   "hold": null,
+   "w": 1.1
+  },
+  "rock": {
+   "about": "grey rock",
+   "opens": false,
+   "hold": null,
+   "w": 1
+  },
+  "log": {
+   "about": "fallen log",
+   "opens": false,
+   "hold": null,
+   "w": 1.8
+  },
+  "fence": {
+   "about": "white fence",
+   "opens": false,
+   "hold": null,
+   "w": 3
+  },
+  "house": {
+   "about": "paper house",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "shop_front": {
+   "about": "small shop with an awning",
+   "opens": false,
+   "hold": null,
+   "w": 2.8
+  },
+  "car": {
+   "about": "small paper car",
+   "opens": false,
+   "hold": null,
+   "w": 2.4
+  },
+  "bus": {
+   "about": "yellow school bus",
+   "opens": false,
+   "hold": null,
+   "w": 3.8
+  },
+  "street_lamp": {
+   "about": "street lamp",
+   "opens": false,
+   "hold": null,
+   "w": 0.7
+  },
+  "sign": {
+   "about": "wooden sign post with an arrow",
+   "opens": false,
+   "hold": null,
+   "w": 1.3
+  },
+  "candy_cane": {
+   "about": "striped candy cane",
+   "opens": false,
+   "hold": null,
+   "w": 0.9
+  },
+  "lolly_tree": {
+   "about": "lollipop tree",
+   "opens": false,
+   "hold": null,
+   "w": 1.2
+  },
+  "castle": {
+   "about": "big fairy tale castle",
+   "opens": false,
+   "hold": null,
+   "w": 5
+  },
+  "boat": {
+   "about": "paper boat",
+   "opens": false,
+   "hold": null,
+   "w": 2
+  },
+  "planet": {
+   "about": "paper planet with a ring",
+   "opens": false,
+   "hold": null,
+   "w": 2.2
+  },
+  "submarine": {
+   "about": "yellow submarine",
+   "opens": false,
+   "hold": null,
+   "w": 2.6
+  }
+ },
+ "prop_do": {
+  "still": "nothing",
+  "shake": "rattles",
+  "bounce": "hops",
+  "spin": "turns round",
+  "open": "opens (only things that can)",
+  "close": "closes",
+  "fly_up": "flies away upwards",
+  "float": "hangs in the air",
+  "grow": "gets big",
+  "shrink": "gets small",
+  "build": "is put together piece by piece",
+  "become": "turns into another thing (into: name)",
+  "wobble": "tips from side to side",
+  "fall": "falls over",
+  "vanish": "is gone in a puff of paper",
+  "sneeze": "breathes in, puffs up and sneezes"
+ },
+ "places": {
+  "bedroom": {
+   "about": "child's bedroom with a bed, desk, window, toys and a round rug",
+   "spots": [
+    "rug",
+    "bedside",
+    "window",
+    "door",
+    "desk"
+   ],
+   "on": [
+    "bed",
+    "desk",
+    "floor"
+   ]
+  },
+  "kitchen": {
+   "about": "kitchen with a stove, fridge, sink, table and checked floor",
+   "spots": [
+    "stove",
+    "fridge",
+    "table",
+    "sink"
+   ],
+   "on": [
+    "table",
+    "counter"
+   ]
+  },
+  "living_room": {
+   "about": "living room with a sofa, lamp, rug, pictures and plants",
+   "spots": [
+    "sofa",
+    "rug",
+    "lamp",
+    "door"
+   ],
+   "on": [
+    "sofa"
+   ]
+  },
+  "bathroom": {
+   "about": "bathroom with a bathtub full of paper bubbles",
+   "spots": [
+    "bath",
+    "sink"
+   ],
+   "on": [
+    "bath"
+   ]
+  },
+  "classroom": {
+   "about": "classroom with a blackboard, desks, a globe and drawings on the wall",
+   "spots": [
+    "board",
+    "teacher",
+    "front",
+    "desk1",
+    "desk2"
+   ],
+   "on": [
+    "desk1",
+    "desk2"
+   ]
+  },
+  "shop": {
+   "about": "small food shop with a counter, till and fruit stand",
+   "spots": [
+    "counter",
+    "customer",
+    "fruit",
+    "door"
+   ],
+   "on": [
+    "counter"
+   ]
+  },
+  "cafe": {
+   "about": "little cafe with round tables, cakes and hanging lamps",
+   "spots": [
+    "counter",
+    "table",
+    "customer"
+   ],
+   "on": [
+    "table",
+    "counter"
+   ]
+  },
+  "garden": {
+   "about": "sunny garden with a fence, flowers and an apple tree",
+   "spots": [
+    "tree",
+    "flowers",
+    "fence"
+   ],
+   "on": []
+  },
+  "playground": {
+   "about": "playground with a slide, swing and sandpit",
+   "spots": [
+    "slide",
+    "swing",
+    "sandpit"
+   ],
+   "on": [
+    "swing"
+   ]
+  },
+  "street": {
+   "about": "street with paper houses, a shop, a road and a street lamp",
+   "spots": [
+    "road",
+    "shop",
+    "door",
+    "left_end",
+    "right_end"
+   ],
+   "on": []
+  },
+  "forest": {
+   "about": "forest with tall paper trees, mushrooms and a fallen log",
+   "spots": [
+    "log",
+    "path",
+    "tree",
+    "deep"
+   ],
+   "on": [
+    "log",
+    "mushroom",
+    "rock"
+   ]
+  },
+  "castle": {
+   "about": "fairy tale castle on a hill with pink clouds",
+   "spots": [
+    "gate",
+    "path"
+   ],
+   "on": []
+  },
+  "snow": {
+   "about": "snowy hills and pine trees",
+   "spots": [
+    "trees",
+    "hill"
+   ],
+   "on": []
+  },
+  "beach": {
+   "about": "sandy beach, waves and palm trees",
+   "spots": [
+    "water",
+    "palm",
+    "sand"
+   ],
+   "on": [
+    "towel"
+   ]
+  },
+  "space": {
+   "about": "purple moon ground with hanging planets and stars",
+   "spots": [
+    "crater",
+    "hill"
+   ],
+   "on": []
+  },
+  "underwater": {
+   "about": "sea floor with fish, seaweed, coral and paper bubbles",
+   "spots": [
+    "coral",
+    "wreck"
+   ],
+   "on": []
+  },
+  "meadow": {
+   "about": "pink candy meadow with a big rainbow",
+   "spots": [
+    "rainbow",
+    "house"
+   ],
+   "on": []
+  },
+  "factory": {
+   "about": "pink candy factory with chocolate waterfalls and turning gears",
+   "spots": [
+    "gate",
+    "fall"
+   ],
+   "on": []
+  },
+  "conveyor": {
+   "about": "riding a moving conveyor belt through the candy factory",
+   "spots": [],
+   "on": []
+  },
+  "cakeSet": {
+   "about": "party place with bunting, balloons and big paper rays",
+   "spots": [
+    "stage"
+   ],
+   "on": []
+  }
+ },
+ "spots": [
+  "left",
+  "right",
+  "center",
+  "front",
+  "front_left",
+  "front_right",
+  "back",
+  "back_left",
+  "back_right",
+  "far_left",
+  "far_right",
+  "off_left",
+  "off_right"
+ ],
+ "shot": {
+  "wide": "the whole miniature set",
+  "full": "everybody from head to feet",
+  "two": "two or three friends from the waist up",
+  "medium": "one character from the waist up",
+  "close": "one face, paper and feelings",
+  "detail": "a prop, close enough to see the card (focus: the prop)",
+  "low": "from the floor, makes things look big",
+  "high": "from above, makes things look small",
+  "side": "from the side, shows layers and depth",
+  "over": "over somebody's shoulder (focus: who we look at, from: whose shoulder)"
+ },
+ "move": {
+  "hold": "stays still",
+  "push": "slowly moves closer",
+  "pull": "slowly moves away",
+  "orbit": "goes round a little",
+  "pan_left": "turns to the left",
+  "pan_right": "turns to the right",
+  "crane": "comes down from high",
+  "rise": "goes up",
+  "follow": "moves along with the focus"
+ },
+ "camera": [
+  "push_in",
+  "pull_out",
+  "hold",
+  "sway",
+  "crane_down",
+  "close_up"
+ ],
+ "light": [
+  "day",
+  "morning",
+  "room",
+  "evening",
+  "night",
+  "party",
+  "space",
+  "sea",
+  "storm",
+  "magic"
+ ],
+ "fx": [
+  "confetti",
+  "snowfall",
+  "hearts",
+  "bubbles",
+  "leaves",
+  "rain",
+  "candy_rain",
+  "stars",
+  "candy_fountain",
+  "pop",
+  "splash",
+  "dust",
+  "sparkles",
+  "rays"
+ ],
+ "emote": [
+  "heart",
+  "question",
+  "exclaim",
+  "zzz",
+  "note",
+  "idea",
+  "drop",
+  "star",
+  "cloud"
+ ]
+}

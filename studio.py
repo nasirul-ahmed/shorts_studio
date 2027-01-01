@@ -21,6 +21,8 @@
   studio new       <channel> <film> --template <name>   start a 3D film
   studio voices    <channel> <film>      record its voices and work out the timing
   studio look      <channel> <film>      draw test pictures  [--at 0.5,3,7]
+  studio look      cardboard_kids <folder>   test pictures of a handmade cardboard script, before filming
+  studio words     cardboard             everything a handmade cardboard script can use
   studio build     <channel> <film>      make the whole film (slow)
   studio sound     <channel> <film>      make only the sound again
   studio ready     <channel> <film>      copy the finished film to ready_to_post
@@ -131,8 +133,9 @@ def main(argv):
     if k == "telegram": from core.telegram import setup; return setup()
     if k == "schedule": return schedule(a.target != "off", a.target != "approvals") if a.target in ("on", "off", "approvals") else p.error("use: studio schedule on, approvals or off")
     if k == "backlog": from core.backlog import show as b; b(); return 0
-    if k == "outro": from studios.cardboard.studio import make_outro; print("Saved", make_outro()); return 0
+    if k == "outro": from studios.cardboard.studio import make_outro; print("Saved", make_outro()); print("Saved", make_outro("handmade")); return 0
     if k == "places": from studios.blocks.film import places; places(a.target, a.at or "day"); return 0
+    if k == "words" and a.target == "cardboard": from studios.cardboard.workshop import script as W; W.refresh(C.STATE); print(W.describe()); return 0
     if k == "words": from studios.blocks.screenplay import show; show(a.target); return 0
     if k == "templates": from studios.blocks.film import templates; templates(); return 0
     from core import run as R, story
@@ -145,6 +148,9 @@ def main(argv):
     if not a.target: p.error(f"which channel? You have: {', '.join(C.all_ids())}")
     c = C.channel(a.target)
     if a.log: f = open(c.state / "log.txt", "a", encoding="utf-8", buffering=1); sys.stdout = sys.stderr = f
+    if k == "look" and c.studio == "cardboard":
+        if not a.folder or not (a.folder / "scenes.json").exists(): p.error("give the script's folder, the one with scenes.json")
+        return C.studio(c).look(c, a.folder.resolve(), a.at)
     if k in ("films", "new", "voices", "look", "build", "sound", "ready"):
         from studios.blocks import film as F
         if k == "films": F.films(c); return 0
@@ -187,5 +193,6 @@ if __name__ == "__main__":
     except KeyboardInterrupt: sys.exit(130)
     except Exception:
         (C.STATE / "last_error.txt").write_text(traceback.format_exc(), encoding="utf-8"); traceback.print_exc()
+        if sys.argv[1:2] and sys.argv[1] in ("look", "words", "places", "templates", "films", "new", "voices", "doctor"): sys.exit(1)      # only tests and lists: the error is on the screen, no need to ring the phone
         from core.telegram import say
         kind, err, _ = sys.exc_info(); say(f"🛑 Stopped ({' '.join(sys.argv[1:3])}): {kind.__name__}: {str(err)[:300]}"); sys.exit(1)

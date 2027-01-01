@@ -8,9 +8,14 @@ from core import config as C
 from core import sound, timeline
 from core.tools import NODE, X264, ff
 from studios.cardboard.effects import effects
+from studios.cardboard.workshop import script as W, sounds
 
 HERE = C.BASE / "studios" / "cardboard"
-OUTRO = HERE / "outro.mp4"
+OUTRO, OUTRO2 = HERE / "outro.mp4", W.HERE / "outro.mp4"
+
+# Two looks. "look": "handmade" in a script (or look = "handmade" in channel.toml, for new scripts) uses workshop/. Without it, the first engine in engine/ films it.
+handmade = lambda ep: ep.get("look") == "handmade"
+new_look = lambda c: getattr(c, "look", "") == "handmade"
 
 # Names must match engine/player.js
 SETS = {"garden": "sunny garden with fence, flowers, tree", "factory": "pink candy factory with chocolate waterfalls",
@@ -33,6 +38,7 @@ FX = ["rays", "sparkles", "candy_fountain", "candy_rain", "confetti", "snowfall"
 CAMERAS = ["push_in", "pull_out", "hold", "sway", "crane_down", "close_up"]
 VOICES = {"narrator": ("af_bella", 1.2, 1.0), "boy": ("af_sky", 4, 1.0), "dragon": ("am_puck", 5, 1.05), "bunny": ("af_nicole", 5, 1.1), "bear": ("am_michael", 2, 1.0),
           "cat": ("bf_emma", 4, 1.0), "chick": ("af_sky", 7, 1.1), "elephant": ("am_adam", 3, .95), "frog": ("am_puck", 2, 1.1)}      # voice, semitones up, speed
+VOICES.update(W.VOICES)        # validate() keeps the new characters out of first-engine scripts
 
 
 def prepare(c):
@@ -40,10 +46,15 @@ def prepare(c):
 
 
 def short_list(c):
+    if new_look(c): w = W.WORDS; return "\n".join(f"{a}: {', '.join(w[b])}" for a, b in (("places", "places"), ("characters", "cast"), ("objects", "things"), ("actions", "do")))
     return f"places: {', '.join(SETS)}\ncharacters: {', '.join(CAST)}\nobjects: {', '.join(PROPS)}"
 
 
 def describe(c, ctx):
+    return W.describe() if new_look(c) else first_words()
+
+
+def first_words():
     rows = lambda m: "\n".join(f"  {k}: {v}" for k, v in m.items())
     return f"""set (place):
 {rows(SETS)}
@@ -63,11 +74,23 @@ wipe: true hides a change of place behind candies, once or twice in an episode
 At most 4 characters and props together in a shot."""
 
 
-def example():
-    return (HERE / "example.json").read_text("utf-8")
+def example(c=None):
+    return ((W.HERE if c and new_look(c) else HERE) / "example.json").read_text("utf-8")
+
+
+def rules(ep, c, ctx):
+    """What the script check has to know: (how pictures work, what can be filmed), for the look this script uses."""
+    return (W.MATCH, W.describe()) if handmade(ep) else (MATCH, first_words())
+
+
+def review(ep):
+    return W.REVIEW if handmade(ep) else REVIEW
 
 
 def validate(ep, c, ctx):
+    if c and new_look(c) and "look" not in ep: ep["look"] = "handmade"
+    if ep.get("look", "first") not in ("first", "handmade"): return [f"unknown look {ep['look']!r}: use handmade, or leave it out"]
+    if handmade(ep): return W.validate(ep)
     bad = []
     for i, s in enumerate(ep["shots"], 1):
         w = f"shot {i}: "; s["props"], s["fx"], s["cast"] = s.get("props") or [], s.get("fx") or [], s.get("cast") or []; s.setdefault("camera", "hold")
@@ -88,37 +111,57 @@ def validate(ep, c, ctx):
 
 
 def word_at(s):
-    return .55 if any(x.get("do") == "sneeze" for x in s.get("cast", [])) else None
+    if any(p.get("do") == "build" for p in s.get("props") or []): return .74        # "TA-DA!" comes when the thing is finished
+    return .55 if any(x.get("do") == "sneeze" for x in [*(s.get("cast") or []), *(s.get("props") or [])]) else None
 
 
 def score(ep, folder, c):
     """Voices, timing, music and effects. Returns the timeline."""
-    v = dict(VOICES)
+    v = W.voices(ep, VOICES)
     if c and c.narrator: v["narrator"] = (c.narrator, 0, 1.0)
     timeline.speak(ep, folder / "voices", v); tl = timeline.compile_episode(ep, word_at); tl["fps"] = 15       # the hand-animated look; the file itself is 30 fps
-    (folder / "timeline.json").write_text(json.dumps(tl, indent=1, ensure_ascii=False), encoding="utf-8"); sound.make_sound(tl, ep["title"], folder, effects); return tl
+    if handmade(ep): tl.update(fps=24, look="handmade", cast=ep.get("cast") or {})      # 24 pictures a second, taken on twos
+    (folder / "timeline.json").write_text(json.dumps(tl, indent=1, ensure_ascii=False), encoding="utf-8"); sound.make_sound(tl, ep["title"], folder, sounds.effects if handmade(ep) else effects); return tl
 
 
-def draw(folder):
+def draw(folder, look=None):
+    if look == "handmade": return W.draw(folder / "timeline.json", folder / "silent.mp4", "--workers", C.RENDER_WORKERS)
     env = dict(os.environ); silent = folder / "silent.mp4"
     subprocess.run([NODE, str(HERE / "engine" / "render.mjs"), str(folder / "timeline.json"), str(silent), "--workers", C.RENDER_WORKERS], check=True, env=env); return silent
 
 
 def film(ep, folder, c):
     """Returns (video, seconds)."""
-    tl = score(ep, folder, c); silent, out = draw(folder), folder / "video.mp4"
-    if not OUTRO.exists(): make_outro()
-    ff("-i", silent, "-i", folder / "mix.wav", "-i", OUTRO, "-filter_complex", "[0:v]setsar=1[a];[2:v]setsar=1[b];[a][b]concat=n=2:v=1:a=0[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[c];[2:a]aformat=sample_rates=48000:channel_layouts=stereo[d];[c][d]concat=n=2:v=0:a=1[s]",
+    if c and new_look(c) and "look" not in ep: ep["look"] = "handmade"
+    tl = score(ep, folder, c); silent, out = draw(folder, ep.get("look")), folder / "video.mp4"; end = OUTRO2 if handmade(ep) else OUTRO
+    if not end.exists(): make_outro(ep.get("look"))
+    ff("-i", silent, "-i", folder / "mix.wav", "-i", end, "-filter_complex", "[0:v]setsar=1[a];[2:v]setsar=1[b];[a][b]concat=n=2:v=1:a=0[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[c];[2:a]aformat=sample_rates=48000:channel_layouts=stereo[d];[c][d]concat=n=2:v=0:a=1[s]",
        "-map", "[v]", "-map", "[s]", *X264, "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", out)
     from core.tools import probe
-    shutil.rmtree(folder / "render", ignore_errors=True); return out, tl["duration"] + probe(OUTRO)[0]
+    shutil.rmtree(folder / "render", ignore_errors=True); return out, tl["duration"] + probe(end)[0]
 
 
-def make_outro():
+def make_outro(look=None):
     """Films outro.json once; every episode reuses the result."""
     tmp = C.STATE / "outro"; shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir()
-    ep = json.loads((HERE / "outro.json").read_text("utf-8")); score(ep, tmp, None)
-    ff("-i", draw(tmp), "-i", tmp / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", OUTRO); shutil.rmtree(tmp, ignore_errors=True); return OUTRO
+    ep = json.loads((HERE / "outro.json").read_text("utf-8")) | ({"look": look} if look else {}); out = OUTRO2 if look == "handmade" else OUTRO; score(ep, tmp, None)
+    ff("-i", draw(tmp, look), "-i", tmp / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", out); shutil.rmtree(tmp, ignore_errors=True); return out
+
+
+def look(c, d, at=None):
+    """Test pictures of a handmade script, before filming: a contact sheet in the script's folder. Records the voices only when the words changed."""
+    f = d / "scenes.json"; ep = json.loads(f.read_text("utf-8")); tmp = d / "look"; tmp.mkdir(exist_ok=True); from core import story
+    bad = story.problems(ep, story.recipe(c.recipe), __import__("sys").modules[__name__], c, {})
+    if not handmade(ep): print("Test pictures are for the handmade look. Add \"look\": \"handmade\" to scenes.json."); return 1
+    for b in bad: print("fix:", b)
+    if W.validate(ep): return 1
+    said = json.dumps([[s["dur"], s.get("word"), s["say"]] for s in ep["shots"]] + [ep.get("cast")], ensure_ascii=False); old = tmp / "said.txt"; v = W.voices(ep, VOICES)
+    if not old.exists() or old.read_text("utf-8") != said: timeline.speak(ep, tmp / "voices", v); (tmp / "voices.json").write_text(json.dumps([s["say"] for s in ep["shots"]], ensure_ascii=False), encoding="utf-8"); old.write_text(said, encoding="utf-8")
+    for s, q in zip(ep["shots"], json.loads((tmp / "voices.json").read_text("utf-8"))): s["say"] = q
+    tl = timeline.compile_episode(ep, word_at); tl.update(fps=24, look="handmade", cast=ep.get("cast") or {}); (tmp / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False), encoding="utf-8")
+    ts = at.split(",") if at else [f"{s['t0'] + (s['t1'] - s['t0']) * .62:.2f}" for s in tl["shots"]]; [x.unlink() for x in tmp.glob("*.jpg")]; W.draw(tmp / "timeline.json", tmp, "--stills", ",".join(ts)); shutil.rmtree(tmp / "render", ignore_errors=True)
+    for i, t in enumerate(ts): (tmp / f"{t}.jpg").rename(tmp / f"p{i:03d}.jpg")
+    cols = min(5, len(ts)); ff("-i", tmp / "p%03d.jpg", "-vf", f"scale=400:-1,tile={cols}x{-(-len(ts) // cols)}", "-frames:v", 1, d / "look.jpg"); print(f"{tl['duration'] + 5:g} seconds with the ending. Pictures: {d / 'look.jpg'}"); return 0
 
 
 def filmed(c, ep, ctx=None):
@@ -136,4 +179,4 @@ MATCH = """- Each shot shows ONLY its place, characters and props. Anything else
 
 
 def doctor(line):
-    line("Cardboard: renderer packages", (HERE / "engine/node_modules/three").exists(), "run setup.bat")
+    line("Cardboard: renderer packages", (HERE / "engine/node_modules/three").exists(), "run setup.bat"); line("Cardboard: handmade look", bool(W.WORDS) and OUTRO2.exists(), "studio outro")

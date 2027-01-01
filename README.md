@@ -65,6 +65,18 @@ One project serves all your channels, up to 100 uploads a day.
    ```
    From now on each new video comes to Telegram first and is posted when you tap **Post now**.
 
+### The handmade look (new, used only when you choose it)
+
+There are two cardboard engines. The first one films every script unless the script says `"look": "handmade"`. The handmade one has layered cardboard characters with real poses, 20 places, soft studio light and its own sounds.
+
+```
+.\studio words cardboard                                     everything a script can use
+.\studio look cardboard_kids <script folder>                 test pictures, saved as look.jpg
+.\studio film cardboard_kids <script folder>                 film it
+```
+
+To have **new** scripts written for the handmade look, add `look = "handmade"` to `channels\cardboard_kids\channel.toml`. Scripts that don't name a look are then filmed with it too. Remove the line to go back. The guide is `studios\cardboard\workshop\GUIDE.md`.
+
 ## Part 4. Roblox channel, step by step
 
 1. **Connect Wheres Kai Now.**
@@ -215,6 +227,7 @@ Every video has a folder in `channels\<channel>\runs` with one file for each ste
 | The cardboard closing words | `studios\cardboard\outro.json`, then `.\studio outro` |
 | The Roblox closing words | `CARD` in `studios\gameplay\studio.py` |
 | Cardboard places, characters, actions | `studios\cardboard\studio.py` and `engine\player.js` |
+| The same for the handmade look | `studios\cardboard\workshop`, see its `GUIDE.md` |
 | Roblox effects and captions | `studios\gameplay\studio.py` |
 
 ### Add a third channel

@@ -35,6 +35,7 @@ venv\Scripts\python studio.py <command>
 | Everything a 3D screenplay can use: people, animals, things, actions, moods, places | `words`, or `words castle` for one place's spots |
 | 3D places: draw them all, to choose from | `places`, or `places city,school --at night`. Pictures go to `studios\blocks\places` |
 | 3D films: templates, list, make | `templates`, `films roblox`, then `new`, `voices`, `look`, `build`, `sound`, `ready` (see "Making a 3D film") |
+| Handmade cardboard look: word list, test pictures | `words cardboard`, `look cardboard_kids <script folder>`. Read `studios\cardboard\workshop\GUIDE.md` first |
 | Film all unfilmed Cardboodles scripts of a week, one after another (run in the background) | `batch cardboard_kids <week folder>`, with `--count 3` for only three |
 | Upload without Telegram | `upload <channel> <folder>` |
 | Record a video uploaded by hand | `posted <channel> <folder> <link>` |
@@ -125,6 +126,7 @@ If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 | `core\story.py`, `core\topics.py`, `core\research.py` | Topics and scripts |
 | `core\checks.py`, `core\backlog.py` | Final checks, `BACKLOG.html` |
 | `studios\cardboard`, `studios\gameplay`, `studios\blocks` | Filming for each style. `blocks` is the 3D engine and uses the cardboard engine's packages |
+| `studios\cardboard\workshop` | The handmade cardboard engine. Used for scripts with `"look": "handmade"`, or for all when `channel.toml` has `look = "handmade"`. Don't edit `studios\cardboard\engine` for it: the 3D block films use those files too |
 | `studios\blocks\engine\env` | 3D worlds: surfaces, nature, streets, buildings, furniture, moving parts, finished places |
 | `studios\blocks\engine\director` | Turns `story.json` into shots: cast, props, acting, effects, camera, memory between shots |
 | `studios\blocks\screenplay.py`, `autosound.py` | Checks the screenplay; music and effects from the actions |
