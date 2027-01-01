@@ -1,0 +1,582 @@
+{
+ "style": "avatar",
+ "cast": {
+  "drawing": {
+   "kind": "drawing",
+   "text": "PRETEND FRIEND"
+  }
+ },
+ "sets": {
+  "yard": {
+   "place": "school"
+  },
+  "park": {
+   "place": "park"
+  },
+  "class": {
+   "place": "classroom"
+  },
+  "hall": {
+   "place": "hallway"
+  },
+  "room": {
+   "place": "bedroom",
+   "time": "evening"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 2.5,
+   "set": "yard",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "sad",
+     "face": "camera"
+    }
+   },
+   "camera": "face kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "I lost my best friend today.",
+     "mood": "sad",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "set": "park",
+   "music": "happy",
+   "on": {
+    "kai": {
+     "at": "left",
+     "mood": "excited"
+    },
+    "zuri": {
+     "at": "right",
+     "mood": "excited"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "high_five",
+     "to": "zuri",
+     "at": 0.2
+    }
+   ],
+   "camera": "mid kai zuri push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Me and Zuri did everything together.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "yard",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.5,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      3.6,
+      -3.5
+     ],
+     "mood": "neutral"
+    },
+    "nova": {
+     "at": [
+      5.4,
+      -3.9
+     ],
+     "mood": "neutral"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "wave",
+     "for": 2,
+     "at": 0.1
+    },
+    {
+     "who": "zuri",
+     "does": "walk",
+     "to": [
+      -3.6,
+      -2.2
+     ],
+     "at": 0.2
+    },
+    {
+     "who": "nova",
+     "does": "walk",
+     "to": [
+      -2.0,
+      -3.4
+     ],
+     "at": 0.3
+    },
+    {
+     "who": "kai",
+     "mood": "sad",
+     "at": "after line 1 + 1"
+    }
+   ],
+   "camera": [
+    "mid kai zuri hold",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 + 1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Hi, Zuri!",
+     "mood": "happy",
+     "to": "zuri"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4,
+   "set": "class",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      -1.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -2.3,
+      -3.4
+     ],
+     "mood": "neutral",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2.3,
+      -3.4
+     ],
+     "mood": "bored",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "dance",
+     "for": 3,
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "mood": "worried",
+     "at": "after line 1 - 0.3"
+    }
+   ],
+   "camera": "mid kai zuri milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I did my silliest dance. Nobody laughed.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "set": "hall",
+   "music": "tense",
+   "on": {
+    "kai": {
+     "at": "left",
+     "mood": "worried"
+    },
+    "zuri": {
+     "at": "right",
+     "mood": "neutral",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "shiver",
+     "for": 1,
+     "at": "after line 1 + 0.2"
+    }
+   ],
+   "camera": [
+    "mid kai zuri push",
+    {
+     "shot": "close",
+     "on": [
+      "zuri"
+     ],
+     "at": "line 2 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Zuri! What did I do?",
+     "mood": "worried",
+     "to": "zuri"
+    },
+    {
+     "who": "zuri",
+     "text": "Brr. Did somebody say something?",
+     "mood": "confused",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 5,
+   "set": "room",
+   "music": "magic",
+   "on": {
+    "kai": {
+     "at": [
+      -1.1,
+      0.2
+     ],
+     "mood": "confused",
+     "face": "drawing"
+    },
+    "drawing": {
+     "at": [
+      1.4,
+      -0.2
+     ],
+     "mood": "neutral",
+     "face": "camera"
+    }
+   },
+   "camera": [
+    "mid kai drawing push",
+    {
+     "shot": "close",
+     "on": [
+      "drawing"
+     ],
+     "at": "line 2 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So I went to her room. And I found a drawing.",
+     "off_screen": true
+    },
+    {
+     "who": "kai",
+     "text": "My... pretend friend... Kai?",
+     "mood": "confused",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 2.5,
+   "set": "room",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.1,
+      0.2
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    },
+    "drawing": {}
+   },
+   "camera": "face kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "I'm not real?",
+     "mood": "surprised",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 6.5,
+   "set": "room",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "sad",
+     "face": "zuri"
+    },
+    "zuri": {
+     "at": [
+      1.1,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "kai"
+    },
+    "drawing": {
+     "at": [
+      3.7,
+      -1.4
+     ],
+     "mood": "neutral"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "crying",
+     "at": "after line 1 - 0.8"
+    },
+    {
+     "who": "kai",
+     "mood": "happy",
+     "at": "line 2"
+    }
+   ],
+   "camera": [
+    "mid kai zuri push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Thank you, Kai. I have real friends now. Because of you.",
+     "mood": "happy",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "That was my job.",
+     "mood": "happy",
+     "to": "zuri"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 3.5,
+   "set": "park",
+   "time": "evening",
+   "music": "sad",
+   "on": {
+    "milo": {
+     "at": "bench",
+     "mood": "sad",
+     "face": "camera",
+     "pose": "sit"
+    },
+    "kai": {
+     "at": [
+      1.6,
+      -1.8
+     ],
+     "mood": "sad"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "walk",
+     "to": [
+      -0.8,
+      -2.6
+     ],
+     "at": 0.4
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.0,
+     3.3,
+     3.6
+    ],
+    "look": [
+     -2.5,
+     1.5,
+     -4.0
+    ],
+    "lens": 44
+   },
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then I saw a boy, sitting all alone.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 5,
+   "set": "park",
+   "time": "evening",
+   "music": "magic",
+   "on": {
+    "milo": {
+     "at": "bench",
+     "mood": "shy",
+     "face": "kai",
+     "pose": "sit"
+    },
+    "kai": {
+     "at": [
+      -0.8,
+      -2.6
+     ],
+     "mood": "sad",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "surprised",
+     "at": "after line 1 - 0.2"
+    }
+   ],
+   "camera": [
+    "close milo push",
+    {
+     "shot": "face",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Hi. Do you want to play?",
+     "mood": "shy",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "Wait. You can see me?",
+     "mood": "surprised",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5,
+   "set": "park",
+   "time": "evening",
+   "music": "happy",
+   "on": {
+    "milo": {
+     "at": [
+      1.0,
+      -0.4
+     ],
+     "mood": "excited",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "mood": "excited",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "stand",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "high_five",
+     "to": "milo",
+     "at": 0.5
+    },
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 3,
+     "at": 2.4
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "for": 3,
+     "at": 2.4
+    },
+    {
+     "fx": "sparkle",
+     "at": 1.4,
+     "on": "kai"
+    }
+   ],
+   "camera": "mid kai milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I didn't lose a best friend. I was just needed somewhere else.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

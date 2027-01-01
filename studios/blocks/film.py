@@ -18,11 +18,14 @@ HERE = C.BASE / "studios" / "blocks"
 ENDING, TEMPLATES, FPS, SR = HERE / "ending", C.BASE / "templates", 30, 48000
 
 
+ENDINGS = {"ending": ENDING, "ending_avatar": HERE / "ending_avatar"}      # one for each look
+
+
 def read(p): return json.loads(p.read_text("utf-8"))
 
 
 def folders(c, film):
-    d = ENDING if film == "ending" else c.dir / "films" / film
+    d = ENDINGS.get(film) or c.dir / "films" / film
     if not (d / "story.json").exists(): raise SystemExit(f"{c.name} has no film called '{film}'. Run: studio films {c.id}")
     w = c.sub("film_work") / film; w.mkdir(exist_ok=True); return d, w
 
@@ -39,7 +42,7 @@ def templates():
 
 
 def new(c, film, template):
-    if not re.fullmatch(r"[A-Za-z0-9_-]+", film) or film == "ending": raise SystemExit("Use only letters, numbers and _ in the name, for example 04_salary")
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", film) or film in ENDINGS: raise SystemExit("Use only letters, numbers and _ in the name, for example 04_salary")
     t, d = TEMPLATES / (template or ""), c.dir / "films" / film
     if not template or not (t / "template.md").exists(): print("Add --template and one of these:"); templates(); return 1
     if d.exists(): raise SystemExit("That film already exists")
@@ -135,11 +138,12 @@ def sheet(stills, items, out, cols=6, W=270, H=480):
 def sound(c, film):
     from studios.blocks.score import mix
     d, w, tl = timeline(c, film); a = mix(tl, d, w)
-    if film == "ending": sf.write(ENDING / "sound.wav", a, SR, subtype="FLOAT"); return
-    sf.write(w / "raw.wav", np.tanh(np.concatenate([a, sf.read(ENDING / "sound.wav", always_2d=True)[0]]) * 1.1), SR); ff("-i", w / "raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", w / "mix.wav")
+    if film in ENDINGS: sf.write(d / "sound.wav", a, SR, subtype="FLOAT"); (w / "silent.mp4").exists() and shutil.copy2(w / "silent.mp4", d / "silent.mp4"); return
+    end = ENDINGS["ending_avatar" if tl.get("style") == "avatar" else "ending"]
+    sf.write(w / "raw.wav", np.tanh(np.concatenate([a, sf.read(end / "sound.wav", always_2d=True)[0]]) * 1.1), SR); ff("-i", w / "raw.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", w / "mix.wav")
     s = w / "silent.mp4"
     if not s.exists() or s.stat().st_mtime < (w / "timeline.json").stat().st_mtime: print(f"Sound ready. The pictures aren't drawn yet: studio build {c.id} {film}"); return
-    (w / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in (s, ENDING / "silent.mp4")), encoding="utf-8"); tmp = w / "final_part.mp4"
+    (w / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in (s, end / "silent.mp4")), encoding="utf-8"); tmp = w / "final_part.mp4"
     ff("-f", "concat", "-safe", "0", "-i", w / "list.txt", "-i", w / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", tmp); os.replace(tmp, w / "final.mp4"); print("Finished:", w / "final.mp4")
 
 

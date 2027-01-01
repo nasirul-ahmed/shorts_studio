@@ -1,0 +1,693 @@
+{
+ "style": "avatar",
+ "cast": {
+  "dad": {
+   "kind": "dad",
+   "size": 1.2,
+   "wear": [
+    "burger_suit",
+    "burger_hat"
+   ],
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 0,
+    "speed": 0.92
+   }
+  },
+  "cook": {
+   "kind": "chef",
+   "size": 1.15,
+   "wear": "chef_hat",
+   "voice": "old"
+  },
+  "stand": {
+   "kind": "sign",
+   "text": "BURGERS"
+  }
+ },
+ "sets": {
+  "gate": {
+   "place": "school",
+   "add": [
+    {
+     "thing": "sign",
+     "id": "stand",
+     "text": "BURGERS",
+     "at": [
+      3.6,
+      -2.6
+     ]
+    }
+   ]
+  },
+  "house": {
+   "place": "livingroom",
+   "time": "evening"
+  },
+  "shop": {
+   "place": "restaurant"
+  },
+  "class": {
+   "place": "classroom"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 2.5,
+   "set": "gate",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "mood": "angry",
+     "face": "camera"
+    }
+   },
+   "camera": "face kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "I hate my dad.",
+     "mood": "angry",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "gate",
+   "music": "funny",
+   "on": {
+    "dad": {
+     "at": [
+      1.8,
+      -2.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "dad",
+     "does": "dance",
+     "at": 0,
+     "for": 5
+    }
+   ],
+   "camera": "low dad push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He's a dancing burger. Right outside my school.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "set": "gate",
+   "music": "funny",
+   "on": {
+    "milo": [
+     -0.1,
+     0.3
+    ],
+    "nova": [
+     3.3,
+     -0.1
+    ],
+    "kai": {
+     "at": [
+      -2.6,
+      0.6
+     ],
+     "mood": "worried"
+    },
+    "dad": {}
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "laugh",
+     "at": "after line 1 - 0.2",
+     "for": 2
+    },
+    {
+     "who": "nova",
+     "does": "laugh",
+     "at": "after line 1 - 0.6",
+     "for": 2.4
+    },
+    {
+     "who": "dad",
+     "does": "dance",
+     "at": 0,
+     "for": 5
+    }
+   ],
+   "camera": [
+    "mid milo nova dad hold",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 + 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Kai! Your dad forgot the fries!",
+     "mood": "smug",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 2.5,
+   "set": "gate",
+   "music": "funny",
+   "on": {
+    "dad": {
+     "mood": "excited",
+     "face": "camera"
+    },
+    "kai": {}
+   },
+   "do": [
+    {
+     "who": "dad",
+     "does": "wave",
+     "at": 0.1,
+     "for": 3
+    }
+   ],
+   "camera": "mid dad push",
+   "say": [
+    {
+     "who": "dad",
+     "text": "Hi, buddy! Have a great day!",
+     "mood": "happy",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "set": "gate",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "dad": {
+     "at": [
+      1.8,
+      -2.2
+     ],
+     "face": "camera",
+     "mood": "happy"
+    }
+   },
+   "do": [
+    {
+     "who": "dad",
+     "mood": "surprised",
+     "at": "after line 1 - 0.1"
+    },
+    {
+     "who": "dad",
+     "mood": "sad",
+     "at": "after line 1 + 0.8"
+    }
+   ],
+   "camera": [
+    "close kai push",
+    {
+     "shot": "close",
+     "on": [
+      "dad"
+     ],
+     "at": "after line 1 + 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "I don't know him.",
+     "mood": "angry",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 5,
+   "set": "house",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": "left",
+     "mood": "angry"
+    },
+    "dad": {
+     "at": "right",
+     "mood": "sad"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "stomp",
+     "at": "line 1"
+    }
+   ],
+   "camera": [
+    "mid kai dad hold",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "dad"
+     ],
+     "at": "after line 2 + 0.05",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Get a normal job!",
+     "mood": "angry",
+     "to": "dad"
+    },
+    {
+     "who": "kai",
+     "text": "I hate you!",
+     "mood": "angry",
+     "to": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "Okay, buddy.",
+     "mood": "sad",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3,
+   "set": "gate",
+   "time": "grey",
+   "weather": "rain",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      0.6,
+      -0.8
+     ],
+     "mood": "worried"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "look_around",
+     "at": 0.4
+    }
+   ],
+   "camera": "high kai stand push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The next day, his corner was empty.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "shop",
+   "music": "calm",
+   "on": {
+    "kai": {
+     "at": "left",
+     "mood": "worried"
+    },
+    "cook": {
+     "at": "right"
+    }
+   },
+   "camera": [
+    "mid kai cook push",
+    {
+     "shot": "close",
+     "on": [
+      "cook"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Where's my dad?",
+     "mood": "worried",
+     "to": "cook"
+    },
+    {
+     "who": "cook",
+     "text": "He quit. And he turned down two better jobs.",
+     "mood": "neutral",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4.5,
+   "set": "shop",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "mood": "confused"
+    },
+    "cook": {}
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "surprised",
+     "at": "after line 2 - 0.5"
+    }
+   ],
+   "camera": [
+    "close kai hold",
+    {
+     "shot": "close",
+     "on": [
+      "cook"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "face",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 2 - 0.4",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Why?",
+     "mood": "confused",
+     "to": "cook"
+    },
+    {
+     "who": "cook",
+     "text": "From that corner, he could see your classroom window.",
+     "mood": "neutral",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 6,
+   "set": "class",
+   "music": "warm",
+   "card": "MY FIRST DAY",
+   "on": {
+    "kai": {
+     "at": [
+      -4.0,
+      -4.3
+     ],
+     "size": 0.78,
+     "mood": "worried"
+    },
+    "dad": {
+     "at": [
+      -9.6,
+      0,
+      -3.7
+     ],
+     "mood": "happy",
+     "face": 85
+    }
+   },
+   "do": [
+    {
+     "who": "dad",
+     "does": "wave",
+     "at": "line 2",
+     "for": 5
+    },
+    {
+     "who": "kai",
+     "does": "turn",
+     "to": "dad",
+     "at": "line 2 + 0.3"
+    },
+    {
+     "who": "kai",
+     "does": "wave",
+     "at": "after line 2 - 0.7",
+     "for": 2
+    }
+   ],
+   "camera": [
+    "close kai push",
+    {
+     "from": [
+      0.6,
+      3.1,
+      -1.9
+     ],
+     "look": [
+      -7.4,
+      2.75,
+      -4.1
+     ],
+     "lens": 44,
+     "at": "line 2 + 0.5"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Dad, what if I get scared?",
+     "mood": "scared",
+     "to": "camera"
+    },
+    {
+     "who": "dad",
+     "text": "Look out the window. I'll be right there.",
+     "mood": "happy",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 3,
+   "set": "gate",
+   "time": "grey",
+   "weather": "rain",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      0.6,
+      -0.8
+     ],
+     "size": 1,
+     "mood": "crying",
+     "face": "camera"
+    }
+   },
+   "camera": "close kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "He was never there to embarrass me.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "dur": 5.5,
+   "set": "house",
+   "music": "warm",
+   "on": {
+    "dad": {
+     "at": "right",
+     "mood": "sad",
+     "wear": []
+    },
+    "kai": {
+     "at": "left",
+     "wear": [
+      "burger_suit",
+      "burger_hat"
+     ],
+     "mood": "shy"
+    }
+   },
+   "do": [
+    {
+     "who": "dad",
+     "mood": "surprised",
+     "at": 0.6
+    },
+    {
+     "who": "kai",
+     "does": "hug",
+     "to": "dad",
+     "at": "after line 1 - 0.1",
+     "for": 3.5
+    }
+   ],
+   "camera": [
+    "mid kai dad push",
+    {
+     "shot": "close",
+     "on": [
+      "kai",
+      "dad"
+     ],
+     "at": "line 2 - 0.3",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "I'm sorry, Dad. Can I dance too?",
+     "mood": "shy",
+     "to": "dad"
+    },
+    {
+     "who": "dad",
+     "text": "Okay, buddy.",
+     "mood": "happy",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "dur": 4,
+   "set": "gate",
+   "time": "day",
+   "music": "happy",
+   "on": {
+    "dad": {
+     "at": [
+      1.1,
+      -0.9
+     ],
+     "wear": [
+      "burger_suit",
+      "burger_hat"
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.1,
+      -0.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      -2.7,
+      -2.4
+     ],
+     "mood": "happy"
+    },
+    "nova": {
+     "at": [
+      2.8,
+      -2.6
+     ],
+     "mood": "happy"
+    }
+   },
+   "do": [
+    {
+     "who": "dad",
+     "does": "dance",
+     "at": 0,
+     "for": 6
+    },
+    {
+     "who": "kai",
+     "does": "dance",
+     "at": 0,
+     "for": 6
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "at": 0.3,
+     "for": 5
+    },
+    {
+     "who": "nova",
+     "does": "clap",
+     "at": 0.3,
+     "for": 5
+    },
+    {
+     "fx": "confetti",
+     "at": "word love"
+    }
+   ],
+   "camera": "full kai dad milo nova push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I love my dad.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

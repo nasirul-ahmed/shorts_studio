@@ -1,0 +1,684 @@
+{
+ "style": "avatar",
+ "cast": {
+  "king": {
+   "kind": "king",
+   "size": 1.2,
+   "voice": "old"
+  },
+  "cow": {
+   "kind": "cow"
+  }
+ },
+ "sets": {
+  "yard": {
+   "place": "school"
+  },
+  "castle": {
+   "place": "castle"
+  },
+  "gate": {
+   "place": "castle",
+   "time": "evening"
+  },
+  "hall": {
+   "place": "throne_room"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "set": "castle",
+   "music": "epic",
+   "on": {
+    "milo": {
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "smug",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "hands_on_hips",
+     "for": 3,
+     "at": 0
+    }
+   ],
+   "camera": "low milo push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "See that castle? It's mine.",
+     "mood": "smug",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "yard",
+   "music": "funny",
+   "on": {
+    "nova": {
+     "at": [
+      -0.9,
+      0.4
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "cow": {
+     "at": [
+      1.7,
+      -0.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "nova",
+     "does": "wave",
+     "for": 2,
+     "at": 0.4
+    }
+   ],
+   "camera": "mid nova cow push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then a new girl came to school. With a cow.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.5,
+   "set": "yard",
+   "music": "funny",
+   "on": {
+    "milo": {
+     "at": [
+      -1.5,
+      0.2
+     ],
+     "mood": "smug",
+     "face": "nova"
+    },
+    "nova": {
+     "at": [
+      1.4,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "milo"
+    },
+    "cow": {
+     "at": [
+      4.0,
+      -1.4
+     ],
+     "mood": "neutral",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "laugh",
+     "for": 1.2,
+     "at": "after line 1"
+    },
+    {
+     "who": "nova",
+     "mood": "shy",
+     "at": "after line 2 + 0.1"
+    }
+   ],
+   "camera": [
+    "mid milo nova push",
+    {
+     "shot": "close",
+     "on": [
+      "nova"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Do you live in a barn?",
+     "mood": "smug",
+     "to": "nova"
+    },
+    {
+     "who": "nova",
+     "text": "Sometimes!",
+     "mood": "happy",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "set": "yard",
+   "music": "happy",
+   "on": {
+    "milo": {
+     "at": [
+      0,
+      0.2
+     ],
+     "mood": "proud",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.4,
+      -0.7
+     ],
+     "mood": "excited",
+     "face": "milo"
+    },
+    "zuri": {
+     "at": [
+      2.4,
+      -0.7
+     ],
+     "mood": "excited",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 2,
+     "at": "after line 1 - 0.4"
+    },
+    {
+     "who": "zuri",
+     "does": "cheer",
+     "for": 2,
+     "at": "after line 1 - 0.4"
+    },
+    {
+     "who": "milo",
+     "does": "hand_up",
+     "for": 2,
+     "at": 0.2
+    }
+   ],
+   "camera": "mid milo kai zuri push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "Party at my castle tonight! Everybody come!",
+     "mood": "proud",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4,
+   "set": "castle",
+   "music": "tense",
+   "on": {
+    "milo": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "scared",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "shiver",
+     "for": 3,
+     "at": 0.2
+    }
+   ],
+   "camera": "face milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "There was one problem.",
+     "off_screen": true
+    },
+    {
+     "who": "milo",
+     "text": "I don't have a castle.",
+     "mood": "scared",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "gate",
+   "music": "tense",
+   "on": {
+    "milo": {
+     "at": [
+      0,
+      0.5
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.2,
+      -0.6
+     ],
+     "mood": "happy",
+     "face": "milo"
+    },
+    "zuri": {
+     "at": [
+      2.2,
+      -0.6
+     ],
+     "mood": "happy",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "shrug",
+     "for": 1.5,
+     "at": "line 2"
+    }
+   ],
+   "camera": [
+    "mid milo kai zuri push",
+    {
+     "shot": "close",
+     "on": [
+      "milo"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Open the door, Milo!",
+     "mood": "excited",
+     "to": "milo"
+    },
+    {
+     "who": "milo",
+     "text": "I, um, lost the key.",
+     "mood": "worried",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4,
+   "set": "gate",
+   "music": "epic",
+   "on": {
+    "king": {
+     "at": [
+      0.8,
+      -1.0
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      -1.6,
+      0.5
+     ],
+     "mood": "scared",
+     "face": "king"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "shiver",
+     "for": 3,
+     "at": 0.6
+    }
+   ],
+   "camera": [
+    "low king push",
+    {
+     "shot": "close",
+     "on": [
+      "milo"
+     ],
+     "at": "after line 1 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "king",
+     "text": "Who is at my castle?",
+     "mood": "angry",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "gate",
+   "music": "magic",
+   "on": {
+    "king": {
+     "at": [
+      1.3,
+      -0.2
+     ],
+     "mood": "love",
+     "face": "nova"
+    },
+    "nova": {
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "king",
+     "wear": "crown"
+    },
+    "milo": {
+     "at": [
+      -3.4,
+      -1.2
+     ],
+     "mood": "surprised",
+     "face": "nova"
+    },
+    "kai": {
+     "at": [
+      3.6,
+      -1.4
+     ],
+     "mood": "surprised",
+     "face": "nova"
+    }
+   },
+   "do": [
+    {
+     "who": "king",
+     "does": "bow",
+     "for": 1.2,
+     "at": 0.2
+    },
+    {
+     "fx": "sparkle",
+     "at": "after line 1 - 0.2",
+     "on": "nova"
+    }
+   ],
+   "camera": [
+    "mid king nova push",
+    {
+     "shot": "close",
+     "on": [
+      "nova"
+     ],
+     "at": "after line 1 - 0.3",
+     "move": "push"
+    },
+    {
+     "shot": "face",
+     "on": [
+      "milo"
+     ],
+     "at": "after line 1 + 1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "king",
+     "text": "Welcome home, Princess!",
+     "mood": "happy",
+     "to": "nova"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.5,
+   "set": "gate",
+   "music": "warm",
+   "on": {
+    "king": {
+     "at": [
+      2.0,
+      -0.6
+     ],
+     "mood": "neutral",
+     "face": "milo"
+    },
+    "nova": {
+     "at": [
+      0,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "king"
+    },
+    "milo": {
+     "at": [
+      -2.0,
+      0.2
+     ],
+     "mood": "scared",
+     "face": "king"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "mood": "surprised",
+     "at": "after line 2 - 0.4"
+    }
+   ],
+   "camera": [
+    "mid king nova milo push",
+    {
+     "shot": "close",
+     "on": [
+      "nova"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "milo"
+     ],
+     "at": "after line 2 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "king",
+     "text": "And who is this boy?",
+     "mood": "neutral",
+     "to": "milo"
+    },
+    {
+     "who": "nova",
+     "text": "That's Milo. It's his party.",
+     "mood": "happy",
+     "to": "king"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 6,
+   "set": "hall",
+   "music": "warm",
+   "on": {
+    "milo": {
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "nova"
+    },
+    "nova": {
+     "at": [
+      1.2,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "mood": "happy",
+     "at": "after line 2 - 0.3"
+    }
+   ],
+   "camera": [
+    "mid milo nova push",
+    {
+     "shot": "close",
+     "on": [
+      "nova"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "I lied. Why did you help me?",
+     "mood": "sad",
+     "to": "nova"
+    },
+    {
+     "who": "nova",
+     "text": "You said everybody. Nobody ever invites me.",
+     "mood": "shy",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5,
+   "set": "hall",
+   "music": "happy",
+   "on": {
+    "cow": {
+     "at": [
+      1.7,
+      -0.8
+     ],
+     "mood": "happy",
+     "face": "camera",
+     "wear": "crown"
+    },
+    "milo": {
+     "at": [
+      -0.8,
+      0.4
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      -2.9,
+      -0.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      4.0,
+      -1.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "dance",
+     "for": 4,
+     "at": "after line 1"
+    },
+    {
+     "who": "nova",
+     "does": "dance",
+     "for": 5,
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "dance",
+     "for": 5,
+     "at": 0
+    },
+    {
+     "fx": "confetti",
+     "at": 0.3
+    }
+   ],
+   "camera": [
+    "mid milo cow push",
+    {
+     "shot": "full",
+     "on": [
+      "milo",
+      "cow",
+      "nova",
+      "kai"
+     ],
+     "at": "after line 1 + 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "And the cow is the queen!",
+     "mood": "excited",
+     "to": "camera"
+    }
+   ]
+  }
+ ]
+}

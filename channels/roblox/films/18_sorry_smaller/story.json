@@ -1,0 +1,666 @@
+{
+ "style": "avatar",
+ "cast": {
+  "milo": {
+   "kind": "milo",
+   "size": 2.1
+  },
+  "cone": {
+   "kind": "ice_cream"
+  }
+ },
+ "sets": {
+  "yard": {
+   "place": "school"
+  },
+  "park": {
+   "place": "park"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4,
+   "set": "yard",
+   "music": "happy",
+   "on": {
+    "nova": {
+     "at": [
+      0.9,
+      0.3
+     ],
+     "mood": "shy",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.2,
+      0.2
+     ],
+     "mood": "surprised",
+     "face": "nova"
+    }
+   },
+   "do": [
+    {
+     "who": "nova",
+     "does": "shrink",
+     "to": 0.75,
+     "at": "after line 1 + 0.1"
+    }
+   ],
+   "camera": "mid nova kai push",
+   "say": [
+    {
+     "who": "nova",
+     "text": "Sorry!",
+     "mood": "shy",
+     "to": "kai"
+    },
+    {
+     "voice": "kai",
+     "text": "In this world, every sorry makes you smaller.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4.5,
+   "set": "yard",
+   "music": "funny",
+   "on": {
+    "nova": {
+     "at": [
+      0,
+      0.3
+     ],
+     "mood": "shy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "nova",
+     "does": "bow",
+     "for": 0.8,
+     "at": 0.1
+    },
+    {
+     "who": "nova",
+     "does": "shrink",
+     "to": 0.62,
+     "at": "after line 1"
+    },
+    {
+     "who": "nova",
+     "does": "shrink",
+     "to": 0.5,
+     "at": "after line 2"
+    }
+   ],
+   "camera": "full nova push",
+   "say": [
+    {
+     "who": "nova",
+     "text": "Sorry!",
+     "mood": "shy"
+    },
+    {
+     "who": "nova",
+     "text": "Oops, sorry!",
+     "mood": "shy"
+    },
+    {
+     "voice": "kai",
+     "text": "And Nova says it all day.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "yard",
+   "music": "epic",
+   "on": {
+    "milo": {
+     "at": [
+      0.6,
+      -1.2
+     ],
+     "mood": "smug",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.6,
+      0.8
+     ],
+     "mood": "scared",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "hands_on_hips",
+     "for": 4,
+     "at": 0
+    }
+   ],
+   "camera": "low milo kai push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "I never say sorry. Not once!",
+     "mood": "smug",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5,
+   "set": "park",
+   "music": "tense",
+   "on": {
+    "milo": {
+     "at": [
+      2.4,
+      -1.2
+     ],
+     "mood": "smug",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.5,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera",
+     "hold": "cone"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "stomp",
+     "at": 0.2
+    },
+    {
+     "fx": "shake",
+     "at": 0.5
+    },
+    {
+     "who": "kai",
+     "does": "drop",
+     "thing": "cone",
+     "at": 0.6
+    },
+    {
+     "who": "kai",
+     "mood": "sad",
+     "at": 1.0
+    },
+    {
+     "who": "milo",
+     "does": "shrug",
+     "for": 2,
+     "at": "line 2"
+    }
+   ],
+   "camera": "full milo kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Hey! My ice cream!",
+     "mood": "sad",
+     "to": "milo"
+    },
+    {
+     "who": "milo",
+     "text": "Not my fault!",
+     "mood": "smug",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 5,
+   "set": "park",
+   "music": "sad",
+   "on": {
+    "nova": {
+     "at": [
+      0.8,
+      0.6
+     ],
+     "mood": "worried",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.2,
+      0.4
+     ],
+     "mood": "sad",
+     "face": "nova"
+    }
+   },
+   "do": [
+    {
+     "who": "nova",
+     "does": "shrink",
+     "to": 0.24,
+     "at": "after line 1"
+    },
+    {
+     "who": "kai",
+     "mood": "surprised",
+     "at": "after line 1 + 0.2"
+    }
+   ],
+   "camera": "mid nova kai push",
+   "say": [
+    {
+     "who": "nova",
+     "text": "I'm so sorry, Kai!",
+     "mood": "worried",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "But it wasn't you!",
+     "mood": "worried",
+     "to": "nova"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "park",
+   "music": "tense",
+   "on": {
+    "nova": {
+     "at": [
+      1.0,
+      1.4
+     ],
+     "mood": "scared",
+     "face": "camera",
+     "size": 0.2
+    },
+    "kai": {
+     "at": [
+      -1.6,
+      -0.4
+     ],
+     "mood": "worried"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "look_around",
+     "for": 2,
+     "at": 0
+    },
+    {
+     "who": "nova",
+     "does": "wave",
+     "for": 2,
+     "at": "line 2"
+    }
+   ],
+   "camera": [
+    "mid kai push",
+    {
+     "shot": "face",
+     "on": [
+      "nova"
+     ],
+     "at": "line 2 - 0.3",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Nova? Where did you go?",
+     "mood": "worried"
+    },
+    {
+     "who": "nova",
+     "text": "Down here!",
+     "mood": "scared",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4,
+   "set": "park",
+   "music": "scary",
+   "on": {
+    "nova": {
+     "at": [
+      0.1,
+      4.1
+     ],
+     "mood": "scared",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      0.9,
+      -7.5
+     ],
+     "mood": "bored",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.6,
+      0.6
+     ],
+     "mood": "scared",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "walk",
+     "to": [
+      0.9,
+      -2.4
+     ],
+     "at": 0
+    }
+   ],
+   "camera": [
+    {
+     "from": [
+      1.3,
+      0.35,
+      5.7
+     ],
+     "look": [
+      0.75,
+      0.95,
+      -3
+     ],
+     "lens": 66,
+     "move": "hold"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "shake"
+    }
+   ],
+   "say": [
+    {
+     "who": "nova",
+     "text": "Oh no! Milo!",
+     "mood": "scared",
+     "to": "milo"
+    },
+    {
+     "who": "kai",
+     "text": "Milo! Stop! Don't step on her!",
+     "mood": "scared",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "park",
+   "music": "sad",
+   "on": {
+    "milo": {
+     "at": [
+      0.9,
+      -1.0
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      0.3,
+      1.6
+     ],
+     "mood": "scared",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "look_down",
+     "for": 3,
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "mood": "sad",
+     "at": "after line 1 - 0.2"
+    }
+   ],
+   "camera": "close milo push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "Nova? You're so tiny. You said all my sorries for me.",
+     "mood": "sad"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.5,
+   "set": "park",
+   "music": "magic",
+   "on": {
+    "milo": {
+     "at": [
+      1.5,
+      -0.6
+     ],
+     "mood": "sad",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      -1.3,
+      0.3
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "shrink",
+     "to": 1,
+     "at": "after line 1 + 0.1"
+    },
+    {
+     "fx": "sparkle",
+     "at": "after line 1 + 0.2",
+     "on": "milo"
+    },
+    {
+     "who": "nova",
+     "does": "grow",
+     "to": 1,
+     "at": "after line 2 - 1.2"
+    },
+    {
+     "fx": "sparkle",
+     "at": "after line 2 - 1",
+     "on": "nova"
+    },
+    {
+     "who": "nova",
+     "mood": "excited",
+     "at": "after line 2 - 0.6"
+    },
+    {
+     "who": "milo",
+     "mood": "happy",
+     "at": "after line 2 - 0.4"
+    }
+   ],
+   "camera": "full milo nova push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "I'm sorry.",
+     "mood": "sad",
+     "to": "nova"
+    },
+    {
+     "voice": "kai",
+     "text": "The right person said it. So Nova grew back.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "set": "park",
+   "music": "happy",
+   "on": {
+    "kai": {
+     "at": [
+      -2.2,
+      -0.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2.2,
+      -0.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "sneeze",
+     "at": 0.1
+    },
+    {
+     "who": "nova",
+     "mood": "proud",
+     "at": "line 3"
+    }
+   ],
+   "camera": [
+    "mid kai nova milo push",
+    {
+     "shot": "close",
+     "on": [
+      "nova"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Achoo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "nova",
+     "text": "Oh! Sor...",
+     "mood": "shy",
+     "to": "camera"
+    },
+    {
+     "who": "nova",
+     "text": "I mean, bless you!",
+     "mood": "proud",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "set": "park",
+   "music": "happy",
+   "on": {
+    "kai": {
+     "mood": "excited"
+    },
+    "nova": {
+     "mood": "excited"
+    },
+    "milo": {
+     "mood": "excited"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "who": "nova",
+     "does": "jump",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "fx": "confetti",
+     "at": 1.0
+    }
+   ],
+   "camera": "mid kai nova milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Say sorry when you did it. Never for being you.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

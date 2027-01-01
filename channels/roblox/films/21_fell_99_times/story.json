@@ -1,0 +1,653 @@
+{
+ "style": "avatar",
+ "cast": {
+  "pro": {
+   "kind": "pro",
+   "size": 1.08,
+   "wear": "sunglasses",
+   "voice": {
+    "voice": "am_adam",
+    "pitch": 2,
+    "speed": 0.95
+   }
+  }
+ },
+ "sets": {
+  "obby": {
+   "place": "obby"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "set": "obby",
+   "music": "funny",
+   "card": "FALL 99",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "tired",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "fall_from_sky",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "dizzy",
+     "for": 2,
+     "at": 1.0
+    }
+   ],
+   "camera": {
+    "from": [
+     0.8,
+     3.0,
+     7.6
+    ],
+    "look": [
+     0,
+     2.5,
+     0
+    ],
+    "lens": 50
+   },
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I fell off this tower ninety-nine times.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "obby",
+   "music": "epic",
+   "on": {
+    "pro": {
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "smug",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "does": "cross_arms",
+     "for": 4,
+     "at": 0
+    }
+   ],
+   "camera": "low pro push",
+   "say": [
+    {
+     "who": "pro",
+     "text": "I'm a pro. I never fall.",
+     "mood": "smug",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "obby",
+   "music": "funny",
+   "on": {
+    "pro": {
+     "at": [
+      1.5,
+      0.4
+     ],
+     "mood": "smug",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.5,
+      0.4
+     ],
+     "mood": "sad",
+     "face": "pro"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "does": "laugh",
+     "for": 1.5,
+     "at": "after line 1 - 0.2"
+    },
+    {
+     "who": "kai",
+     "mood": "brave",
+     "at": "after line 1 + 0.6"
+    }
+   ],
+   "camera": [
+    "mid pro kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 + 0.4",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "pro",
+     "text": "Give up, little noob!",
+     "mood": "smug",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4,
+   "set": "obby",
+   "music": "epic",
+   "on": {
+    "kai": {
+     "at": [
+      -0.6,
+      -0.8
+     ],
+     "mood": "brave"
+    },
+    "pro": {
+     "at": [
+      1.6,
+      -1.2
+     ],
+     "mood": "smug"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      -1,
+      0.3,
+      -6
+     ],
+     "at": 0
+    },
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      1.2,
+      0.8,
+      -9
+     ],
+     "at": 1.0
+    },
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      -0.8,
+      1.3,
+      -12
+     ],
+     "at": 2.0
+    },
+    {
+     "who": "kai",
+     "does": "jump_to",
+     "to": [
+      -1,
+      0.3,
+      -6
+     ],
+     "at": 1.3
+    },
+    {
+     "who": "kai",
+     "does": "jump_to",
+     "to": [
+      1.2,
+      0.8,
+      -9
+     ],
+     "at": 2.4
+    }
+   ],
+   "camera": {
+    "from": [
+     5.6,
+     4.6,
+     -2.6
+    ],
+    "look": [
+     -0.2,
+     2.0,
+     -8.6
+    ],
+    "lens": 58
+   },
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Three, two, one, go!",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4,
+   "set": "obby",
+   "music": "tense",
+   "on": {
+    "pro": {
+     "at": [
+      -0.8,
+      1.3,
+      -12
+     ],
+     "mood": "proud",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "does": "wobble",
+     "for": 0.8,
+     "at": "after line 1 - 0.3"
+    },
+    {
+     "who": "pro",
+     "mood": "scared",
+     "at": "after line 1 - 0.3"
+    },
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      4.5,
+      -14,
+      -11
+     ],
+     "at": "after line 1 + 0.5"
+    }
+   ],
+   "camera": {
+    "from": [
+     0.9,
+     4.0,
+     -5.0
+    ],
+    "look": [
+     -0.2,
+     2.7,
+     -12
+    ],
+    "lens": 50
+   },
+   "say": [
+    {
+     "who": "pro",
+     "text": "Too easy! Whoa!",
+     "mood": "proud",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "obby",
+   "music": "sad",
+   "on": {
+    "pro": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "crying",
+     "face": "camera",
+     "wear": [],
+     "pose": "sit"
+    }
+   },
+   "camera": "close pro push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "The pro fell. Just once.",
+     "off_screen": true
+    },
+    {
+     "who": "pro",
+     "text": "I can't do it again.",
+     "mood": "sad",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "set": "obby",
+   "music": "tense",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      5.82,
+      -51.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "worried",
+     "at": "line 2"
+    }
+   ],
+   "camera": [
+    "mid kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I was one step from the finish.",
+     "off_screen": true
+    },
+    {
+     "who": "kai",
+     "text": "Hey! Are you okay?",
+     "mood": "worried",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "obby",
+   "music": "warm",
+   "on": {
+    "pro": {
+     "at": [
+      1.4,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai",
+     "pose": "sit"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "pro"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "mood": "surprised",
+     "at": "after line 1"
+    }
+   ],
+   "camera": [
+    "mid pro kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 1 + 0.8",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "pro"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Falling is easy. I'm the pro at falling!",
+     "mood": "proud",
+     "to": "pro"
+    },
+    {
+     "who": "pro",
+     "text": "You came back for me?",
+     "mood": "surprised",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4,
+   "set": "obby",
+   "music": "happy",
+   "on": {
+    "pro": {
+     "at": [
+      1.2,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "pro",
+     "does": "stand",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "high_five",
+     "to": "pro",
+     "at": 0.4
+    }
+   ],
+   "camera": "mid pro kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "First you laugh. Then you jump again.",
+     "mood": "happy",
+     "to": "pro"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4,
+   "set": "obby",
+   "music": "epic",
+   "on": {
+    "kai": {
+     "at": [
+      -0.6,
+      -0.8
+     ],
+     "mood": "excited"
+    },
+    "pro": {
+     "at": [
+      1.6,
+      -1.2
+     ],
+     "mood": "excited"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "jump_to",
+     "to": [
+      -1,
+      0.3,
+      -6
+     ],
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "does": "jump_to",
+     "to": [
+      1.2,
+      0.8,
+      -9
+     ],
+     "at": 1.2
+    },
+    {
+     "who": "kai",
+     "does": "jump_to",
+     "to": [
+      -0.8,
+      1.3,
+      -12
+     ],
+     "at": 2.3
+    },
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      -1,
+      0.3,
+      -6
+     ],
+     "at": 1.0
+    },
+    {
+     "who": "pro",
+     "does": "jump_to",
+     "to": [
+      1.2,
+      0.8,
+      -9
+     ],
+     "at": 2.1
+    }
+   ],
+   "camera": {
+    "from": [
+     -5.6,
+     4.6,
+     -2.6
+    ],
+    "look": [
+     0.4,
+     2.0,
+     -8.6
+    ],
+    "lens": 58
+   },
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So we jumped together.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 5,
+   "set": "obby",
+   "music": "happy",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      5.82,
+      -51.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "pro": {
+     "at": [
+      1.3,
+      5.82,
+      -51.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "fx": "confetti",
+     "at": 0.2
+    },
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 5,
+     "at": 0.2
+    },
+    {
+     "who": "pro",
+     "does": "cheer",
+     "for": 5,
+     "at": 0.2
+    }
+   ],
+   "camera": "mid kai pro push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We both came last. It was the best race ever.",
+     "off_screen": true
+    }
+   ]
+  }
+ ]
+}

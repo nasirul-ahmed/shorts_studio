@@ -14,6 +14,6 @@
     trip: (P, c) => { const q = sg(c.k, .1, .5) ** 2, z = sg(c.k, .5, .72); const s = P.lie = sin(P.ry) < -.2 ? -1 : 1; P.ry = m(P.ry, 0, q); P.rz -= s * PI / 2 * q; P.rx += .75 * q; P.y += (.42 * q + .2 * sin(PI * z)) * P.s; arms(P, [-2.8, .25], q); P.l = .25 * sin(c.v * 16) * (1 - c.k); P.r = -P.l; look(P, { eyes: 'wide', mouth: 'open' }); },
   };
   /* a long arm in front of a small head hides the face */
-  if (AVATAR) Object.assign(Dir.moods.confused, { R: [-.35, .5], L: [-.1, .3] });
+  if (AVATAR) { Object.assign(Dir.moods.confused, { R: [-.35, .5], L: [-.1, .3] }); Object.assign(Dir.moods.crying, { L: [-.25, .02], R: [-.25, .02] }); Object.assign(Dir.moods.scared, { L: [-1.0, -.2], R: [-1.0, -.2] }); }
   for (const [n, f] of Object.entries(over)) { const old = Dir.acts[n].run; Dir.acts[n].run = (P, c) => P.av ? f(P, c) : old(P, c); }
 }

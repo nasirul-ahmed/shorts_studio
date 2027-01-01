@@ -1,11 +1,17 @@
 {
- "key": "4a4db0dbc07135a4fe9565b029d3b11640e8dcf3",
+ "key": "93e82f8de711bc14a27345705b8141051d685966",
  "people": [
   "kai",
   "zuri",
   "milo",
   "nova",
   "boss",
+  "bully",
+  "ghost_kid",
+  "pro",
+  "sister",
+  "dad",
+  "mom",
   "grandpa",
   "granny",
   "teacher",
@@ -84,6 +90,7 @@
   "flower",
   "letter",
   "note",
+  "drawing",
   "sign",
   "map",
   "banner",
@@ -185,6 +192,8 @@
   "van"
  ],
  "wear": [
+  "burger_suit",
+  "burger_hat",
   "crown",
   "hat",
   "party_hat",

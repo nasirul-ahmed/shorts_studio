@@ -1,0 +1,675 @@
+{
+ "style": "avatar",
+ "cast": {
+  "monster": {
+   "kind": "monster",
+   "size": 1.25,
+   "voice": {
+    "voice": "bm_george",
+    "pitch": -3,
+    "speed": 0.92
+   }
+  },
+  "blob": {
+   "kind": "slime",
+   "size": 0.55,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 7,
+    "speed": 1
+   }
+  },
+  "mom": {
+   "kind": "mom",
+   "size": 1.15,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0,
+    "speed": 0.95
+   }
+  }
+ },
+ "sets": {
+  "room": {
+   "place": "bedroom",
+   "time": "night"
+  },
+  "cave": {
+   "place": "cave",
+   "add": [
+    {
+     "thing": "bed",
+     "id": "mbed",
+     "at": [
+      3.0,
+      -5.2
+     ]
+    }
+   ]
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "dark": 0.62,
+   "set": "room",
+   "music": "scary",
+   "card": "3:00 AM",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0
+     ],
+     "mood": "scared",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "shiver",
+     "for": 3,
+     "at": 0.1
+    }
+   ],
+   "camera": "face kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Every night at 3 AM, something knocks on my door.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "dark": 0.62,
+   "set": "room",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      -2.4,
+      0.4
+     ],
+     "mood": "brave",
+     "hold": "pillow"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "sneak",
+     "to": [
+      -0.4,
+      0.2
+     ],
+     "at": 0.1
+    }
+   ],
+   "camera": "full kai follow",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Tonight, I'm opening it.",
+     "mood": "brave"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "dark": 0.62,
+   "set": "room",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      0.2
+     ],
+     "mood": "scared",
+     "face": "monster"
+    },
+    "monster": {
+     "at": [
+      1.4,
+      0
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "fx": "lightning",
+     "at": 0.1
+    }
+   ],
+   "camera": [
+    "close monster shake",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "shake"
+    }
+   ],
+   "say": [
+    {
+     "who": "monster",
+     "text": "Aaaah!",
+     "mood": "scared",
+     "to": "camera"
+    },
+    {
+     "who": "kai",
+     "text": "Aaaah!",
+     "mood": "scared",
+     "to": "monster"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5,
+   "dark": 0.62,
+   "set": "room",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      0.2
+     ],
+     "mood": "confused",
+     "face": "monster"
+    },
+    "monster": {
+     "at": [
+      1.4,
+      0
+     ],
+     "mood": "shy",
+     "face": "kai",
+     "hold": "teddy"
+    }
+   },
+   "camera": [
+    "mid monster kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "monster"
+     ],
+     "at": "line 3 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "monster",
+     "text": "Sorry. Can I sleep here?",
+     "mood": "shy",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "Why?",
+     "mood": "confused",
+     "to": "monster"
+    },
+    {
+     "who": "monster",
+     "text": "There's something under my bed.",
+     "mood": "scared",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "dark": 0.62,
+   "set": "room",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "mood": "worried"
+    },
+    "monster": {
+     "mood": "scared"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "confused",
+     "at": "after line 2 - 0.2"
+    }
+   ],
+   "camera": [
+    "close monster push",
+    {
+     "shot": "face",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 2 - 0.3",
+     "move": "hold"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "What is it?",
+     "mood": "worried",
+     "to": "monster",
+     "off_screen": true
+    },
+    {
+     "who": "monster",
+     "text": "A human.",
+     "mood": "scared",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "set": "cave",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      -2.4,
+      2.2
+     ],
+     "mood": "brave"
+    },
+    "monster": {
+     "at": [
+      -5.2,
+      1.6
+     ],
+     "mood": "scared"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "sneak",
+     "to": [
+      0.2,
+      1.8
+     ],
+     "at": 0
+    },
+    {
+     "who": "monster",
+     "does": "sneak",
+     "to": [
+      -2.6,
+      1.2
+     ],
+     "at": 0.1
+    }
+   ],
+   "camera": "full kai monster push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "So we went to his cave to look.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "set": "cave",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      0.4
+     ],
+     "mood": "surprised",
+     "face": "zuri"
+    },
+    "zuri": {
+     "at": [
+      1.0,
+      0.2
+     ],
+     "mood": "scared",
+     "face": "kai"
+    },
+    "monster": {
+     "at": [
+      -3.6,
+      -0.6
+     ],
+     "mood": "scared"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "pop_up",
+     "at": 0
+    },
+    {
+     "who": "zuri",
+     "does": "hush",
+     "for": 1.4,
+     "at": 0.7
+    }
+   ],
+   "camera": [
+    "close zuri push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "close",
+     "on": [
+      "zuri"
+     ],
+     "at": "line 3 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Shh! I'm hiding!",
+     "mood": "scared",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "Zuri? From what?",
+     "mood": "confused",
+     "to": "zuri"
+    },
+    {
+     "who": "zuri",
+     "text": "From the monster under my bed!",
+     "mood": "scared",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 4.5,
+   "set": "cave",
+   "music": "warm",
+   "on": {
+    "blob": {
+     "at": [
+      1.2,
+      0.6
+     ],
+     "mood": "shy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.0,
+      -0.4
+     ],
+     "mood": "surprised",
+     "face": "blob"
+    },
+    "zuri": {
+     "at": [
+      3.0,
+      -1.0
+     ],
+     "mood": "surprised",
+     "face": "blob"
+    },
+    "monster": {
+     "at": [
+      -3.2,
+      -1.4
+     ],
+     "mood": "surprised",
+     "face": "blob"
+    }
+   },
+   "do": [
+    {
+     "who": "blob",
+     "does": "hop",
+     "for": 1,
+     "at": 0.2
+    }
+   ],
+   "camera": [
+    "close blob push",
+    {
+     "shot": "mid",
+     "on": [
+      "kai",
+      "zuri",
+      "blob"
+     ],
+     "at": "after line 1 + 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "blob",
+     "text": "Hi. I only wanted a friend.",
+     "mood": "shy",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4,
+   "dark": 0.62,
+   "set": "room",
+   "music": "funny",
+   "on": {
+    "monster": {
+     "at": [
+      1.5,
+      -1.0
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -0.6,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -2.5,
+      -0.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "blob": {
+     "at": [
+      0.7,
+      0.9
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "surprised",
+     "at": "line 2"
+    }
+   ],
+   "camera": "mid kai monster zuri blob push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Now nobody has to sleep alone.",
+     "off_screen": true
+    },
+    {
+     "who": "mom",
+     "text": "Kai? Who's in there?",
+     "mood": "confused",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 3,
+   "dark": 0.62,
+   "set": "room",
+   "music": "funny",
+   "on": {
+    "kai": {},
+    "monster": {},
+    "zuri": {},
+    "blob": {}
+   },
+   "do": [
+    {
+     "who": "monster",
+     "does": "freeze",
+     "at": 0
+    },
+    {
+     "who": "zuri",
+     "does": "freeze",
+     "at": 0
+    },
+    {
+     "who": "blob",
+     "does": "freeze",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "freeze",
+     "at": 0
+    }
+   ],
+   "camera": "close kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Nobody, Mom!",
+     "mood": "worried",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 6.5,
+   "dark": 0.62,
+   "set": "room",
+   "music": "funny",
+   "on": {
+    "mom": {
+     "at": [
+      -0.9,
+      0.4
+     ],
+     "mood": "sleepy",
+     "face": "camera"
+    },
+    "monster": {
+     "at": [
+      1.9,
+      -1.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "monster",
+     "does": "wave",
+     "for": 2,
+     "at": "line 2"
+    },
+    {
+     "who": "mom",
+     "mood": "surprised",
+     "at": "after line 2 + 0.3"
+    },
+    {
+     "fx": "boom",
+     "at": "after line 2 + 0.4"
+    }
+   ],
+   "camera": [
+    "close mom push",
+    {
+     "shot": "close",
+     "on": [
+      "monster"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "face",
+     "on": [
+      "mom"
+     ],
+     "at": "after line 2 + 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "mom",
+     "text": "Okay. Goodnight, Kai.",
+     "mood": "sleepy",
+     "to": "camera"
+    },
+    {
+     "who": "monster",
+     "text": "Goodnight, Mom!",
+     "mood": "happy",
+     "to": "camera"
+    }
+   ]
+  }
+ ]
+}

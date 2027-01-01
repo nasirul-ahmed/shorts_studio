@@ -1,0 +1,20 @@
+{
+ "style": "avatar",
+ "ending": true,
+ "shots": [
+  {
+   "id": "O1",
+   "dur": 4.5,
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Subscribe to our channel"
+    },
+    {
+     "voice": "zuri",
+     "text": "for more videos!"
+    }
+   ]
+  }
+ ]
+}

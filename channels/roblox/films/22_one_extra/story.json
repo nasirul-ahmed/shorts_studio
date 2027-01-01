@@ -1,0 +1,641 @@
+{
+ "style": "avatar",
+ "cast": {
+  "extra": {
+   "kind": "ghost_kid",
+   "size": 0.92,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 6,
+    "speed": 0.9
+   }
+  },
+  "plant": {
+   "kind": "potPlant",
+   "size": 0.9
+  },
+  "plant2": {
+   "kind": "potPlant",
+   "size": 1
+  }
+ },
+ "sets": {
+  "house": {
+   "place": "haunted_house",
+   "time": "night"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "set": "house",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "scared",
+     "face": "camera",
+     "hold": "lantern"
+    }
+   },
+   "camera": "face kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Three friends hid from me. I found four.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "house",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "count",
+     "for": 2.4,
+     "at": 0
+    }
+   ],
+   "camera": "mid kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Eight, nine, ten! Here I come!",
+     "mood": "happy",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "house",
+   "music": "funny",
+   "on": {
+    "milo": {
+     "at": [
+      1.0,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "plant": {
+     "at": [
+      2.7,
+      0.3
+     ],
+     "mood": "neutral"
+    },
+    "kai": {
+     "at": [
+      -1.6,
+      0.3
+     ],
+     "mood": "smug",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "freeze",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "mood": "surprised",
+     "at": "line 2"
+    }
+   ],
+   "camera": "mid milo kai plant push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "I'm a plant.",
+     "mood": "neutral",
+     "to": "camera"
+    },
+    {
+     "who": "kai",
+     "text": "Found you, Milo!",
+     "mood": "smug",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4,
+   "set": "house",
+   "music": "happy",
+   "on": {
+    "kai": {
+     "at": [
+      -2.8,
+      0.4
+     ],
+     "mood": "proud",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      0
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      0.9,
+      0
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      2.8,
+      0.4
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "count",
+     "for": 3,
+     "at": 0.2
+    }
+   ],
+   "camera": "mid kai zuri milo nova push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Zuri, Milo, Nova. That's everybody.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 4.5,
+   "set": "house",
+   "music": "scary",
+   "dark": 0.1,
+   "on": {
+    "kai": {
+     "at": [
+      -2.8,
+      0.4
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      0
+     ],
+     "mood": "scared",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      0.9,
+      0
+     ],
+     "mood": "scared",
+     "face": "camera"
+    },
+    "nova": {
+     "at": [
+      2.8,
+      0.4
+     ],
+     "mood": "scared",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "shiver",
+     "for": 4,
+     "at": "after line 1"
+    },
+    {
+     "who": "milo",
+     "does": "shiver",
+     "for": 4,
+     "at": "after line 1"
+    },
+    {
+     "who": "nova",
+     "does": "shiver",
+     "for": 4,
+     "at": "after line 1"
+    }
+   ],
+   "camera": [
+    "mid kai zuri milo nova push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "extra",
+     "text": "Hee hee hee!",
+     "mood": "happy",
+     "off_screen": true
+    },
+    {
+     "who": "kai",
+     "text": "Then who is that?",
+     "mood": "scared",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 3.5,
+   "set": "house",
+   "music": "scary",
+   "dark": 0.1,
+   "on": {
+    "kai": {
+     "at": [
+      -2.4,
+      0.6
+     ],
+     "mood": "scared",
+     "hold": "lantern"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "sneak",
+     "to": [
+      0.2,
+      0.2
+     ],
+     "at": 0.1
+    }
+   ],
+   "camera": "mid kai follow",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Hello? You can come out now.",
+     "mood": "scared"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 3.5,
+   "set": "house",
+   "music": "magic",
+   "on": {
+    "extra": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "extra",
+     "does": "pop_up",
+     "at": 0
+    },
+    {
+     "who": "extra",
+     "does": "wave",
+     "for": 2,
+     "at": 0.6
+    },
+    {
+     "fx": "sparkle",
+     "at": 0.2,
+     "on": "extra"
+    }
+   ],
+   "camera": "mid extra push",
+   "say": [
+    {
+     "who": "extra",
+     "text": "You found me!",
+     "mood": "excited",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5.5,
+   "set": "house",
+   "music": "sad",
+   "on": {
+    "extra": {
+     "at": [
+      1.3,
+      0.2
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "scared",
+     "face": "extra"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "sad",
+     "at": "after line 1 + 0.1"
+    }
+   ],
+   "camera": [
+    "mid extra kai push",
+    {
+     "shot": "close",
+     "on": [
+      "extra"
+     ],
+     "at": "line 1 + 0.6",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "extra",
+     "text": "I hid one hundred years ago. Everybody went home.",
+     "mood": "sad",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4.5,
+   "set": "house",
+   "music": "warm",
+   "on": {
+    "extra": {
+     "at": [
+      1.3,
+      0.2
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "extra"
+    }
+   },
+   "do": [
+    {
+     "who": "extra",
+     "mood": "crying",
+     "at": "after line 1 - 0.6"
+    },
+    {
+     "who": "extra",
+     "mood": "excited",
+     "at": "after line 1 + 0.8"
+    }
+   ],
+   "camera": [
+    "close kai push",
+    {
+     "shot": "close",
+     "on": [
+      "extra"
+     ],
+     "at": "after line 1 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "A hundred years? Then you're the winner!",
+     "mood": "happy",
+     "to": "extra"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4,
+   "set": "house",
+   "music": "happy",
+   "on": {
+    "extra": {
+     "at": [
+      0,
+      0.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.9,
+      -0.2
+     ],
+     "mood": "excited",
+     "face": "extra"
+    },
+    "zuri": {
+     "at": [
+      1.9,
+      -0.2
+     ],
+     "mood": "excited",
+     "face": "extra"
+    },
+    "milo": {
+     "at": [
+      -3.7,
+      -0.8
+     ],
+     "mood": "excited",
+     "face": "extra"
+    },
+    "nova": {
+     "at": [
+      3.7,
+      -0.8
+     ],
+     "mood": "excited",
+     "face": "extra"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "who": "zuri",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "who": "nova",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.2
+    },
+    {
+     "fx": "confetti",
+     "at": 0.5
+    }
+   ],
+   "camera": "mid extra kai zuri push",
+   "say": [
+    {
+     "who": "extra",
+     "text": "Again! Now I'll count!",
+     "mood": "excited",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4,
+   "set": "house",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      -0.6,
+      0.4
+     ],
+     "mood": "smug",
+     "face": "camera"
+    },
+    "plant2": {
+     "at": [
+      1.6,
+      0.5
+     ],
+     "mood": "neutral"
+    }
+   },
+   "camera": "mid kai plant2 push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "I hid so well. But ghosts can walk through walls.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "dur": 3,
+   "set": "house",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.0,
+      0.4
+     ],
+     "mood": "smug",
+     "face": "camera"
+    },
+    "extra": {
+     "at": [
+      1.1,
+      0.2
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "extra",
+     "does": "pop_up",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "mood": "surprised",
+     "at": "line 1 + 0.2"
+    },
+    {
+     "who": "kai",
+     "does": "jump",
+     "for": 1,
+     "at": "line 1 + 0.3"
+    }
+   ],
+   "camera": "mid kai extra push",
+   "say": [
+    {
+     "who": "extra",
+     "text": "Found you!",
+     "mood": "excited",
+     "to": "kai"
+    }
+   ]
+  }
+ ]
+}

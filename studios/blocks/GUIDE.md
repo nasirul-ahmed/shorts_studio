@@ -82,6 +82,7 @@ Good examples: `channels\roblox\films\09_slowest_race` and `12_wishing_well`.
 - `"close kai push"`: size, who, move. Sizes: `face close mid full wide low high top side back over pov`. Moves: `push pull left right up down orbit hold shake follow`.
 - Cuts inside a shot: `["wide kai nova", {"shot": "close", "on": ["cup"], "at": "word gold"}]`.
 - `"view:front"` uses a ready view of the place.
+- `{"from": [x, y, z], "look": [x, y, z], "lens": 44}` puts the camera at an exact point of the place, for a special picture such as Dad seen through the classroom window (film 13). A higher `lens` sees more.
 - The engine tries about 40 positions and takes one where the faces aren't hidden. It prints a note if there is none.
 
 **Voices:** `kai` (also the narrator), `zuri`, `milo`, `nova`, `old`, `crowd`. Settings are in `voices.json`. A cast member can have its own: `"voice": {"voice": "am_puck", "pitch": 7, "speed": 0.85}`.

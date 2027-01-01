@@ -1,0 +1,604 @@
+{
+ "style": "avatar",
+ "cast": {
+  "dragon": {
+   "kind": "dragon",
+   "size": 1.65,
+   "voice": {
+    "voice": "bm_george",
+    "pitch": -4,
+    "speed": 0.88
+   }
+  },
+  "auto": {
+   "kind": "car"
+  },
+  "bloom": {
+   "kind": "flower"
+  },
+  "bloom2": {
+   "kind": "flower"
+  }
+ },
+ "sets": {
+  "yard": {
+   "place": "school"
+  },
+  "park": {
+   "place": "park"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "set": "yard",
+   "music": "epic",
+   "on": {
+    "kai": {
+     "at": [
+      -1.0,
+      0.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      1.6,
+      1.7,
+      -1.6
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "float",
+     "for": 5,
+     "at": 0
+    }
+   ],
+   "camera": "mid kai zuri push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "In this world, everyone has a superpower.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "yard",
+   "music": "epic",
+   "on": {
+    "milo": {
+     "at": [
+      0,
+      0
+     ],
+     "mood": "proud",
+     "face": "camera"
+    },
+    "auto": {
+     "at": [
+      0,
+      3.25,
+      0
+     ],
+     "mood": "neutral",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "lift",
+     "for": 5,
+     "at": 0
+    }
+   ],
+   "camera": {
+    "from": [
+     -1.6,
+     2.4,
+     10.5
+    ],
+    "look": [
+     0,
+     2.1,
+     0
+    ],
+    "lens": 46
+   },
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Zuri can fly. Milo can lift cars.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "yard",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "shy",
+     "face": "camera",
+     "hold": "bloom"
+    }
+   },
+   "do": [
+    {
+     "fx": "sparkle",
+     "at": 0.5,
+     "on": "kai"
+    }
+   ],
+   "camera": "close kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "And I can make a flower.",
+     "mood": "shy",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4,
+   "set": "yard",
+   "music": "funny",
+   "on": {
+    "milo": {
+     "at": [
+      1.3,
+      0.2
+     ],
+     "mood": "smug",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "sad",
+     "face": "milo",
+     "hold": "bloom"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "laugh",
+     "for": 2,
+     "at": "after line 1 - 0.1"
+    }
+   ],
+   "camera": [
+    "mid milo kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "after line 1 + 0.6",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "A flower? That's not a superpower!",
+     "mood": "smug",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "set": "park",
+   "music": "scary",
+   "on": {
+    "dragon": {
+     "at": [
+      0,
+      -2.8
+     ],
+     "mood": "angry",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "fx": "shake",
+     "at": 0.1
+    },
+    {
+     "who": "dragon",
+     "does": "stomp",
+     "at": 0.2
+    },
+    {
+     "who": "dragon",
+     "does": "stomp",
+     "at": 1.4
+    },
+    {
+     "fx": "shake",
+     "at": 1.6
+    }
+   ],
+   "camera": "low dragon shake",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Then the dragon came.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "park",
+   "music": "epic",
+   "on": {
+    "dragon": {
+     "at": [
+      1.7,
+      -2.6
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -3.0,
+      2.0,
+      -0.2
+     ],
+     "mood": "brave",
+     "face": "dragon"
+    },
+    "milo": {
+     "at": [
+      -1.6,
+      0.8
+     ],
+     "mood": "brave",
+     "face": "dragon"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "float",
+     "for": 2,
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "push",
+     "for": 1.6,
+     "at": 0.2
+    },
+    {
+     "fx": "smoke",
+     "at": "after line 1 - 0.5",
+     "on": "milo"
+    },
+    {
+     "who": "milo",
+     "does": "faint",
+     "at": "after line 1 - 0.3"
+    },
+    {
+     "who": "zuri",
+     "does": "dizzy",
+     "for": 2,
+     "at": "after line 1 - 0.3"
+    }
+   ],
+   "camera": "full dragon zuri milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Flying didn't stop it. Muscles didn't stop it.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "set": "park",
+   "music": "tense",
+   "on": {
+    "dragon": {
+     "at": [
+      1.7,
+      -2.6
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.9,
+      0.9
+     ],
+     "mood": "brave",
+     "face": "dragon",
+     "hold": "bloom"
+    }
+   },
+   "do": [
+    {
+     "who": "dragon",
+     "mood": "sad",
+     "at": "after line 2 - 0.4"
+    }
+   ],
+   "camera": [
+    "full dragon kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Kai! Run!",
+     "mood": "scared",
+     "off_screen": true
+    },
+    {
+     "who": "kai",
+     "text": "Wait. It isn't angry. It's sad.",
+     "mood": "worried",
+     "to": "dragon"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 3.5,
+   "set": "park",
+   "music": "warm",
+   "on": {
+    "dragon": {
+     "at": [
+      1.5,
+      -2.2
+     ],
+     "mood": "sad",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.6,
+      0.7
+     ],
+     "mood": "happy",
+     "face": "dragon",
+     "hold": "bloom"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "show",
+     "thing": "bloom",
+     "for": 3,
+     "at": 0.1
+    }
+   ],
+   "camera": "full dragon kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "This is for you.",
+     "mood": "happy",
+     "to": "dragon"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 5.5,
+   "set": "park",
+   "music": "warm",
+   "on": {
+    "dragon": {
+     "at": [
+      0,
+      -1.6
+     ],
+     "mood": "surprised",
+     "face": "camera",
+     "hold": "bloom2"
+    }
+   },
+   "do": [
+    {
+     "who": "dragon",
+     "mood": "love",
+     "at": "after line 1"
+    }
+   ],
+   "camera": "mid dragon push",
+   "say": [
+    {
+     "who": "dragon",
+     "text": "For me? Everyone brings swords. Nobody ever brings flowers.",
+     "mood": "shy",
+     "to": "camera"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "set": "park",
+   "music": "happy",
+   "weather": "petals",
+   "on": {
+    "dragon": {
+     "at": [
+      0.6,
+      -2.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.9,
+      0.5
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      3.5,
+      0.2
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      -3.6,
+      -0.8
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.3
+    },
+    {
+     "who": "zuri",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.3
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "for": 4,
+     "at": 0.3
+    },
+    {
+     "fx": "hearts",
+     "at": 0.8,
+     "on": "dragon"
+    }
+   ],
+   "camera": "full dragon kai zuri milo push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Being kind is the strongest superpower.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "set": "park",
+   "music": "funny",
+   "weather": "petals",
+   "on": {
+    "dragon": {
+     "at": [
+      1.6,
+      -2.4
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      -1.6,
+      0.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "dragon",
+     "does": "sneeze",
+     "at": 0.1
+    },
+    {
+     "fx": "smoke",
+     "at": "after line 1 - 0.2",
+     "on": "milo"
+    },
+    {
+     "fx": "shake",
+     "at": "after line 1 - 0.2"
+    },
+    {
+     "who": "milo",
+     "mood": "tired",
+     "at": "after line 1"
+    }
+   ],
+   "camera": [
+    "full dragon milo push",
+    {
+     "shot": "close",
+     "on": [
+      "milo"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "dragon",
+     "text": "Achoo!",
+     "mood": "surprised"
+    },
+    {
+     "who": "milo",
+     "text": "Maybe one flower is enough.",
+     "mood": "tired",
+     "to": "camera"
+    }
+   ]
+  }
+ ]
+}
