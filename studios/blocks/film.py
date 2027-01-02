@@ -12,7 +12,8 @@ import soundfile as sf
 from core import config as C
 from core.store import lock
 from core.tools import NODE, ff
-from studios.blocks.screenplay import check, directed, words
+from studios.blocks.screenplay import advise, check, directed, same, words
+from studios.blocks.soundtrack import direct
 
 HERE = C.BASE / "studios" / "blocks"
 ENDING, TEMPLATES, FPS, SR = HERE / "ending", C.BASE / "templates", 30, 48000
@@ -60,7 +61,7 @@ def films(c):
 def voices(c, film):
     """Voices first: how long each line takes decides how long each shot is."""
     from core import timeline as TL
-    d, w = folders(c, film); ep = read(d / "story.json"); who = {k: (v["voice"], v["pitch"], v["speed"]) for k, v in read(HERE / "voices.json").items()}; ids = [s["id"] for s in ep["shots"]]; code = (d / "shots.js").read_text("utf-8") if (d / "shots.js").exists() else ""; cast_voices(ep, who)
+    d, w = folders(c, film); ep = same(read(d / "story.json")); who = {k: (v["voice"], v["pitch"], v["speed"]) for k, v in read(HERE / "voices.json").items()}; ids = [s["id"] for s in ep["shots"]]; code = (d / "shots.js").read_text("utf-8") if (d / "shots.js").exists() else ""; cast_voices(ep, who)
     if len(set(ids)) != len(ids): raise SystemExit("Two shots have the same id in story.json")
     for i in [s["id"] for s in ep["shots"] if not directed(s)]:
         if not re.search(rf"^\s*{re.escape(i)}\s*\(", code, re.M): raise SystemExit(f"Shot {i} has no \"set\" or \"place\" in story.json, and shots.js doesn't draw it either")
@@ -68,6 +69,7 @@ def voices(c, film):
     if any(map(directed, ep["shots"])):
         bad = check(ep, list(who), code)
         if bad: raise SystemExit("The screenplay has mistakes:\n- " + "\n- ".join(bad) + "\nEverything you can use: studio words")
+    for t in advise(ep): print("tip:", t)
     for s in ep["shots"]:
         for q in s.setdefault("say", []):
             if q["voice"] not in who: raise SystemExit(f"Unknown voice '{q['voice']}'. You have: {', '.join(who)}")
@@ -80,7 +82,7 @@ def voices(c, film):
         for q in s["say"]:
             if q.get("off_screen"): continue              # a voice over the picture: nobody's mouth moves
             a = np.abs(sf.read(w / q["file"])[0]); n = SR // FPS; e = np.array([a[i:i + n].mean() for i in range(0, len(a), n)]); e = np.convolve(e / np.percentile(e, 92), [.25, .5, .25], "same").clip(0, 1); lips.setdefault(q.get("who") or q["voice"], []).append([q["t"], [round(float(x), 2) for x in e]])
-    tl["lips"] = lips; (w / "timeline.json").write_text(json.dumps(tl), encoding="utf-8")
+    tl["lips"] = lips; direct(tl); (w / "timeline.json").write_text(json.dumps(tl), encoding="utf-8")
     for s in tl["shots"]: print(f"  {s['id']}  {s['t0']:5.1f} - {s['t1']:5.1f}  " + " / ".join(q["text"] for q in s["say"]))
     print(f"{tl['duration']} seconds, plus the 4.5 second ending")
 
@@ -127,6 +129,24 @@ def places(only=None, time="day"):
     print("Open", w)
 
 
+def characters(only=None, c=None, film=None):
+    """Draws characters from six sides (front, corner, side, back, whole body, face): names, all of them, or the cast of one film. What you see here is what every shot uses."""
+    from studios.blocks.screenplay import identity, rows
+    v = words()
+    if film:
+        ep = read(folders(c, film)[0] / "story.json"); cast = {k: q if isinstance(q, dict) else {"kind": q} for k, q in (ep.get("cast") or {}).items()}
+        ids = dict.fromkeys([*(k for s in ep["shots"] for k in ([s["on"]] if isinstance(s.get("on"), str) else s.get("on") or [])), *cast]); who = {k: {"id": k, "kind": k, **cast.get(k, {})} for k in ids}; who = {k: q for k, q in who.items() if q["kind"] in v["people"] and not q.get("alive")}; name = film
+    else:
+        ids = [n.strip() for n in only.split(",")] if only else list(v["looks"]); who = {k: {"id": k, "kind": k} for k in ids}; name = "_".join(ids)[:60] if only else "everybody"
+        for k in ids:
+            if k not in v["people"]: raise SystemExit(f"Nobody called '{k}'. There are: {', '.join(v['people'])}")
+    w = HERE / "characters"; run = w / f"work_{name}"; run.mkdir(parents=True, exist_ok=True); views = ("front", "corner", "side", "back", "whole", "face")
+    (run / "timeline.json").write_text(json.dumps({"style": "avatar", "shots": [{"id": f"P{i}", "who": k, "def": q, "t0": i * 6, "t1": i * 6 + 6, "say": []} for i, (k, q) in enumerate(who.items())], "duration": len(who) * 6, "fps": FPS, "lips": {}, "captions": [], "ending": False}), encoding="utf-8"); (run / "shots.js").write_text((HERE / "people.js").read_text("utf-8"), encoding="utf-8")
+    T = [(f"{i * 6 + n + .5}", f"{k}: {s}") for i, k in enumerate(who) for n, s in enumerate(views)]; render(run, run, run / "stills", "--stills", ",".join(t for t, _ in T)); sheet(run / "stills", T, w / f"{name}.jpg", 6 if len(who) < 4 else 12, 270, 480)
+    if only and len(ids) == 1 and only in v["looks"]: identity(v, only)
+    print("Open", w / f"{name}.jpg")
+
+
 def sheet(stills, items, out, cols=6, W=270, H=480):
     from PIL import Image, ImageDraw
     im = Image.new("RGB", (W * min(cols, len(items)), H * -(-len(items) // cols))); g = ImageDraw.Draw(im)
@@ -144,7 +164,10 @@ def sound(c, film):
     s = w / "silent.mp4"
     if not s.exists() or s.stat().st_mtime < (w / "timeline.json").stat().st_mtime: print(f"Sound ready. The pictures aren't drawn yet: studio build {c.id} {film}"); return
     (w / "list.txt").write_text("".join(f"file '{p.as_posix()}'\n" for p in (s, end / "silent.mp4")), encoding="utf-8"); tmp = w / "final_part.mp4"
-    ff("-f", "concat", "-safe", "0", "-i", w / "list.txt", "-i", w / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", tmp); os.replace(tmp, w / "final.mp4"); print("Finished:", w / "final.mp4")
+    ff("-f", "concat", "-safe", "0", "-i", w / "list.txt", "-i", w / "mix.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", tmp)
+    try: os.replace(tmp, w / "final.mp4")
+    except PermissionError: raise SystemExit(f"The new film is ready, but the old final.mp4 is open in another program, so it can't be replaced. Close it, then run build again. The new film is here: {tmp}")
+    print("Finished:", w / "final.mp4")
 
 
 def build(c, film):

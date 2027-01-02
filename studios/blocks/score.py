@@ -61,12 +61,12 @@ def mix(tl, folder, work):
     """Returns the film's sound: music ducks under the voices."""
     env, n = load(folder), int(tl["duration"] * SR); S = {s["id"]: s for s in tl["shots"]}; T = {k: (s["t0"], s["t1"]) for k, s in S.items()}
     from studios.blocks import autosound as auto               # a film without sound.py, or with only half of it, gets the rest by itself
-    mu = (env["music"](T, lambda k: T[k][0], ["I", "V", "vi", "IV"]) if "music" in env else auto.music(T, None, None, tl["shots"])).render(work)[:n]; mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); x = Fx(n, work)
+    mu = (env["music"](T, lambda k: T[k][0], ["I", "V", "vi", "IV"]) if "music" in env else auto.music(tl["shots"], folder.name, tl.get("cast"), tl.get("sets"))).render(work)[:n]; mu = np.pad(mu, ((0, n - len(mu)), (0, 0))); mu = mu if "music" in env else auto.balance(mu, tl, SR); x = Fx(n, work)
     P = lambda k, a, u, g=.5, p=0.: x.put(a, S[k]["t0"] + u, g, p)
     say = lambda k, i: S[k]["say"][i]["t"] - S[k]["t0"]; fin = lambda k, i: say(k, i) + S[k]["say"][i]["len"]
     steps = lambda k, a, b, st, g=.22: [P(k, knock(x, 150 + 40 * (j % 2)), q, g) for j, q in enumerate(np.arange(a, b, st))]
     if "sfx" in env: env["sfx"](S, x, P, say, fin, steps, [84, 88, 91, 96, 100, 103], [96, 100, 103, 108])
-    else: auto.sfx(tl["shots"], auto.cues(work), x, P)
+    else: auto.sfx(tl["shots"], auto.cues(work), x, P, (tl.get("cast"), tl.get("sets")))
     v = np.zeros((n, 2))
     for s in tl["shots"]:
         for q in s["say"]: a = sf.read(work / q["file"], always_2d=True)[0]; i = int(q["t"] * SR); a = a / np.sqrt((a[np.abs(a) > .02] ** 2).mean()) * .15; e = min(n, i + len(a)); v[i:e] += a[:e - i]

@@ -16,6 +16,10 @@ ONE SENTENCE: what this kind of video is.
 
 - WHAT A GOOD IDEA FOR THIS PATTERN HAS
 
+## Continuity
+
+Avoid continuity mistakes in the film: in the same place everybody keeps their side, and nothing appears, disappears or changes during a cut.
+
 ## Look
 
 PLACE, LIGHT, CAMERA, ANYTHING SHOWN IN EVERY VIDEO

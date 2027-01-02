@@ -14,3 +14,4 @@ __pycache__/
 *.zip
 channels/*/film_work/
 studios/blocks/places/
+studios/blocks/characters/

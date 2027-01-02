@@ -1,0 +1,455 @@
+{
+ "style": "avatar",
+ "cast": {
+  "mom": {
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 0,
+    "speed": 1
+   }
+  },
+  "teacher": {
+   "voice": {
+    "voice": "af_sarah",
+    "pitch": -1,
+    "speed": 1
+   }
+  },
+  "hazel": {
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 5,
+    "speed": 1
+   }
+  },
+  "bully": {
+   "voice": {
+    "voice": "am_michael",
+    "pitch": -1,
+    "speed": 1
+   }
+  }
+ },
+ "sets": {
+  "room": {
+   "place": "bedroom",
+   "time": "night"
+  },
+  "kitchen": {
+   "place": "kitchen"
+  },
+  "gate": {
+   "place": "school"
+  },
+  "class": {
+   "place": "classroom"
+  },
+  "park": {
+   "place": "park"
+  },
+  "eve": {
+   "place": "park",
+   "time": "evening"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4,
+   "set": "room",
+   "on": {
+    "kai": {
+     "at": "middle",
+     "outfit": "pyjamas"
+    }
+   },
+   "say": [
+    {
+     "who": "kai",
+     "text": "Tomorrow is the big race.",
+     "mood": "worried"
+    }
+   ],
+   "do": [],
+   "camera": "mid kai push"
+  },
+  {
+   "id": "S2",
+   "dur": 3.5,
+   "set": "room",
+   "on": [
+    "kai"
+   ],
+   "say": [],
+   "do": [
+    {
+     "who": "kai",
+     "does": "yawn"
+    },
+    {
+     "who": "kai",
+     "does": "stretch",
+     "at": 1.6
+    }
+   ],
+   "camera": "full kai"
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "kitchen",
+   "on": {
+    "kai": {
+     "at": "left",
+     "outfit": "school"
+    },
+    "mom": {
+     "at": "right"
+    }
+   },
+   "say": [
+    {
+     "who": "mom",
+     "text": "Eat well, and run well!",
+     "mood": "happy"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "wave",
+     "at": 2.2
+    }
+   ],
+   "camera": "mid kai mom"
+  },
+  {
+   "id": "S4",
+   "dur": 4.5,
+   "set": "gate",
+   "on": {
+    "kai": {
+     "at": [
+      -2.2,
+      0
+     ],
+     "face": "camera"
+    },
+    "hazel": {
+     "at": [
+      0,
+      0.3
+     ],
+     "outfit": "school",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2.2,
+      0
+     ],
+     "outfit": "school",
+     "face": "camera"
+    }
+   },
+   "say": [
+    {
+     "who": "hazel",
+     "text": "We all look the same today!",
+     "mood": "excited"
+    }
+   ],
+   "do": [],
+   "camera": "full kai hazel milo push"
+  },
+  {
+   "id": "S5",
+   "dur": 3.5,
+   "set": "gate",
+   "on": {
+    "hazel": {
+     "at": [
+      -1.3,
+      0
+     ]
+    },
+    "milo": {
+     "at": [
+      1.3,
+      0
+     ],
+     "face": "camera"
+    }
+   },
+   "say": [
+    {
+     "who": "milo",
+     "text": "No. We have our names.",
+     "mood": "proud"
+    }
+   ],
+   "do": [],
+   "camera": "close milo push"
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "class",
+   "on": {
+    "teacher": {
+     "at": [
+      0,
+      0
+     ],
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.3,
+      0.4
+     ]
+    },
+    "hazel": {
+     "at": [
+      2.3,
+      0.4
+     ]
+    }
+   },
+   "say": [
+    {
+     "who": "teacher",
+     "text": "The race starts in the park. Go!",
+     "mood": "happy"
+    }
+   ],
+   "do": [
+    {
+     "who": "hazel",
+     "does": "clap",
+     "at": 2.5
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4.5,
+   "set": "park",
+   "on": {
+    "kai": {
+     "at": "far left",
+     "outfit": "sports"
+    },
+    "hazel": {
+     "at": "left",
+     "outfit": "sports"
+    },
+    "bully": {
+     "at": "back left"
+    }
+   },
+   "say": [
+    {
+     "who": "bully",
+     "text": "I will win!",
+     "mood": "smug"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "run",
+     "to": "right",
+     "at": 0.8
+    },
+    {
+     "who": "hazel",
+     "does": "run",
+     "to": "far right",
+     "at": 0.8
+    }
+   ],
+   "camera": "wide"
+  },
+  {
+   "id": "S8",
+   "dur": 4,
+   "set": "park",
+   "on": {
+    "hazel": {
+     "at": "middle",
+     "mood": "sad",
+     "face": "camera"
+    }
+   },
+   "say": [
+    {
+     "who": "hazel",
+     "text": "Ow! My foot!",
+     "mood": "crying"
+    }
+   ],
+   "do": [
+    {
+     "who": "hazel",
+     "does": "sit",
+     "at": 0.2
+    }
+   ],
+   "camera": "mid hazel push"
+  },
+  {
+   "id": "S9",
+   "dur": 4.5,
+   "set": "park",
+   "on": {
+    "kai": {
+     "at": "left"
+    },
+    "hazel": {
+     "at": "right"
+    }
+   },
+   "say": [
+    {
+     "who": "kai",
+     "text": "The race can wait.",
+     "mood": "love"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "kneel",
+     "at": 0.4
+    }
+   ],
+   "camera": "mid kai hazel"
+  },
+  {
+   "id": "S10",
+   "dur": 4.5,
+   "set": "park",
+   "on": {
+    "bully": {
+     "at": "left",
+     "mood": "surprised"
+    },
+    "kai": {
+     "at": "right"
+    }
+   },
+   "say": [
+    {
+     "who": "bully",
+     "text": "You stopped? For her?",
+     "mood": "surprised"
+    }
+   ],
+   "do": [],
+   "camera": "close bully"
+  },
+  {
+   "id": "S11",
+   "dur": 5,
+   "set": "eve",
+   "on": {
+    "kai": {
+     "at": [
+      -2.3,
+      0
+     ],
+     "face": "camera"
+    },
+    "hazel": {
+     "at": [
+      0,
+      0.2
+     ],
+     "face": "camera"
+    },
+    "bully": {
+     "at": [
+      2.3,
+      0
+     ],
+     "face": "camera"
+    }
+   },
+   "say": [
+    {
+     "who": "bully",
+     "text": "Then we finish together.",
+     "mood": "happy"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "cheer",
+     "at": 2.6
+    },
+    {
+     "who": "hazel",
+     "does": "cheer",
+     "at": 2.8
+    }
+   ],
+   "camera": "full kai hazel bully"
+  },
+  {
+   "id": "S12",
+   "dur": 4.5,
+   "set": "kitchen",
+   "on": {
+    "kai": {
+     "at": "left",
+     "outfit": null
+    },
+    "mom": {
+     "at": "right"
+    }
+   },
+   "say": [
+    {
+     "who": "mom",
+     "text": "So, who won?",
+     "mood": "happy"
+    },
+    {
+     "who": "kai",
+     "text": "Everybody.",
+     "mood": "proud"
+    }
+   ],
+   "do": [],
+   "camera": "mid kai mom"
+  },
+  {
+   "id": "S13",
+   "dur": 4,
+   "set": "room",
+   "on": {
+    "kai": {
+     "at": "middle",
+     "outfit": "pyjamas"
+    }
+   },
+   "say": [
+    {
+     "who": "kai",
+     "text": "Best race ever.",
+     "mood": "sleepy"
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "sleep",
+     "at": 2
+    }
+   ],
+   "camera": "full kai pull"
+  }
+ ]
+}

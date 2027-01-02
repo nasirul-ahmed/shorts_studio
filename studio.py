@@ -16,10 +16,12 @@
 
   studio templates                       list the video patterns for 3D films
   studio places                          draw every ready-made 3D place, to choose from  [city,school] [--at night]
+  studio characters                      draw the 3D characters from six sides  [kai,hazel] or [roblox <film>]
   studio words                           list every person, animal, thing, action, mood and place a 3D film can use  [castle]
   studio films     <channel>             list 3D films and how far each one is
   studio new       <channel> <film> --template <name>   start a 3D film
   studio voices    <channel> <film>      record its voices and work out the timing
+  studio fix       <channel> <film>      an AI repairs the directing of its story.json, never the words  [--ai ollama] or [--ai claude]
   studio look      <channel> <film>      draw test pictures  [--at 0.5,3,7]
   studio look      cardboard_kids <folder>   test pictures of a handmade cardboard script, before filming
   studio words     cardboard             everything a handmade cardboard script can use
@@ -126,7 +128,7 @@ def run(argv):
 def main(argv):
     if not argv: return menu()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter, usage="studio <command> [channel] ...")
-    p.add_argument("command", choices="doctor channels telegram login make plan story write film batch upload live pause schedule outro approvals phone approve posted backlog templates places words films new voices look build sound ready".split()); p.add_argument("target", nargs="?"); p.add_argument("folder", nargs="?", type=Path); p.add_argument("link", nargs="?"); p.add_argument("--idea"); p.add_argument("--template"); p.add_argument("--at"); p.add_argument("--count", type=int); p.add_argument("--anyway", action="store_true", help="film even if the script check finds a problem"); p.add_argument("--privacy", choices=("private", "unlisted", "public")); p.add_argument("--log", action="store_true", help=argparse.SUPPRESS)
+    p.add_argument("command", choices="doctor channels telegram login make plan story write film batch upload live pause schedule outro approvals phone approve posted backlog templates places characters words films new fix voices look build sound ready".split()); p.add_argument("target", nargs="?"); p.add_argument("folder", nargs="?", type=Path); p.add_argument("link", nargs="?"); p.add_argument("--idea"); p.add_argument("--template"); p.add_argument("--at"); p.add_argument("--ai", choices=("claude", "ollama", "anthropic"), help="which AI studio fix uses"); p.add_argument("--count", type=int); p.add_argument("--anyway", action="store_true", help="film even if the script check finds a problem"); p.add_argument("--privacy", choices=("private", "unlisted", "public")); p.add_argument("--log", action="store_true", help=argparse.SUPPRESS)
     a = p.parse_args(argv); k = a.command
     if k == "doctor": return doctor()
     if k == "channels": [print(f"{i:20} {C.channel(i).name}") for i in C.all_ids()]; return 0
@@ -135,6 +137,11 @@ def main(argv):
     if k == "backlog": from core.backlog import show as b; b(); return 0
     if k == "outro": from studios.cardboard.studio import make_outro; print("Saved", make_outro()); print("Saved", make_outro("handmade")); return 0
     if k == "places": from studios.blocks.film import places; places(a.target, a.at or "day"); return 0
+    if k == "characters":
+        from studios.blocks.film import characters
+        if a.folder: characters(c=C.channel(a.target), film=str(a.folder))
+        else: characters(a.target)
+        return 0
     if k == "words" and a.target == "cardboard": from studios.cardboard.workshop import script as W; W.refresh(C.STATE); print(W.describe()); return 0
     if k == "words": from studios.blocks.screenplay import show; show(a.target); return 0
     if k == "templates": from studios.blocks.film import templates; templates(); return 0
@@ -151,6 +158,10 @@ def main(argv):
     if k == "look" and c.studio == "cardboard":
         if not a.folder or not (a.folder / "scenes.json").exists(): p.error("give the script's folder, the one with scenes.json")
         return C.studio(c).look(c, a.folder.resolve(), a.at)
+    if k == "fix":
+        from studios.blocks.refine import fix
+        if not a.folder: p.error(f"which film? See: studio films {c.id}")
+        return fix(c, a.folder.name, a.ai)
     if k in ("films", "new", "voices", "look", "build", "sound", "ready"):
         from studios.blocks import film as F
         if k == "films": F.films(c); return 0
@@ -193,6 +204,6 @@ if __name__ == "__main__":
     except KeyboardInterrupt: sys.exit(130)
     except Exception:
         (C.STATE / "last_error.txt").write_text(traceback.format_exc(), encoding="utf-8"); traceback.print_exc()
-        if sys.argv[1:2] and sys.argv[1] in ("look", "words", "places", "templates", "films", "new", "voices", "doctor"): sys.exit(1)      # only tests and lists: the error is on the screen, no need to ring the phone
+        if sys.argv[1:2] and sys.argv[1] in ("look", "words", "places", "characters", "templates", "films", "new", "fix", "voices", "doctor"): sys.exit(1)      # only tests and lists: the error is on the screen, no need to ring the phone
         from core.telegram import say
         kind, err, _ = sys.exc_info(); say(f"🛑 Stopped ({' '.join(sys.argv[1:3])}): {kind.__name__}: {str(err)[:300]}"); sys.exit(1)

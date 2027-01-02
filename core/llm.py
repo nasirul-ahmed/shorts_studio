@@ -13,13 +13,13 @@ from core import config as C
 def ask(prompt, images=()):
     if C.LLM == "ollama":
         if images: raise RuntimeError("Ollama can't look at pictures here. Use LLM=claude_cli or LLM=anthropic for this")
-        body = {"model": C.OLLAMA_MODEL, "prompt": prompt, "stream": False, "format": "json", "options": {"num_ctx": 16384, "temperature": .8}}
+        body = {"model": C.OLLAMA_MODEL, "prompt": prompt, "stream": False, "format": "json", "options": {"num_ctx": max(16384, len(prompt) // 3 + 7000), "temperature": .8}}
         req = urllib.request.Request("http://127.0.0.1:11434/api/generate", json.dumps(body).encode(), {"Content-Type": "application/json"})
         return json.load(urllib.request.urlopen(req, timeout=900))["response"]
     if C.LLM == "anthropic":
         from anthropic import Anthropic
         pics = [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(p.read_bytes()).decode()}} for p in images]
-        r = Anthropic().messages.create(model="claude-sonnet-5-6" if C.CLAUDE_MODEL == "sonnet" else C.CLAUDE_MODEL, max_tokens=8000, messages=[{"role": "user", "content": pics + [{"type": "text", "text": prompt}]}])
+        r = Anthropic().messages.create(model="claude-sonnet-5-6" if C.CLAUDE_MODEL == "sonnet" else C.CLAUDE_MODEL, max_tokens=16000, messages=[{"role": "user", "content": pics + [{"type": "text", "text": prompt}]}])
         return "".join(b.text for b in r.content if b.type == "text")
     exe = shutil.which("claude")
     if not exe: raise RuntimeError("Claude Code isn't installed or isn't on PATH")

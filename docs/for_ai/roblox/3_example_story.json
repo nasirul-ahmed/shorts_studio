@@ -1,0 +1,597 @@
+{
+ "style": "avatar",
+ "cast": {
+  "bully": {
+   "kind": "bully",
+   "size": 1.18,
+   "voice": {
+    "voice": "am_adam",
+    "pitch": 1,
+    "speed": 0.95
+   }
+  },
+  "little": {
+   "kind": "child",
+   "size": 0.72,
+   "look": {
+    "skin": "#e0a070",
+    "hair": "#2a1c18",
+    "style": "puffs",
+    "top": "#ffd23f",
+    "pants": "#5b7fa8"
+   },
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 6,
+    "speed": 0.95
+   }
+  },
+  "mom": {
+   "kind": "mom",
+   "size": 1.15,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0,
+    "speed": 0.95
+   }
+  },
+  "teacher": {
+   "kind": "teacher",
+   "size": 1.12
+  },
+  "food": {
+   "kind": "sandwich",
+   "size": 0.75
+  },
+  "food2": {
+   "kind": "sandwich",
+   "size": 0.75
+  },
+  "food3": {
+   "kind": "sandwich",
+   "size": 0.75
+  },
+  "lunch": {
+   "kind": "bag"
+  },
+  "cookie1": {
+   "kind": "cookie",
+   "size": 0.5
+  }
+ },
+ "sets": {
+  "yard": {
+   "place": "school"
+  },
+  "park": {
+   "place": "park"
+  },
+  "home": {
+   "place": "kitchen",
+   "time": "evening"
+  },
+  "class": {
+   "place": "classroom"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "set": "yard",
+   "music": "tense",
+   "on": {
+    "bully": {
+     "at": [
+      1.2,
+      -0.3
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.5
+     ],
+     "mood": "scared",
+     "face": "camera",
+     "hold": "food"
+    }
+   },
+   "camera": "mid bully kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "This bully takes my lunch every day.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4,
+   "set": "yard",
+   "music": "tense",
+   "on": {
+    "bully": {
+     "at": [
+      1.4,
+      0.1
+     ],
+     "mood": "angry",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "scared",
+     "face": "bully",
+     "hold": "food"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "give",
+     "to": "bully",
+     "thing": "food",
+     "at": "after line 1"
+    }
+   ],
+   "camera": [
+    "mid bully kai push"
+   ],
+   "say": [
+    {
+     "who": "bully",
+     "text": "Lunch. Now!",
+     "mood": "angry",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4,
+   "set": "yard",
+   "music": "sneaky",
+   "card": "DAY 5",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "angry",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "confused",
+     "at": "after line 1 - 0.8"
+    }
+   ],
+   "camera": "close kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "But he never ate it. So one day, I followed him.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 5,
+   "set": "park",
+   "music": "sad",
+   "on": {
+    "bully": {
+     "at": [
+      1.2,
+      0
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "little": {
+     "at": [
+      -1.0,
+      0.8
+     ],
+     "mood": "happy",
+     "face": "camera",
+     "hold": "food2"
+    }
+   },
+   "do": [
+    {
+     "who": "bully",
+     "mood": "sad",
+     "at": "after line 2"
+    }
+   ],
+   "camera": [
+    "mid bully little push"
+   ],
+   "say": [
+    {
+     "who": "little",
+     "text": "Aren't you hungry?",
+     "mood": "worried",
+     "to": "bully"
+    },
+    {
+     "who": "bully",
+     "text": "No. You eat it.",
+     "mood": "happy",
+     "to": "little"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "set": "park",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      0.4
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "sad",
+     "at": 1.2
+    }
+   ],
+   "camera": "face kai push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "It was for his little sister.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 4.5,
+   "set": "home",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.3
+     ],
+     "mood": "shy",
+     "face": "mom"
+    },
+    "mom": {
+     "at": [
+      1.3,
+      0.2
+     ],
+     "mood": "confused",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "mom",
+     "mood": "love",
+     "at": "after line 2 + 0.3"
+    }
+   ],
+   "camera": "mid mom kai push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Mom, can we pack three lunches?",
+     "mood": "shy",
+     "to": "mom"
+    },
+    {
+     "who": "mom",
+     "text": "Three? Of course.",
+     "mood": "happy",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 5,
+   "set": "yard",
+   "music": "tense",
+   "on": {
+    "bully": {
+     "at": [
+      1.4,
+      0.1
+     ],
+     "mood": "angry",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "brave",
+     "face": "bully",
+     "hold": "lunch"
+    }
+   },
+   "do": [
+    {
+     "who": "bully",
+     "mood": "surprised",
+     "at": "after line 2 - 0.5"
+    },
+    {
+     "who": "kai",
+     "does": "give",
+     "to": "bully",
+     "thing": "lunch",
+     "at": "after line 2 - 0.3"
+    }
+   ],
+   "camera": [
+    "mid bully kai push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    },
+    {
+     "shot": "mid",
+     "on": [
+      "bully",
+      "kai"
+     ],
+     "at": "after line 2 - 0.2",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "bully",
+     "text": "Lunch. Now!",
+     "mood": "angry",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "This one's yours. And this is for your sister.",
+     "mood": "happy",
+     "to": "bully"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "yard",
+   "music": "warm",
+   "on": {
+    "bully": {
+     "at": [
+      1.4,
+      0.1
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -1.4,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "bully"
+    }
+   },
+   "do": [
+    {
+     "who": "bully",
+     "mood": "crying",
+     "at": "after line 1 - 0.3"
+    }
+   ],
+   "camera": [
+    "close bully push",
+    {
+     "shot": "close",
+     "on": [
+      "kai"
+     ],
+     "at": "line 2 - 0.1",
+     "move": "push"
+    }
+   ],
+   "say": [
+    {
+     "who": "bully",
+     "text": "I was so mean to you. I'm sorry.",
+     "mood": "sad",
+     "to": "kai"
+    },
+    {
+     "who": "kai",
+     "text": "Next time, just ask.",
+     "mood": "happy",
+     "to": "bully"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 4.5,
+   "set": "class",
+   "music": "warm",
+   "on": {
+    "teacher": {
+     "at": [
+      0,
+      -0.6
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "bully": {
+     "at": [
+      2.2,
+      0.2
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -2.0,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "does": "nod",
+     "for": 2,
+     "at": 0.3
+    }
+   ],
+   "camera": "mid teacher kai bully push",
+   "say": [
+    {
+     "voice": "kai",
+     "text": "We told our teacher. Now nobody at school is hungry.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "dur": 4,
+   "set": "park",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.0,
+      0.3
+     ],
+     "mood": "happy",
+     "face": "camera",
+     "hold": "cookie1"
+    },
+    "milo": {
+     "at": [
+      1.2,
+      0.3
+     ],
+     "mood": "smug",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "point",
+     "to": "kai",
+     "for": 1.5,
+     "at": 0.2
+    }
+   ],
+   "camera": "mid milo kai push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "Ooh! Give me your cookie!",
+     "mood": "excited",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "set": "park",
+   "music": "funny",
+   "on": {
+    "bully": {
+     "at": [
+      0,
+      -0.9
+     ],
+     "mood": "angry",
+     "face": "milo"
+    },
+    "milo": {
+     "at": [
+      2.1,
+      0.3
+     ],
+     "mood": "scared",
+     "face": "bully"
+    },
+    "kai": {
+     "at": [
+      -2.1,
+      0.3
+     ],
+     "mood": "smug",
+     "face": "milo",
+     "hold": "cookie1"
+    }
+   },
+   "do": [
+    {
+     "who": "bully",
+     "does": "cross_arms",
+     "for": 4,
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "shiver",
+     "for": 2,
+     "at": "after line 1 - 0.2"
+    }
+   ],
+   "camera": "mid bully milo kai push",
+   "say": [
+    {
+     "who": "bully",
+     "text": "Nobody takes his lunch.",
+     "mood": "angry",
+     "to": "milo"
+    },
+    {
+     "who": "milo",
+     "text": "I was only joking!",
+     "mood": "scared",
+     "to": "bully"
+    }
+   ]
+  }
+ ]
+}

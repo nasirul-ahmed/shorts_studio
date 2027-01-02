@@ -1,0 +1,780 @@
+{
+ "style": "avatar",
+ "cast": {
+  "ghost": {
+   "kind": "ghost",
+   "size": 1.1
+  },
+  "cat": {
+   "kind": "cat",
+   "size": 0.65
+  },
+  "key": {
+   "kind": "key",
+   "name": false
+  }
+ },
+ "sets": {
+  "house": {
+   "place": "haunted_house",
+   "time": "night"
+  },
+  "hallway": {
+   "place": "haunted_hallway",
+   "time": "night"
+  },
+  "bedroom": {
+   "place": "haunted_bedroom",
+   "time": "night"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 4,
+   "set": "house",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "mood": "determined",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.2,
+      0.1
+     ],
+     "mood": "nervous",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "enter",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "enter",
+     "from": "off right",
+     "at": 0.5
+    },
+    {
+     "who": "kai",
+     "does": "hands_on_hips",
+     "at": "word brave"
+    },
+    {
+     "who": "milo",
+     "does": "look_around",
+     "at": 2.6
+    }
+   ],
+   "camera": "wide kai milo push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "We entered the haunted house to prove we were brave.",
+     "mood": "determined",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4,
+   "set": "house",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0
+     ],
+     "mood": "mischievous",
+     "face": "milo"
+    },
+    "milo": {
+     "at": [
+      1,
+      0.5
+     ],
+     "mood": "terrified",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "shiver",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "shake_head",
+     "at": "word not"
+    },
+    {
+     "who": "milo",
+     "mood": "embarrassed",
+     "at": "word cold"
+    }
+   ],
+   "camera": "mid milo kai push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "I am not scared. I am just cold.",
+     "mood": "embarrassed",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 4.5,
+   "set": "house",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      -1.2,
+      0.3
+     ],
+     "mood": "proud",
+     "face": "milo"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0
+     ],
+     "mood": "worried",
+     "face": "kai"
+    },
+    "key": {
+     "at": [
+      -0.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "look_around",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "pick_up",
+     "thing": "key",
+     "at": "word key"
+    }
+   ],
+   "camera": "wide kai milo key push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "There is nobody here. Let's get the key and leave.",
+     "mood": "proud",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 4.5,
+   "set": "house",
+   "music": "mystery",
+   "on": {
+    "kai": {
+     "at": [
+      -1.5,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera",
+     "hold": "key"
+    },
+    "milo": {
+     "at": [
+      1.5,
+      0.5
+     ],
+     "mood": "nervous",
+     "face": "ghost"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -1.8
+     ],
+     "mood": "evil",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "fx": "dark",
+     "at": 0
+    },
+    {
+     "who": "ghost",
+     "does": "appear",
+     "at": 0.3
+    },
+    {
+     "who": "ghost",
+     "does": "float",
+     "to": "middle",
+     "at": 1
+    },
+    {
+     "who": "milo",
+     "does": "point",
+     "to": "ghost",
+     "at": "word shadow"
+    },
+    {
+     "who": "milo",
+     "mood": "terrified",
+     "at": "word closer"
+    },
+    {
+     "who": "kai",
+     "does": "look_at",
+     "to": "ghost",
+     "at": "word closer"
+    },
+    {
+     "who": "kai",
+     "mood": "shocked",
+     "at": "after line 1"
+    }
+   ],
+   "camera": "wide kai milo ghost push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "Kai, why is that shadow getting closer?",
+     "mood": "nervous",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 2.5,
+   "set": "house",
+   "music": "scary",
+   "transition": "flash",
+   "on": {
+    "ghost": {
+     "at": [
+      0,
+      0
+     ],
+     "mood": "evil",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "fx": "lightning",
+     "at": 0
+    },
+    {
+     "who": "ghost",
+     "does": "loom",
+     "at": 0.4
+    }
+   ],
+   "camera": "close ghost push"
+  },
+  {
+   "id": "S6",
+   "dur": 3.5,
+   "set": "house",
+   "music": "chase",
+   "on": {
+    "kai": {
+     "at": [
+      -0.6,
+      0.9
+     ],
+     "mood": "panicked",
+     "face": "camera",
+     "hold": "key"
+    },
+    "milo": {
+     "at": [
+      1.3,
+      0.5
+     ],
+     "mood": "terrified",
+     "face": "ghost"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -1.4
+     ],
+     "mood": "evil",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "drop",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "jump_back",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "does": "run",
+     "to": "door",
+     "at": 0.8
+    },
+    {
+     "who": "milo",
+     "does": "run",
+     "to": "door",
+     "at": 0.8
+    },
+    {
+     "who": "ghost",
+     "does": "chase",
+     "to": "kai",
+     "at": 1.2
+    }
+   ],
+   "camera": "full kai milo ghost shake",
+   "say": [
+    {
+     "who": "kai",
+     "text": "RUN! That is definitely not a shadow!",
+     "mood": "panicked",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "dur": 4,
+   "set": "hallway",
+   "music": "chase",
+   "transition": "whip",
+   "on": {
+    "kai": {
+     "at": [
+      -1,
+      0
+     ],
+     "mood": "panicked",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1,
+      0
+     ],
+     "mood": "panicked",
+     "face": "kai"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -4
+     ],
+     "mood": "evil",
+     "face": "milo"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "run",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "run",
+     "at": 0
+    },
+    {
+     "who": "ghost",
+     "does": "chase",
+     "to": "milo",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "look_back",
+     "at": "word following"
+    },
+    {
+     "who": "milo",
+     "mood": "crying",
+     "at": "word knew"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "It is following us! I knew this was a bad idea!",
+     "mood": "panicked",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "dur": 5,
+   "set": "bedroom",
+   "music": "mystery",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.4
+     ],
+     "mood": "nervous",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.3,
+      0.4
+     ],
+     "mood": "terrified",
+     "face": "ghost"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -0.9
+     ],
+     "mood": "terrified",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "stop",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "mood": "confused",
+     "at": "word stopped"
+    },
+    {
+     "who": "kai",
+     "does": "look_back",
+     "at": "word stopped"
+    },
+    {
+     "who": "ghost",
+     "does": "hide",
+     "at": "word hiding"
+    },
+    {
+     "who": "ghost",
+     "does": "tremble",
+     "at": "after line 1"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Wait. It stopped. Why is it hiding behind us?",
+     "mood": "confused",
+     "to": "milo"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "full",
+     "on": [
+      "kai",
+      "milo",
+      "ghost"
+     ],
+     "move": "hold"
+    },
+    {
+     "shot": "mid",
+     "on": [
+      "kai",
+      "milo",
+      "ghost"
+     ],
+     "at": 2.1,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "dur": 2.5,
+   "set": "bedroom",
+   "music": "none",
+   "on": {
+    "cat": {
+     "at": [
+      0.4,
+      1.3
+     ],
+     "mood": "proud",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "cat",
+     "does": "enter",
+     "from": "off right",
+     "at": 0
+    },
+    {
+     "who": "cat",
+     "does": "sit",
+     "at": 1.5
+    },
+    {
+     "fx": "sparkle",
+     "at": 1.7
+    }
+   ],
+   "camera": "close cat push"
+  },
+  {
+   "id": "S10",
+   "dur": 4,
+   "set": "bedroom",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.7,
+      0.1
+     ],
+     "mood": "surprised",
+     "face": "cat"
+    },
+    "milo": {
+     "at": [
+      1.8,
+      -0.1
+     ],
+     "mood": "shocked",
+     "face": "ghost"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -0.9
+     ],
+     "mood": "terrified",
+     "face": "cat"
+    },
+    "cat": {
+     "at": [
+      0.4,
+      1.3
+     ],
+     "mood": "neutral",
+     "face": "ghost",
+     "pose": "sit"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "point",
+     "to": "cat",
+     "at": "word that"
+    },
+    {
+     "who": "cat",
+     "does": "jump",
+     "at": "word cat"
+    },
+    {
+     "who": "ghost",
+     "does": "jump_back",
+     "at": "word cat + 0.3"
+    },
+    {
+     "who": "ghost",
+     "does": "shiver",
+     "at": "after line 1"
+    }
+   ],
+   "camera": "full kai milo ghost cat push",
+   "say": [
+    {
+     "who": "milo",
+     "text": "The ghost is scared of that tiny cat?",
+     "mood": "shocked",
+     "to": "kai"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4.5,
+   "set": "bedroom",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      0.3
+     ],
+     "mood": "smug",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.9,
+      -0.2
+     ],
+     "mood": "relieved",
+     "face": "kai"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -1.1
+     ],
+     "mood": "terrified",
+     "face": "cat"
+    },
+    "cat": {
+     "at": [
+      0.4,
+      1.3
+     ],
+     "mood": "proud",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "point",
+     "to": "ghost",
+     "at": "word monster"
+    },
+    {
+     "who": "kai",
+     "does": "point",
+     "to": "cat",
+     "at": "word biggest"
+    },
+    {
+     "who": "cat",
+     "does": "stretch",
+     "at": "word fear"
+    },
+    {
+     "who": "milo",
+     "does": "laugh",
+     "at": "after line 1"
+    }
+   ],
+   "camera": "full kai milo ghost cat push",
+   "say": [
+    {
+     "who": "kai",
+     "text": "We came looking for a monster. We found its biggest fear.",
+     "mood": "smug",
+     "to": "milo"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "dur": 3,
+   "set": "bedroom",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      0.3
+     ],
+     "mood": "excited",
+     "face": "ghost"
+    },
+    "milo": {
+     "at": [
+      1.7,
+      -0.2
+     ],
+     "mood": "relieved",
+     "face": "ghost"
+    },
+    "ghost": {
+     "at": [
+      0,
+      -1.1
+     ],
+     "mood": "panicked",
+     "face": "cat"
+    },
+    "cat": {
+     "at": [
+      0.4,
+      1.3
+     ],
+     "mood": "mischievous",
+     "face": "ghost"
+    }
+   },
+   "do": [
+    {
+     "who": "cat",
+     "does": "jump",
+     "at": 0.1
+    },
+    {
+     "who": "ghost",
+     "does": "run",
+     "to": "door",
+     "at": 0.6
+    },
+    {
+     "who": "cat",
+     "does": "chase",
+     "to": "ghost",
+     "at": 0.9
+    },
+    {
+     "who": "kai",
+     "does": "laugh",
+     "at": 1.2
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "at": 1.4
+    }
+   ],
+   "camera": "full ghost cat kai milo"
+  }
+ ]
+}

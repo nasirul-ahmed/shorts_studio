@@ -34,6 +34,8 @@ venv\Scripts\python studio.py <command>
 | From the owner's phone, in Telegram | `/pending`, `/send`, `/uploaded`, `/review`, `/help` |
 | Everything a 3D screenplay can use: people, animals, things, actions, moods, places | `words`, or `words castle` for one place's spots |
 | 3D places: draw them all, to choose from | `places`, or `places city,school --at night`. Pictures go to `studios\blocks\places` |
+| 3D characters from six sides, with their names and clothes | `characters`, `characters kai,hazel`, or `characters roblox <film>` for the cast of one film. Pictures go to `studios\blocks\characters`. `words kai` prints how he looks |
+| Let an AI repair the directing of a `story.json` (never the words) | `fix roblox <film>`, with `--ai claude` or `--ai ollama` |
 | 3D films: templates, list, make | `templates`, `films roblox`, then `new`, `voices`, `look`, `build`, `sound`, `ready` (see "Making a 3D film") |
 | Handmade cardboard look: word list, test pictures | `words cardboard`, `look cardboard_kids <script folder>`. Read `studios\cardboard\workshop\GUIDE.md` first |
 | Film all unfilmed Cardboodles scripts of a week, one after another (run in the background) | `batch cardboard_kids <week folder>`, with `--count 3` for only three |
@@ -65,11 +67,14 @@ This is for **any** Roblox-style video, whatever the trend. "In this world" is o
 **2. Write the script** following the template's pattern. Show the owner a table of shots, words and pictures. **Wait for his yes.**
 
 **3. Start the film** with the next number: `new roblox 04_salary --template in_this_world`. Read `studios\blocks\GUIDE.md` and run `words`, then write `story.json`: a **screenplay** with cast, sets, and for each shot who is there, what they do and what they say. The engine directs it. Don't write `shots.js` or `sound.py` unless the owner wants something the screenplay can't say.
+- **Avoid continuity mistakes in the film.** Nothing changes during a cut unless the viewer sees it: in the same place everybody keeps their side, and people, things, clothes and light stay the same. Scared people run out of the place, and the next shot is somewhere else.
 - **Every shot happens in a real place.** A school looks like a school, a home has rooms and furniture.
+- **Names on clothes:** every person wears their name (KAI on his hoodie). Give new people short names. Never use floating name labels for this. See "Names on clothes" in `GUIDE.md`.
+- **Somebody who comes back always looks the same.** Their look is in `LOOKS` in `1_cast.js` (colours) and `AV.designs` in `0d_designs.js` (hairstyle, face, clothes details). For other clothes use `outfit`.
 - **Missing something?** Add the person, thing, action or place to the engine, so every later film has it. Don't build it for one film. This is a filmmaking engine, not a collection of scenes.
 - Leave out `camera` first. Write it only where the automatic choice isn't good.
 
-**4. Test pictures:** `look roblox 04_salary` (it records the voices itself when the words change). Open `channels\roblox\film_work\04_salary\look.jpg` and really look: heads or labels cut off, people inside each other, faces behind captions, trees or lamps in front of faces, wrong expressions, empty frames. Fix every `note:` it prints. Fix and repeat. Use `--at 3.2,3.6` for fast moments. Then show the owner. **Wait for his yes.**
+**4. Test pictures:** `look roblox 04_salary` (it records the voices itself when the words change). Open `channels\roblox\film_work\04_salary\look.jpg` and really look: heads or labels cut off, continuity mistakes between two shots, people inside each other, faces behind captions, trees or lamps in front of faces, wrong expressions, empty frames. Fix every `note:` it prints, and read every `tip:`. Fix and repeat. Use `--at 3.2,3.6` for fast moments. Then show the owner. **Wait for his yes.**
 
 **5. Build:** run `build roblox 04_salary` in the background. It's slow; estimate the time from the first progress lines. If only the sound changes later, run `sound`.
 
@@ -129,7 +134,9 @@ If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 | `studios\cardboard\workshop` | The handmade cardboard engine. The default for Cardboodles since 2027-01-01 (`look = "handmade"` in `channel.toml`). A script with `"look": "first"` uses the first engine. Don't edit `studios\cardboard\engine` for it: the 3D block films use those files too |
 | `studios\blocks\engine\env` | 3D worlds: surfaces, nature, streets, buildings, furniture, moving parts, finished places |
 | `studios\blocks\engine\director` | Turns `story.json` into shots: cast, props, acting, effects, camera, memory between shots |
-| `studios\blocks\screenplay.py`, `autosound.py` | Checks the screenplay; music and effects from the actions |
+| `studios\blocks\screenplay.py`, `autosound.py` | Checks the screenplay and gives tips; sound effects from the actions |
+| `studios\blocks\soundtrack.py` | Reads the whole story: music, mood light, transitions and big sound hits. Every film has its own theme |
+| `studios\blocks\refine.py` | `studio fix` |
 | `templates\` | Patterns for 3D films |
 | `channels\<channel>\films\` | The source of each 3D film |
 | `recipes\*.md` | Kinds of story |

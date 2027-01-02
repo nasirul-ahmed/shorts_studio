@@ -42,9 +42,20 @@ Good examples: `channels\roblox\films\09_slowest_race` and `12_wishing_well`.
 }
 ```
 
-**style**: `"style": "avatar"` at the top of `story.json` gives the block look: characters with small square heads, straight arms and legs, printed clothes and flat faces, plastic surfaces and ground with studs. Without it (or with `"toy"`) a film keeps the first look with big round heads. The same story works in both. Test film: `00_new_look_test`.
+**style**: `"style": "avatar"` at the top of `story.json` gives the block look: characters with big heads, separate strands of hair, large eyes, short straight arms and legs and detailed clothes, plastic surfaces and ground with studs. Without it (or with `"toy"`) a film keeps the first look with big round heads. The same story works in both. Test film: `00_new_look_test`. New films from a template have it.
 
-**cast**: only needed for people who aren't ready-made or need something special. `kai`, `dog`, `robot`, `duck2` work without it. `kind` is a person, animal or thing. `look` changes colours and hair (`skin hair style top pants jacket hood pack glasses`; hair styles: `messy puffs swept long bun`). `alive` gives a thing a face, arms and legs. Also `size`, `wear`, `hold`, `mood`, `label`, `battery`, `c` (colour), `text` (for signs and notes).
+**Names on clothes** (avatar look only): everybody who is a person wears their name on the chest, the back (or backpack) and the sleeves. It's part of the clothes, so it turns and moves with them, and it's always in capitals.
+
+- The name is the word the story uses: `kai` wears KAI, `"tim": {"kind": "person"}` wears TIM. `"name": "Grandma Jo"` prints something else, `"name": false` prints nothing. Up to 14 letters. Short names are easier to read.
+- Passers-by (`crowd`, `person`, `child`) have no name. Animals get a small coat with their name only if the cast gives them one: `"biscuit": {"kind": "dog", "name": "Biscuit"}`. Birds, ghosts, monsters and living things can't wear one yet.
+- The name moves by itself when a tie, scarf, cape or burger suit covers it.
+- In a close picture of somebody talking, the captions can cover part of the name. Use `mid` the first time a new person talks.
+
+**Other clothes**: `"outfit": "pyjamas"` (`studio words` lists them) or own colours: `"outfit": {"top": "#e23b4a", "pants": "#ffffff"}`. In the cast it's for the whole film. In a shot's `on` it lasts until another outfit, and `"outfit": null` gives the normal clothes back. Hair, face, body and name stay the same.
+
+**Who somebody is** is written once: skin, hair colour and main clothes in `LOOKS` in `1_cast.js`, everything else (hairstyle, eyes, face, body, lettering, details) in `AV.designs` in `0d_designs.js`. Every shot of every film uses it. `studio words kai` prints it, `studio characters kai` draws it from six sides, with a close picture of the face, `studio characters roblox <film>` draws the cast of one film. Don't change hair or colours in `look` for somebody who comes back: change `LOOKS` or `AV.designs`, or use `outfit`. Test films: `00_names_test`, and `00_long_story_test` with the same people in many scenes and clothes.
+
+**cast**: only needed for people who aren't ready-made or need something special. `kai`, `dog`, `robot`, `duck2` work without it. `kind` is a person, animal or thing. `look` changes colours and hair (`skin hair style top pants jacket hood pack glasses`; hair styles: `messy puffs swept long bun`; in the avatar look also `spiky slick sidepart mohawk undercut fade bowl wisp shag wavy pigtails rollers bald crownbraid dreads topknot fluffy curls`; `iris` is the eye colour). `alive` gives a thing a face, arms and legs. Also `size`, `wear`, `hold`, `mood`, `label`, `battery`, `c` (colour), `text` (for signs and notes).
 
 **sets**: a place with a name, so several shots share it. **The engine remembers**: whoever sat down, moved, picked something up or felt sad is still like that in the next shot of the same set, even if another set came between. Size and clothes stay for the whole film. `add` puts extra things in the place. A shot can also name a place directly: `"place": "park"`.
 
@@ -53,11 +64,12 @@ Good examples: `channels\roblox\films\09_slowest_race` and `12_wishing_well`.
 | Key | Meaning |
 |---|---|
 | `id`, `dur` | Letters and numbers, starting with a letter. `dur` is the shortest length: the shot grows if the voice needs longer |
-| `on` | Who is in the shot. Left out: everybody who was there before. A list `["kai", "nova"]`: they stand in a row, left to right. With details: `at mood pose hold wear face size label battery` |
+| `on` | Who is in the shot. Left out: everybody who was there before. A list `["kai", "nova"]`: they stand in a row, left to right. With details: `at mood pose hold wear outfit face size label battery` |
 | `do` | Actions, in order. Each person does one after another; different people act at the same time |
 | `say` | `voice` or `who`, `text`, and maybe `mood`, `to`, `off_screen` (narrator), `speak` (spelling for the voice only) |
 | `camera` | Leave it out and the engine chooses. See below |
 | `time`, `weather`, `music` | `studio words` lists them. Without `music` it follows the moods |
+| `transition` | `cut fade flash whip iris zoom flicker`: how this shot begins. Without it the engine chooses |
 | `crowd` | `8`, or `{"n": 8, "does": "cheer", "mood": "happy", "kind": ["person", "robot"]}`. `"does": "walk"` makes passers-by |
 | `card` | Big words at the top, such as `DAY 2` |
 | `area` | A spot of the place to play around, such as `"kitchen"` |
@@ -70,6 +82,8 @@ Good examples: `channels\roblox\films\09_slowest_race` and `12_wishing_well`.
 **Actions**
 
 - Going somewhere: `walk run sneak enter exit follow chase jump_to fly float slide roll teleport fall_from_sky upstairs`. They find a way round walls, furniture and people.
+- **Chases:** one person has `chase`, the others `run` without `to`. Scared people escape: when the next shot is in another place they run out: through the door if the place has an `exit` (`haunted_house`, `haunted_bedroom`), else past the camera. In a place with a `lane` (`haunted_hallway`, `hallway`) they run towards the camera with the hunter behind. In the next room they come in running. Only playful chases, or a story that stays in the same room, use a loop (`Dir.ring` in `5b_think.js`). If nobody runs in front of a `chase`, or somebody shouts "RUN!" and nobody moves, the engine adds the running itself.
+- **Avoid continuity mistakes:** nothing changes during a cut unless the viewer sees it. In the same place everybody keeps their side, and people and things don't appear or disappear. The engine puts two people back if they changed sides without walking (`keepSides`) and prints a `note:`. `continuity` in `screenplay.py` gives a `tip:` for the rest.
 - With somebody (`to`): `high_five hug shake_hands pat bump`. They walk to each other first.
 - With things: `take` and `pick_up` (`thing`), `give` (`to`), `throw` (`to` a person, who catches it, or a place), `drop put_down show`.
 - Changes: `{"who": "kai", "mood": "sad"}`, `label` (`text`), `battery` (`to`), `emote` (`emote`: `! ? zzz love idea`...), `wear` and `take_off` (`thing`), `grow` and `shrink` (`to` = new size), `turn` (`to`).
@@ -180,7 +194,7 @@ Detail is cheap: all parts with one surface become one mesh, so a whole city str
 
 ## sound.py (only for something special)
 
-Without it, music follows the moods (or `music` in each shot) and every action makes its own sound at the right moment. With it, `music(T, a, pop4)` returns your own music and `sfx(...)` adds your own effects: `P(shot, sound, seconds, loudness, left_right)`. A file with only one of the two is fine. Example: `04_tiny_first_day`.
+Without it, `soundtrack.py` reads the story and composes the music: a theme, key, speed and instruments made from the film's name, played differently for each moment. It also chooses the mood light, the transitions and the sound hits. Every action makes its own sound at the right moment. With it, `music(T, a, pop4)` returns your own music and `sfx(...)` adds your own effects: `P(shot, sound, seconds, loudness, left_right)`. A file with only one of the two is fine. Example: `04_tiny_first_day`.
 
 ## Adding to the engine
 
@@ -188,11 +202,16 @@ Add what a story needs once, and every later film can use it by name. `studio wo
 
 | New | Where | How |
 |---|---|---|
-| Person | `director\1_cast.js`, `LOOKS` | One line of colours |
+| Person | `director\1_cast.js`, `LOOKS`, and `director\0d_designs.js`, `AV.designs` | One line of colours, one line of design. Give them another hair shape, eyes and clothes colour than the people they meet. Then look at `studio characters <name>` |
+| Hairstyle | `director\0b_hair.js`, `AV.hairs` | One line: a scalp (`cap` or `shaved`) plus clumps of hair (`lock`, `bang`, `spike`, `braid`, `ringlet`, `coil`, `roll`). The start of the file explains the pieces. Parts called `front`, `sideL`, `sideR` and `back` swing by themselves, `top` disappears under a hat and the rest is pressed flat |
+| Outfit | `director\1_cast.js`, `Dir.outfits` | One line of colours |
 | Animal | `director\1_cast.js`, `BEASTS` or `FOWL` | One line: colours, ears, tail, size |
 | Thing | `director\2_props.js` | One line of shapes, standing on y 0 |
-| Something to wear | `director\2_props.js`, `Dir.wear` | |
-| The avatar look: body, face, printed clothes, hair, walking | `director\0_avatar.js` | Sizes are at the top. Actions that need another shape are in `3b_avatar_acts.js`, plastic and studs are in `env\1_core.js` (`PLASTIC`) |
+| Something to wear | `director\2_props.js`, `Dir.wear`, and for the avatar look `AV.wear` in `0e_body.js` | If it covers the chest or back, say where the name goes: `AV.moved` or `AV.aside` in `0_avatar.js`. Hats are in `AV.hat` and are drawn in the head's own metres, so they always fit |
+| Materials and shapes of the avatar look | `director\0a_forge.js` | `AV.mat(colour, kind)`: skin, cotton, knit, denim, rib, silk, leather, rubber, metal, gloss, matte, hair. `AV.block` (cloth with folds), `AV.cord`, `AV.cut`, `AV.clump` (one strand of hair) |
+| Faces | `director\0c_face.js` | Eyeballs, lids that close, lashes, 3D eyebrows, nose, mouth. The list of `f` words is at the top. Moods move from one to the next (`f.mix`) |
+| Bodies, clothes, hats, accessories | `director\0e_body.js` | `AV.person` reads every word of a design. A new word is one line here |
+| Names on clothes, walking, hair under hats | `director\0_avatar.js` | Sizes are at the top. Actions that need another shape are in `3b_avatar_acts.js`, plastic and studs are in `env\1_core.js` (`PLASTIC`) |
 | Mood, action | `director\3_acts.js` | An action moves arms, legs and head for `k` from 0 to 1. It then works for everybody |
 | Effect, weather | `director\4_effects.js` | |
 | Place outside, room | `env\8_lands.js`, `add1` or `add2` | Then `studio places <name>` |

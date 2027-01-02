@@ -132,6 +132,8 @@ It shows you the script first, then test pictures, then makes the video.
 | See everything a story can use | `.\studio words`, or `.\studio words castle` for one place |
 | Write | Edit `story.json` (the screenplay) and `post.json` in `channels\roblox\films\04_salary` |
 | Voices and timing | `.\studio voices roblox 04_salary` |
+| See the characters from six sides | `.\studio characters`, or `.\studio characters kai,hazel`. Pictures go to `studios\blocks\characters` |
+| Let an AI repair the directing, never the words | `.\studio fix roblox 04_salary`, with `--ai claude` or `--ai ollama` |
 | Test pictures | `.\studio look roblox 04_salary`, then open `channels\roblox\film_work\04_salary\look.jpg` |
 | Make it (slow) | `.\studio build roblox 04_salary` |
 | Only the sound changed | `.\studio sound roblox 04_salary` |

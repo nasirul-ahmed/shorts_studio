@@ -1,4 +1,5 @@
 {
+ "style": "avatar",
  "cast": {
   "rich": {"kind": "boss", "label": "$200K"},
   "busy": {"kind": "teacher", "label": "$90K"}

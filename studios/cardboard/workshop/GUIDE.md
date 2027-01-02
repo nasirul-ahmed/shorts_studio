@@ -26,6 +26,7 @@ How to film a Cardboodles story that looks like real cardboard stop-motion. For 
 
 ## Filming well
 
+- **Avoid continuity mistakes in the film.** In the same place everybody keeps their side, and people, things, weather and light do not change during a cut unless the viewer sees it happen.
 - Change the kind of shot every time: full, close, two, low. Start with a picture that asks a question.
 - After something surprising, show a **close** face. That's where children read the feeling.
 - **detail** shows a small thing. **low** makes things big, **high** makes them small and lonely. **wide** is for the first look at a place, or for an ending.

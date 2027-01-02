@@ -171,6 +171,7 @@ WHAT CAN BE FILMED. Use only these words and values.
 
 LIMITS: {r['shots'][0]}-{r['shots'][1]} shots, 1.5-5 s each, {r['seconds'][0]}-{r['seconds'][1]} s in total, at most {r['max_words']} spoken words, lines of 16 words at most. "word" is one optional big word on screen, 12 characters at most. Nobody says subscribe; a closing card is added later.
 - title: under 60 characters, true to the video, one emoji at most. description: 2-3 honest sentences, then 3 hashtags including #Shorts. tags: 8-15.{kids}
+- Avoid continuity mistakes: in the same place everybody keeps their side, and people, things, weather and light don't change during a cut unless the viewer sees it happen.
 
 EXAMPLE OF THE FORMAT. Never reuse its story.
 {st.example(c) if hasattr(st, "rules") else st.example()}

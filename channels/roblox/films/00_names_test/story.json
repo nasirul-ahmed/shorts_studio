@@ -1,0 +1,219 @@
+{
+ "style": "avatar",
+ "cast": {
+  "hazel": {
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 5,
+    "speed": 1
+   }
+  },
+  "burger_dad": {
+   "kind": "dad",
+   "size": 1.15,
+   "wear": [
+    "burger_suit",
+    "burger_hat"
+   ]
+  },
+  "grandma_jo": {
+   "kind": "granny",
+   "name": "Grandma Jo",
+   "wear": "scarf"
+  },
+  "tim": {
+   "kind": "person",
+   "look": {
+    "hair": "#5a3020",
+    "style": "messy",
+    "top": "#16b3a5"
+   },
+   "wear": "tie"
+  },
+  "ana": {
+   "kind": "child",
+   "wear": "medal"
+  },
+  "max": {
+   "kind": "milo",
+   "wear": "cape",
+   "outfit": "sports"
+  },
+  "biscuit": {
+   "kind": "dog",
+   "name": "Biscuit"
+  }
+ },
+ "sets": {
+  "gate": {
+   "place": "school"
+  },
+  "park": {
+   "place": "park",
+   "time": "evening"
+  },
+  "room": {
+   "place": "livingroom"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3,
+   "set": "gate",
+   "on": [
+    "kai",
+    "tim",
+    "hazel",
+    "nova"
+   ],
+   "camera": "wide",
+   "say": [
+    {
+     "who": "kai",
+     "text": "Who is who?"
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 3,
+   "set": "gate",
+   "camera": "close hazel push",
+   "say": [
+    {
+     "who": "hazel",
+     "text": "It says so on my top!",
+     "mood": "excited"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "dur": 3,
+   "set": "gate",
+   "on": [
+    "kai",
+    "hazel"
+   ],
+   "camera": [
+    "mid kai hazel",
+    {
+     "shot": "back",
+     "on": [
+      "kai"
+     ],
+     "at": 1.5
+    }
+   ],
+   "do": [
+    {
+     "who": "kai",
+     "does": "wave"
+    },
+    {
+     "who": "hazel",
+     "does": "jump"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "dur": 3.5,
+   "set": "park",
+   "on": {
+    "hazel": {
+     "at": [
+      -2.6,
+      0
+     ]
+    },
+    "kai": {
+     "at": [
+      2.6,
+      0
+     ]
+    },
+    "biscuit": {
+     "at": "middle"
+    }
+   },
+   "camera": [
+    "wide",
+    {
+     "shot": "side",
+     "on": [
+      "hazel"
+     ],
+     "at": 1.8
+    }
+   ],
+   "do": [
+    {
+     "who": "hazel",
+     "does": "walk",
+     "to": "beside kai"
+    },
+    {
+     "who": "kai",
+     "does": "cheer"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "dur": 3,
+   "set": "room",
+   "on": {
+    "kai": {
+     "at": "left",
+     "outfit": "pyjamas"
+    },
+    "hazel": {
+     "at": "right",
+     "outfit": "winter",
+     "mood": "sad",
+     "face": "camera"
+    }
+   },
+   "camera": "mid kai hazel",
+   "say": [
+    {
+     "who": "kai",
+     "text": "New clothes, same name."
+    }
+   ]
+  },
+  {
+   "id": "S6",
+   "dur": 2.5,
+   "set": "gate",
+   "on": {
+    "burger_dad": {
+     "at": "left"
+    },
+    "kai": {
+     "at": "right"
+    }
+   },
+   "camera": "mid burger_dad kai"
+  },
+  {
+   "id": "S7",
+   "dur": 2.5,
+   "set": "room",
+   "on": {
+    "kai": {
+     "at": "left",
+     "outfit": null
+    },
+    "hazel": {
+     "at": "right",
+     "outfit": null,
+     "mood": "angry"
+    }
+   },
+   "camera": "close hazel"
+  }
+ ]
+}

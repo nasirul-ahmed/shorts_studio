@@ -1,0 +1,610 @@
+{
+ "look": "handmade",
+ "title": "Why Is the Box Sneezing? 📦",
+ "description": "A plain cardboard box goes ACHOO! Who is hiding inside, and what do they need? A gentle handmade stop-motion story about making a home for a small friend, for children aged 3 to 7.\n\n#Shorts #StopMotion #Cardboard",
+ "tags": [
+  "stop motion",
+  "cardboard animation",
+  "handmade cartoon",
+  "paper craft story",
+  "dragon cartoon",
+  "little mouse",
+  "kindness story",
+  "preschool story",
+  "funny short cartoon",
+  "bedtime story"
+ ],
+ "shots": [
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "full",
+   "word": "ACHOO!",
+   "move": "push",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "gasp",
+     "mood": "surprised",
+     "at": [
+      -1.62,
+      0.9
+     ],
+     "look": "box"
+    },
+    {
+     "who": "dragon",
+     "do": "cover_mouth",
+     "mood": "surprised",
+     "at": [
+      1.62,
+      0.9
+     ],
+     "look": "box"
+    }
+   ],
+   "props": [
+    {
+     "what": "box",
+     "at": [
+      0,
+      0.7
+     ],
+     "do": "sneeze",
+     "size": 0.85
+    }
+   ],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "That box just sneezed!"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 2.5,
+   "shot": "close",
+   "focus": "dragon",
+   "angle": "left",
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "shake_head",
+     "mood": "puzzled",
+     "at": [
+      1.5,
+      0.9
+     ],
+     "then": [
+      {
+       "at": 1.5,
+       "do": "idle",
+       "mood": "worried",
+       "look": "left"
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Boxes can't sneeze!"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "low",
+   "word": "ACHOO!",
+   "move": "hold",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "sneak",
+     "mood": "worried",
+     "at": [
+      -2.484,
+      0.9
+     ],
+     "to": [
+      -1.566,
+      0.9
+     ],
+     "look": "box"
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "scared",
+     "at": [
+      1.62,
+      0.9
+     ],
+     "look": "box",
+     "then": [
+      {
+       "at": 1.65,
+       "do": "fall_over",
+       "mood": "scared"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "what": "box",
+     "at": [
+      0,
+      0.7
+     ],
+     "do": "sneeze",
+     "size": 0.85
+    }
+   ],
+   "say": []
+  },
+  {
+   "set": "bedroom",
+   "dur": 3.5,
+   "shot": "full",
+   "fx": [
+    "sparkles"
+   ],
+   "move": "push",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "reach",
+     "mood": "amazed",
+     "at": [
+      -1.62,
+      0.9
+     ],
+     "look": "mouse",
+     "then": [
+      {
+       "at": 1.2,
+       "do": "gasp",
+       "mood": "amazed"
+      }
+     ]
+    },
+    {
+     "who": "mouse",
+     "do": "shiver",
+     "mood": "happy",
+     "at": [
+      0,
+      0.85,
+      0.7
+     ],
+     "enter": "pop_up",
+     "delay": 0.7,
+     "face": "camera"
+    },
+    {
+     "who": "dragon",
+     "do": "peek",
+     "mood": "surprised",
+     "at": [
+      1.62,
+      0.9
+     ],
+     "look": "mouse"
+    }
+   ],
+   "props": [
+    {
+     "what": "box",
+     "at": [
+      0,
+      0.7
+     ],
+     "do": "open",
+     "size": 0.85
+    }
+   ],
+   "say": [
+    {
+     "voice": "mouse",
+     "text": "Hello! It's cold in here."
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "close",
+   "focus": "mouse",
+   "angle": "right",
+   "cast": [
+    {
+     "who": "mouse",
+     "do": "shiver",
+     "mood": "sad",
+     "at": [
+      0,
+      0.85,
+      0.7
+     ],
+     "face": "camera",
+     "emote": "drop"
+    }
+   ],
+   "props": [
+    {
+     "what": "box",
+     "at": [
+      0,
+      0.7
+     ],
+     "opened": true,
+     "size": 0.85
+    }
+   ],
+   "say": [
+    {
+     "voice": "mouse",
+     "text": "I don't have a home."
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "two",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "think",
+     "mood": "sad",
+     "at": [
+      -0.75,
+      0.9
+     ],
+     "then": [
+      {
+       "at": 1,
+       "do": "cheer",
+       "mood": "excited",
+       "emote": "idea"
+      }
+     ]
+    },
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "sad",
+     "at": [
+      0.75,
+      0.9
+     ],
+     "look": "boy",
+     "then": [
+      {
+       "at": 1.3,
+       "do": "clap",
+       "mood": "excited"
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Then let's make one!"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 2.5,
+   "shot": "medium",
+   "focus": "boy",
+   "angle": "left",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "craft",
+     "mood": "determined",
+     "holds": "scissors",
+     "at": [
+      -0.4,
+      0.9
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Snip, snip! Stick, stick!"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 4,
+   "shot": "full",
+   "word": "TA-DA!",
+   "move": "hold",
+   "angle": "right",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "craft",
+     "mood": "determined",
+     "at": [
+      -1.75,
+      0.95
+     ],
+     "look": "box_castle",
+     "then": [
+      {
+       "at": 3.1,
+       "do": "cheer",
+       "mood": "laughing"
+      }
+     ]
+    },
+    {
+     "who": "dragon",
+     "do": "craft",
+     "mood": "determined",
+     "at": [
+      1.75,
+      0.95
+     ],
+     "look": "box_castle",
+     "then": [
+      {
+       "at": 3.1,
+       "do": "cheer",
+       "mood": "laughing"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "what": "box_castle",
+     "at": [
+      0,
+      0.3
+     ],
+     "do": "build"
+    }
+   ],
+   "say": []
+  },
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "two",
+   "fx": [
+    "confetti"
+   ],
+   "cast": [
+    {
+     "who": "mouse",
+     "do": "cheer",
+     "mood": "excited",
+     "at": [
+      -0.5,
+      1.3
+     ],
+     "enter": "run_in"
+    },
+    {
+     "who": "dragon",
+     "do": "clap",
+     "mood": "loving",
+     "at": [
+      1.5,
+      0.9
+     ],
+     "look": "mouse"
+    }
+   ],
+   "props": [
+    {
+     "what": "box_castle",
+     "at": [
+      0.2,
+      0.1
+     ]
+    }
+   ],
+   "say": [
+    {
+     "voice": "mouse",
+     "text": "My very own castle!"
+    }
+   ]
+  },
+  {
+   "set": "kitchen",
+   "dur": 3,
+   "shot": "full",
+   "wipe": false,
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "eat",
+     "mood": "yummy",
+     "holds": "cookie",
+     "at": [
+      0.8,
+      1.2
+     ],
+     "then": [
+      {
+       "at": 1.7,
+       "do": "gasp",
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "who": "boy",
+     "do": "hands_on_hips",
+     "mood": "cheeky",
+     "at": [
+      -0.9,
+      1.2
+     ],
+     "look": "dragon"
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "boy",
+     "text": "Dragon! That was Mouse's cookie!"
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 3,
+   "shot": "two",
+   "fx": [
+    "hearts"
+   ],
+   "cast": [
+    {
+     "who": "dragon",
+     "do": "idle",
+     "mood": "shy",
+     "holds": "plate",
+     "at": [
+      -0.8,
+      0.95
+     ],
+     "look": "mouse",
+     "then": [
+      {
+       "at": 0.9,
+       "give": "mouse",
+       "mood": "loving"
+      }
+     ]
+    },
+    {
+     "who": "mouse",
+     "do": "idle",
+     "mood": "amazed",
+     "at": [
+      0.55,
+      1.1
+     ],
+     "look": "dragon",
+     "then": [
+      {
+       "at": 1.6,
+       "mood": "loving"
+      }
+     ]
+    }
+   ],
+   "props": [],
+   "say": [
+    {
+     "voice": "dragon",
+     "text": "Sorry! Have all of these."
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 4,
+   "shot": "wide",
+   "light": "night",
+   "move": "push",
+   "cast": [
+    {
+     "who": "boy",
+     "do": "lie",
+     "mood": "calm",
+     "at": "bed"
+    },
+    {
+     "who": "mouse",
+     "do": "sleep",
+     "mood": "calm",
+     "at": [
+      0.1,
+      1.2
+     ]
+    },
+    {
+     "who": "dragon",
+     "do": "sit",
+     "mood": "sleepy",
+     "at": [
+      1.5,
+      0.9
+     ],
+     "then": [
+      {
+       "at": 1.2,
+       "do": "sleep",
+       "mood": "sleepy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "what": "box_castle",
+     "at": [
+      0.5,
+      -0.2
+     ]
+    }
+   ],
+   "say": [
+    {
+     "voice": "narrator",
+     "text": "Good night, little box."
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "dur": 2.5,
+   "shot": "close",
+   "focus": "mouse",
+   "light": "night",
+   "word": "ACHOO!",
+   "cast": [
+    {
+     "who": "mouse",
+     "do": "sneeze",
+     "mood": "sleepy",
+     "at": [
+      0.1,
+      1.2
+     ],
+     "face": "camera"
+    }
+   ],
+   "props": [
+    {
+     "what": "box_castle",
+     "at": [
+      0.5,
+      -0.2
+     ]
+    }
+   ],
+   "say": []
+  }
+ ],
+ "made_for_kids": true
+}
