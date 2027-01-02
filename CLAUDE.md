@@ -102,7 +102,7 @@ If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 - Before planning stories, check what is trending on YouTube now, and check that the idea isn't already copied everywhere. Use the topic, never someone's story.
 - Every week, write scripts ahead for both channels: 7 days x 3 stand-alone videos each (42 in all), saved in `channels\<channel>\scripts\<first day>\` with a `WEEK.md` list. Copy the format of `2027-01-01`. Writing them doesn't mean filming them: film one only when the owner asks.
 - Kai videos are never a continuing story. Each must make sense alone.
-- Cartoon scripts may only use places, characters and objects the studio can draw (`describe` in `studios\cardboard\studio.py`). A story about something it can't show fails the final check.
+- Cartoon scripts may only use places, characters and objects the studio can draw (run `words cardboard`). A story about something it can't show fails the final check.
 - Send as much useful information as possible to the owner's Telegram.
 - Cardboodles tags and hashtags never use "kid" or "kids" (`skip_words` in its `channel.toml`). This is only about keywords: the audience answer is still "made for kids".
 - Endings say "Subscribe to our channel for more videos". Never "tell your parents", and never the channel name.
@@ -126,7 +126,7 @@ If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 | `core\story.py`, `core\topics.py`, `core\research.py` | Topics and scripts |
 | `core\checks.py`, `core\backlog.py` | Final checks, `BACKLOG.html` |
 | `studios\cardboard`, `studios\gameplay`, `studios\blocks` | Filming for each style. `blocks` is the 3D engine and uses the cardboard engine's packages |
-| `studios\cardboard\workshop` | The handmade cardboard engine. Used for scripts with `"look": "handmade"`, or for all when `channel.toml` has `look = "handmade"`. Don't edit `studios\cardboard\engine` for it: the 3D block films use those files too |
+| `studios\cardboard\workshop` | The handmade cardboard engine. The default for Cardboodles since 2027-01-01 (`look = "handmade"` in `channel.toml`). A script with `"look": "first"` uses the first engine. Don't edit `studios\cardboard\engine` for it: the 3D block films use those files too |
 | `studios\blocks\engine\env` | 3D worlds: surfaces, nature, streets, buildings, furniture, moving parts, finished places |
 | `studios\blocks\engine\director` | Turns `story.json` into shots: cast, props, acting, effects, camera, memory between shots |
 | `studios\blocks\screenplay.py`, `autosound.py` | Checks the screenplay; music and effects from the actions |

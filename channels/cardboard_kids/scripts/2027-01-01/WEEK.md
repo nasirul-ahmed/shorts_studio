@@ -23,7 +23,7 @@
 | # | Title | Story | Length | Folder |
 |---|---|---|---|---|
 | 1 | Where Does a Balloon Want to Go? 🎈 | The red balloon keeps pulling and pulling. What does it want to show them? A gentle story about following a friend. | 39.5 s | [day3_1_balloon_home](day3_1_balloon_home/script.md) |
-| 2 | The Snowman Who Wanted a Swim! ⛄ | A snowman dreams of the beach, but the sun is too hot. His friends have a clever idea. A funny story about making wishes work. | 41 s | [day3_2_snowman_beach](day3_2_snowman_beach/script.md) |
+| 2 | The Snowman Who Wanted a Beach! ⛄ | A snowman dreams of the beach, but the sun is too hot. His friends have a clever idea. A funny story about making wishes work. | 41 s | [day3_2_snowman_beach](day3_2_snowman_beach/script.md) |
 | 3 | Elephant Is Too Big to Hide! 🐘 | Everyone can see Elephant when they play hide and seek. Then one friend really gets lost. A story about being special. | 40.5 s | [day3_3_elephant_hides](day3_3_elephant_hides/script.md) |
 
 ## Day 4: Monday 04 January

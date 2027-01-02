@@ -187,16 +187,27 @@
      "who": "dragon",
      "do": "point",
      "mood": "surprised",
-     "look": "camera",
+     "look": "up_right",
      "enter": "none",
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "moon",
+     "do": "still",
+     "at": [
+      0.3,
+      2.5,
+      -1.3
+     ],
+     "size": 0.8
+    }
+   ],
    "say": [
     {
      "voice": "dragon",
-     "text": "He's on the moon! I can see his feet!"
+     "text": "He's on the moon! Way up there!"
     }
    ]
   },
@@ -248,24 +259,22 @@
    "cast": [
     {
      "who": "boy",
-     "do": "fly",
+     "do": "wave",
      "mood": "happy",
-     "enter": "fly_in",
      "look": "camera",
      "exit": "none"
     },
     {
      "who": "dragon",
-     "do": "fly",
+     "do": "wave",
      "mood": "happy",
-     "enter": "fly_in",
      "look": "camera",
      "exit": "none"
     },
     {
      "who": "frog",
      "do": "cheer",
-     "mood": "laughing",
+     "mood": "loving",
      "look": "camera",
      "enter": "none",
      "exit": "none"
@@ -274,8 +283,8 @@
    "props": [
     {
      "what": "rocket",
-     "do": "bounce",
-     "enter": "none"
+     "do": "still",
+     "enter": "drop_in"
     }
    ],
    "say": [
@@ -296,18 +305,18 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "laugh",
+     "do": "idle",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "plate"
     }
    ],
    "props": [],
    "say": [
     {
      "voice": "dragon",
-     "text": "Of course! And we brought sandwiches!"
+     "text": "Of course! And we brought cookies!"
     }
    ]
   },

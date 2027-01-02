@@ -169,9 +169,14 @@
      "who": "dragon",
      "do": "walk",
      "mood": "sad",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 2.2,
+       "do": "idle"
+      }
+     ]
     }
    ],
    "props": [],
@@ -192,7 +197,7 @@
     {
      "who": "boy",
      "do": "idle",
-     "mood": "happy",
+     "mood": "worried",
      "look": "camera",
      "enter": "none",
      "exit": "none"
@@ -262,8 +267,8 @@
     {
      "who": "boy",
      "do": "idle",
-     "mood": "happy",
-     "look": "camera",
+     "mood": "loving",
+     "look": "dragon",
      "enter": "none",
      "exit": "none"
     }
@@ -314,7 +319,7 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "run",
+     "do": "show",
      "mood": "proud",
      "look": "camera",
      "enter": "none",
@@ -340,7 +345,7 @@
    "props": [
     {
      "what": "ice_cream",
-     "do": "grow",
+     "do": "build",
      "enter": "none"
     }
    ],
@@ -363,25 +368,25 @@
      "who": "bear",
      "do": "laugh",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "spoon"
     },
     {
      "who": "dragon",
      "do": "laugh",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "spoon"
     },
     {
      "who": "boy",
      "do": "laugh",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "spoon"
     }
    ],
    "props": [

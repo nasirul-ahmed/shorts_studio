@@ -65,9 +65,9 @@ One project serves all your channels, up to 100 uploads a day.
    ```
    From now on each new video comes to Telegram first and is posted when you tap **Post now**.
 
-### The handmade look (new, used only when you choose it)
+### The handmade look (the default)
 
-There are two cardboard engines. The first one films every script unless the script says `"look": "handmade"`. The handmade one has layered cardboard characters with real poses, 20 places, soft studio light and its own sounds.
+There are two cardboard engines. Cardboodles uses the handmade one, because `channels\cardboard_kids\channel.toml` says `look = "handmade"`. It has layered cardboard characters with real poses, 20 places, soft studio light and its own sounds.
 
 ```
 .\studio words cardboard                                     everything a script can use
@@ -75,7 +75,7 @@ There are two cardboard engines. The first one films every script unless the scr
 .\studio film cardboard_kids <script folder>                 film it
 ```
 
-To have **new** scripts written for the handmade look, add `look = "handmade"` to `channels\cardboard_kids\channel.toml`. Scripts that don't name a look are then filmed with it too. Remove the line to go back. The guide is `studios\cardboard\workshop\GUIDE.md`.
+New scripts are written for this look, and scripts that don't name a look are filmed with it. Remove that line to go back to the first engine, or write `"look": "first"` in one script to film only that one the old way. The guide is `studios\cardboard\workshop\GUIDE.md`.
 
 ## Part 4. Roblox channel, step by step
 

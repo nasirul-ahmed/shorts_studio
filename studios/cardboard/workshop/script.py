@@ -54,7 +54,9 @@ wipe: true slides coloured paper over a change of place
 A new character: "cast" at the top of the script, for example {{"zara": {{"like": "girl", "top": "#3f9fd0", "hair": "bob", "wear": ["crown"]}}}}. hair: {', '.join(w['hair'])}. wear: {', '.join(w['wear'])}."""
 
 
-MATCH = """- Each shot shows ONLY its place, characters and things. Things in "holds" are in a character's hands.
+MATCH = """- "camera" (push_in, pull_out, hold, sway, crane_down, close_up) is an older way to write shot and move. It works, so it is never a problem.
+- Paper slides over a change of place by itself.
+- Each shot shows ONLY its place, characters and things. Things in "holds" are in a character's hands.
 - Things stay where they are put during a shot. "build" shows a thing being put together piece by piece, "become" turns it into another thing on camera, "open" opens it. An opened thing shows no contents unless a character or thing in the same shot comes out of it.
 - Characters can pick up, carry, give and put down things, sit, lie in bed, walk from place to place, and change what they do in the middle of a shot ("then").
 - Characters can't get inside things, ride on them or change size."""

@@ -23,26 +23,38 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "run",
-     "mood": "surprised",
-     "look": "camera",
+     "do": "push",
+     "mood": "determined",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.5,
+      0.6
+     ],
+     "face": "golden_box"
     },
     {
      "who": "bear",
-     "do": "run",
-     "mood": "surprised",
-     "look": "camera",
+     "do": "pull",
+     "mood": "determined",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.5,
+      0.6
+     ],
+     "face": "golden_box"
     }
    ],
    "props": [
     {
      "what": "golden_box",
      "do": "shake",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      0,
+      0.4
+     ]
     }
    ],
    "say": [
@@ -170,26 +182,38 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "jump",
-     "mood": "surprised",
-     "look": "camera",
+     "do": "push",
+     "mood": "determined",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.5,
+      0.6
+     ],
+     "face": "golden_box"
     },
     {
      "who": "bear",
-     "do": "jump",
-     "mood": "surprised",
-     "look": "camera",
+     "do": "pull",
+     "mood": "determined",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.5,
+      0.6
+     ],
+     "face": "golden_box"
     }
    ],
    "props": [
     {
      "what": "golden_box",
-     "do": "shake",
-     "enter": "none"
+     "do": "still",
+     "enter": "none",
+     "at": [
+      0,
+      0.4
+     ]
     }
    ],
    "say": [
@@ -208,8 +232,8 @@
    "cast": [
     {
      "who": "bear",
-     "do": "laugh",
-     "mood": "surprised",
+     "do": "shrug",
+     "mood": "puzzled",
      "look": "camera",
      "enter": "none",
      "exit": "none"
@@ -277,7 +301,7 @@
    "say": [
     {
      "voice": "dragon",
-     "text": "I can fit in the tiny keyhole!"
+     "text": "My tiny claws fit in the keyhole!"
     }
    ]
   },
@@ -292,11 +316,22 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "spin",
-     "mood": "proud",
-     "look": "camera",
+     "do": "reach",
+     "mood": "determined",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -0.95,
+      1.1
+     ],
+     "face": "golden_box",
+     "then": [
+      {
+       "at": 1.9,
+       "do": "cheer",
+       "mood": "proud"
+      }
+     ]
     },
     {
      "who": "elephant",
@@ -304,7 +339,11 @@
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -2.1,
+      0.1
+     ]
     },
     {
      "who": "bear",
@@ -312,14 +351,22 @@
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.7,
+      0.4
+     ]
     }
    ],
    "props": [
     {
      "what": "golden_box",
      "do": "shake",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      0,
+      0.4
+     ]
     }
    ],
    "say": [
@@ -417,6 +464,11 @@
      "what": "lollipop",
      "do": "bounce",
      "enter": "none"
+    },
+    {
+     "what": "golden_box",
+     "do": "still",
+     "opened": true
     }
    ],
    "say": [

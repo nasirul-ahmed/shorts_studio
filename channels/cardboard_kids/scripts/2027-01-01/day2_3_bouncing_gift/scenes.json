@@ -309,11 +309,17 @@
    "cast": [
     {
      "who": "frog",
-     "do": "jump",
+     "do": "cheer",
      "mood": "laughing",
      "enter": "pop_up",
      "look": "camera",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0,
+      0.6,
+      0.3
+     ],
+     "delay": 0.6
     },
     {
      "who": "boy",
@@ -321,7 +327,11 @@
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.5,
+      0.5
+     ]
     },
     {
      "who": "dragon",
@@ -329,14 +339,22 @@
      "mood": "surprised",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.5,
+      0.5
+     ]
     }
    ],
    "props": [
     {
      "what": "gift",
      "do": "open",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      0,
+      0.3
+     ]
     }
    ],
    "say": [
@@ -377,6 +395,11 @@
      "look": "camera",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "clap",
+     "mood": "laughing"
     }
    ],
    "props": [],

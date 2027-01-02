@@ -1,6 +1,7 @@
 name     = "Cardboodles"
 about    = "Cardboard stop-motion adventures of a curious little boy and a tiny chocolate dragon."
 studio   = "cardboard"
+look     = "handmade"                # the handmade cardboard look. Remove this line to go back to the first look
 recipe   = "weekly_7_parts"          # or single_cartoon
 topics   = ["ideas", "trends", "results", "calendar"]
 

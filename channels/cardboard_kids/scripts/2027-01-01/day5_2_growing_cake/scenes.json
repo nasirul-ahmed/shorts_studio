@@ -31,9 +31,8 @@
    ],
    "props": [
     {
-     "what": "cake",
-     "do": "still",
-     "enter": "none"
+     "what": "birthday_cake",
+     "do": "still"
     }
    ],
    "say": [
@@ -175,7 +174,12 @@
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still"
+    }
+   ],
    "say": [
     {
      "voice": "dragon",
@@ -194,7 +198,7 @@
    "cast": [
     {
      "who": "boy",
-     "do": "jump",
+     "do": "point",
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
@@ -209,7 +213,12 @@
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still"
+    }
+   ],
    "say": [
     {
      "voice": "boy",
@@ -275,11 +284,11 @@
     },
     {
      "who": "elephant",
-     "do": "jump",
-     "mood": "amazed",
-     "look": "camera",
+     "do": "idle",
+     "mood": "excited",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "spoon"
     },
     {
      "who": "bunny",
@@ -309,24 +318,24 @@
    "cast": [
     {
      "who": "bear",
-     "do": "eat_lollipop",
-     "mood": "laughing",
+     "do": "eat",
+     "mood": "yummy",
      "look": "camera",
      "enter": "none",
      "exit": "none"
     },
     {
      "who": "elephant",
-     "do": "dance",
-     "mood": "laughing",
+     "do": "eat",
+     "mood": "yummy",
      "look": "camera",
      "enter": "none",
      "exit": "none"
     },
     {
      "who": "bunny",
-     "do": "dance",
-     "mood": "laughing",
+     "do": "eat",
+     "mood": "yummy",
      "look": "camera",
      "enter": "none",
      "exit": "none"
@@ -338,12 +347,17 @@
      "look": "camera",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "eat",
+     "mood": "yummy"
     }
    ],
    "props": [
     {
      "what": "cake",
-     "do": "shake",
+     "do": "shrink",
      "enter": "none"
     }
    ],
@@ -357,7 +371,6 @@
   {
    "set": "cakeSet",
    "dur": 3,
-   "camera": "close_up",
    "focus": "dragon",
    "fx": [
     "hearts"
@@ -372,13 +385,20 @@
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "birthday_cake",
+     "do": "still"
+    }
+   ],
    "say": [
     {
      "voice": "dragon",
      "text": "It's just my size again!"
     }
-   ]
+   ],
+   "shot": "full",
+   "move": "push"
   },
   {
    "set": "cakeSet",
@@ -416,9 +436,8 @@
    ],
    "props": [
     {
-     "what": "cake",
-     "do": "open",
-     "enter": "none"
+     "what": "birthday_cake",
+     "do": "still"
     }
    ],
    "say": [

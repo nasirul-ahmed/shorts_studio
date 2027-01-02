@@ -34,6 +34,12 @@
      "look": "camera",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "chick",
+     "do": "run",
+     "mood": "excited",
+     "exit": "run_out"
     }
    ],
    "props": [],
@@ -54,9 +60,13 @@
      "who": "dragon",
      "do": "point",
      "mood": "laughing",
-     "look": "camera",
+     "look": "elephant",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -0.95,
+      0.8
+     ]
     },
     {
      "who": "elephant",
@@ -64,14 +74,22 @@
      "mood": "surprised",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0.85,
+      0.2
+     ]
     }
    ],
    "props": [
     {
-     "what": "egg",
+     "what": "bush",
      "do": "still",
-     "enter": "none"
+     "at": [
+      0.85,
+      0.95
+     ],
+     "size": 0.5
     }
    ],
    "say": [
@@ -92,9 +110,13 @@
      "who": "cat",
      "do": "point",
      "mood": "laughing",
-     "look": "camera",
+     "look": "elephant",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -0.95,
+      0.8
+     ]
     },
     {
      "who": "elephant",
@@ -102,14 +124,23 @@
      "mood": "sad",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0.85,
+      0.2
+     ]
     }
    ],
    "props": [
     {
      "what": "lollipop",
      "do": "still",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      0.85,
+      0.95
+     ],
+     "size": 0.5
     }
    ],
    "say": [
@@ -210,11 +241,17 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "jump",
+     "do": "look_around",
      "mood": "proud",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.8,
+       "do": "point",
+       "mood": "excited"
+      }
+     ]
     },
     {
      "who": "boy",
@@ -278,7 +315,6 @@
   {
    "set": "snow",
    "dur": 3.5,
-   "camera": "close_up",
    "focus": "chick",
    "fx": [
     "hearts",
@@ -289,9 +325,15 @@
      "who": "chick",
      "do": "cheer",
      "mood": "laughing",
-     "look": "camera",
+     "look": "elephant",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "elephant",
+     "do": "idle",
+     "mood": "loving",
+     "look": "chick"
     }
    ],
    "props": [],
@@ -300,7 +342,9 @@
      "voice": "chick",
      "text": "I saw YOU first! You're so big!"
     }
-   ]
+   ],
+   "shot": "two",
+   "move": "push"
   },
   {
    "set": "garden",
@@ -361,28 +405,60 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "laugh",
+     "do": "cheer",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0,
+      1.2
+     ]
     },
     {
      "who": "dragon",
-     "do": "laugh",
+     "do": "run",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
-    }
-   ],
-   "props": [
+     "exit": "none",
+     "at": [
+      -1.7,
+      0.9
+     ],
+     "to": [
+      -0.85,
+      -0.4
+     ]
+    },
     {
-     "what": "egg",
-     "do": "bounce",
-     "enter": "none"
+     "who": "boy",
+     "do": "run",
+     "mood": "laughing",
+     "at": [
+      1.8,
+      0.9
+     ],
+     "to": [
+      0.85,
+      -0.4
+     ]
+    },
+    {
+     "who": "chick",
+     "do": "run",
+     "mood": "laughing",
+     "at": [
+      2.3,
+      0.4
+     ],
+     "to": [
+      1.65,
+      -0.3
+     ]
     }
    ],
+   "props": [],
    "say": [
     {
      "voice": "elephant",

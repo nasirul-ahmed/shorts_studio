@@ -209,9 +209,14 @@
      "who": "dragon",
      "do": "spin",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.5,
+       "do": "fall_over"
+      }
+     ]
     },
     {
      "who": "bunny",
@@ -266,19 +271,26 @@
    "cast": [
     {
      "who": "bunny",
-     "do": "walk",
-     "mood": "puzzled",
-     "enter": "walk_in",
-     "look": "camera",
-     "exit": "none"
+     "do": "reach",
+     "mood": "shy",
+     "exit": "none",
+     "at": [
+      -0.6,
+      0.9
+     ],
+     "look": "dragon"
     },
     {
      "who": "dragon",
-     "do": "wave",
-     "mood": "happy",
-     "look": "camera",
+     "do": "reach",
+     "mood": "loving",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0.6,
+      0.9
+     ],
+     "look": "bunny"
     }
    ],
    "props": [],
@@ -343,7 +355,6 @@
   {
    "set": "cakeSet",
    "dur": 3.5,
-   "camera": "close_up",
    "focus": "bunny",
    "fx": [
     "hearts",
@@ -352,11 +363,21 @@
    "cast": [
     {
      "who": "bunny",
-     "do": "cheer",
+     "do": "dance",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "dragon",
+     "do": "dance",
+     "mood": "laughing"
+    },
+    {
+     "who": "boy",
+     "do": "dance",
+     "mood": "laughing"
     }
    ],
    "props": [],
@@ -365,7 +386,9 @@
      "voice": "bunny",
      "text": "They're not laughing. They're dancing with me!"
     }
-   ]
+   ],
+   "shot": "full",
+   "move": "pull"
   }
  ],
  "made_for_kids": true,

@@ -125,9 +125,9 @@
      "who": "bear",
      "do": "wave",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "carrot"
     }
    ],
    "props": [],
@@ -148,11 +148,11 @@
    "cast": [
     {
      "who": "bear",
-     "do": "laugh",
-     "mood": "surprised",
-     "look": "camera",
+     "do": "idle",
+     "mood": "laughing",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "carrot"
     },
     {
      "who": "dragon",
@@ -167,11 +167,11 @@
    "say": [
     {
      "voice": "dragon",
-     "text": "Then why is your nose blue?"
+     "text": "Then what's that in your paws?"
     },
     {
      "voice": "bear",
-     "text": "That's blueberries!"
+     "text": "A carrot! See?"
     }
    ]
   },
@@ -234,20 +234,14 @@
     },
     {
      "who": "cat",
-     "do": "spin",
+     "do": "idle",
      "mood": "surprised",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "lollipop"
     }
    ],
-   "props": [
-    {
-     "what": "lollipop",
-     "do": "shake",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",
@@ -264,11 +258,11 @@
    "cast": [
     {
      "who": "cat",
-     "do": "cry",
+     "do": "idle",
      "mood": "sad",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "paintbrush"
     }
    ],
    "props": [],
@@ -291,7 +285,7 @@
      "who": "dragon",
      "do": "idle",
      "mood": "amazed",
-     "look": "camera",
+     "look": "cat",
      "enter": "none",
      "exit": "none"
     },
@@ -299,18 +293,20 @@
      "who": "cat",
      "do": "idle",
      "mood": "sad",
-     "look": "camera",
+     "look": "dragon",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "lollipop",
+     "then": [
+      {
+       "at": 1.3,
+       "give": "dragon",
+       "mood": "loving"
+      }
+     ]
     }
    ],
-   "props": [
-    {
-     "what": "lollipop",
-     "do": "still",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "dragon",
@@ -329,7 +325,7 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "jump",
+     "do": "eat_lollipop",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
@@ -337,7 +333,7 @@
     },
     {
      "who": "cat",
-     "do": "cheer",
+     "do": "eat_lollipop",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
@@ -345,7 +341,7 @@
     },
     {
      "who": "boy",
-     "do": "cheer",
+     "do": "eat_lollipop",
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
@@ -354,20 +350,15 @@
    ],
    "props": [
     {
-     "what": "lollipop",
-     "do": "spin",
-     "enter": "none"
-    },
-    {
      "what": "cake",
-     "do": "open",
+     "do": "still",
      "enter": "none"
     }
    ],
    "say": [
     {
      "voice": "narrator",
-     "text": "And everybody got a lick!"
+     "text": "And everybody got their own lollipop!"
     }
    ]
   },

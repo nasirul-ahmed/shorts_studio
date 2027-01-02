@@ -124,7 +124,7 @@ window.renderFrame = async (i, n = 28) => {
     s.cast.forEach((c, k) => play(s, c, k, t, l)); s.props.forEach(p => { prop(s, p, t, l); if (p.def.lamp && p.g.visible) { glows[2].position.copy(p.g.position); glows[2].position.y += p.def.h * .7; glows[2].color.set(p.def.lamp); glows[2].intensity = lit ? 10 : 2.5; } });
     for (const f of s.fx) FX[f]?.(s.mid, t, l, d); if (s.over) aim(s.over.p, s.over.l, 30, hypot(...s.over.p.map((v, k) => v - s.over.l[k])), .05); else { const fx = s.follow ? where(s.follow, l).x - where(s.follow, d / 2).x : 0; roll(s.cam, l / d, fx); }
   }
-  expose(i, 1 + (((i * 7919) % 13) / 13 - .5) * .008); ox.drawImage(R.domElement, 0, 0); if (s.wipe) curtain(ox, seg(t, s.t1 - .42, s.t1 + .42)); const pv = E.shots[s.n - 1]; if (pv?.wipe) curtain(ox, seg(t, s.t0 - .42, s.t0 + .42)); captions(ox, E, i / FPS); return out.toDataURL('image/jpeg', .95).slice(23);
+  expose(i, 1 + (((i * 7919) % 13) / 13 - .5) * .008); ox.drawImage(R.domElement, 0, 0); if (s.wipe) curtain(ox, seg(t, s.t1 - .34, s.t1 + .34)); const pv = E.shots[s.n - 1]; if (pv?.wipe) curtain(ox, seg(t, s.t0 - .34, s.t0 + .34)); captions(ox, E, i / FPS); return out.toDataURL('image/jpeg', .95).slice(23);
 };
 /** Looks for mistakes a viewer would see: heads out of the picture, behind things, or under the caption. */
 const ray = new THREE.Raycaster();

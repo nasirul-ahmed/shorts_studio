@@ -29,7 +29,16 @@
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "moon",
+     "do": "still",
+     "at": [
+      1.7,
+      -1.4
+     ]
+    }
+   ],
    "say": [
     {
      "voice": "chick",
@@ -72,18 +81,23 @@
   {
    "set": "garden",
    "dur": 3,
-   "camera": "close_up",
    "focus": "chick",
    "word": "OOPS!",
    "fx": [],
    "cast": [
     {
      "who": "chick",
-     "do": "cry",
-     "mood": "sad",
-     "look": "camera",
+     "do": "fall_over",
+     "mood": "surprised",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.6,
+       "do": "cry",
+       "mood": "sad"
+      }
+     ]
     }
    ],
    "props": [],
@@ -92,7 +106,9 @@
      "voice": "chick",
      "text": "Ow. That was not the moon."
     }
-   ]
+   ],
+   "shot": "full",
+   "move": "push"
   },
   {
    "set": "beach",
@@ -113,7 +129,7 @@
     },
     {
      "who": "frog",
-     "do": "wave",
+     "do": "jump",
      "mood": "happy",
      "look": "camera",
      "enter": "none",
@@ -231,11 +247,17 @@
    "cast": [
     {
      "who": "boy",
-     "do": "cheer",
+     "do": "idle",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon",
+     "then": [
+      {
+       "at": 0.8,
+       "give": "chick"
+      }
+     ]
     },
     {
      "who": "dragon",
@@ -247,20 +269,14 @@
     },
     {
      "who": "chick",
-     "do": "jump",
-     "mood": "proud",
-     "look": "camera",
+     "do": "idle",
+     "mood": "excited",
+     "look": "boy",
      "enter": "none",
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",
@@ -281,9 +297,9 @@
      "who": "chick",
      "do": "fly",
      "mood": "amazed",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     },
     {
      "who": "boy",
@@ -302,13 +318,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "fly_up",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "chick",
@@ -328,9 +338,9 @@
      "who": "chick",
      "do": "fly",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     }
    ],
    "props": [
@@ -340,9 +350,12 @@
      "enter": "none"
     },
     {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
+     "what": "moon",
+     "do": "still",
+     "at": [
+      1.7,
+      -1.2
+     ]
     }
    ],
    "say": [
@@ -355,7 +368,6 @@
   {
    "set": "space",
    "dur": 3,
-   "camera": "close_up",
    "focus": "chick",
    "fx": [
     "sparkles",
@@ -366,18 +378,33 @@
      "who": "chick",
      "do": "wave",
      "mood": "proud",
-     "look": "camera",
+     "look": "moon",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -0.7,
+      0.8
+     ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "moon",
+     "do": "still",
+     "at": [
+      1.2,
+      -0.6
+     ]
+    }
+   ],
    "say": [
     {
      "voice": "chick",
      "text": "Hello, moon! I'm Chick!"
     }
-   ]
+   ],
+   "shot": "full",
+   "move": "push"
   }
  ],
  "made_for_kids": true,

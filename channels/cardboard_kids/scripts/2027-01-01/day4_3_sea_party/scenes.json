@@ -30,7 +30,12 @@
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "cake",
+     "do": "still"
+    }
+   ],
    "say": [
     {
      "voice": "frog",
@@ -261,13 +266,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "star",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "narrator",
@@ -359,7 +358,7 @@
    "say": [
     {
      "voice": "chick",
-     "text": "Can we come too?"
+     "text": "Can we join the party?"
     }
    ]
   },
@@ -403,6 +402,11 @@
      "look": "camera",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "bunny",
+     "do": "cheer",
+     "mood": "laughing"
     }
    ],
    "props": [],
@@ -432,16 +436,16 @@
     },
     {
      "who": "boy",
-     "do": "eat_lollipop",
-     "mood": "happy",
+     "do": "eat",
+     "mood": "yummy",
      "look": "camera",
      "enter": "none",
      "exit": "none"
     },
     {
      "who": "dragon",
-     "do": "eat_lollipop",
-     "mood": "happy",
+     "do": "eat",
+     "mood": "yummy",
      "look": "camera",
      "enter": "none",
      "exit": "none"

@@ -190,7 +190,7 @@
    "say": [
     {
      "voice": "cat",
-     "text": "Try my warm chocolate river!"
+     "text": "Try my warm chocolate waterfall!"
     }
    ]
   },
@@ -397,19 +397,32 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "eat_lollipop",
-     "mood": "laughing",
-     "look": "camera",
+     "do": "idle",
+     "mood": "amazed",
+     "look": "boy",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.8,
+       "mood": "laughing"
+      }
+     ]
     },
     {
      "who": "boy",
-     "do": "wave",
+     "do": "idle",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "lolly",
+     "then": [
+      {
+       "at": 0.7,
+       "give": "dragon",
+       "mood": "laughing"
+      }
+     ]
     }
    ],
    "props": [

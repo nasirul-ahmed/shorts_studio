@@ -278,27 +278,45 @@
    "cast": [
     {
      "who": "boy",
-     "do": "cheer",
-     "mood": "amazed",
-     "look": "camera",
+     "do": "fall_over",
+     "mood": "surprised",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.7,
+       "do": "cheer",
+       "mood": "amazed"
+      }
+     ]
     },
     {
      "who": "dragon",
-     "do": "cheer",
-     "mood": "amazed",
-     "look": "camera",
+     "do": "fall_over",
+     "mood": "surprised",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.7,
+       "do": "cheer",
+       "mood": "amazed"
+      }
+     ]
     },
     {
      "who": "cat",
-     "do": "cheer",
-     "mood": "amazed",
-     "look": "camera",
+     "do": "fall_over",
+     "mood": "surprised",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.7,
+       "do": "cheer",
+       "mood": "amazed"
+      }
+     ]
     }
    ],
    "props": [],
@@ -313,9 +331,7 @@
    "set": "factory",
    "dur": 3,
    "camera": "sway",
-   "fx": [
-    "candy_rain"
-   ],
+   "fx": [],
    "cast": [
     {
      "who": "dragon",
@@ -339,6 +355,10 @@
      "what": "lollipop",
      "do": "still",
      "enter": "none"
+    },
+    {
+     "what": "ice_cream",
+     "do": "still"
     }
    ],
    "say": [
@@ -377,17 +397,21 @@
    "dur": 3.5,
    "camera": "pull_out",
    "fx": [
-    "candy_rain",
     "hearts"
    ],
    "cast": [
     {
      "who": "cat",
-     "do": "eat_lollipop",
+     "do": "sweep",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.7,
+       "do": "eat_lollipop"
+      }
+     ]
     },
     {
      "who": "bear",

@@ -23,18 +23,12 @@
      "who": "boy",
      "do": "run",
      "mood": "surprised",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "shake",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",
@@ -52,9 +46,9 @@
      "who": "boy",
      "do": "laugh",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     },
     {
      "who": "dragon",
@@ -65,13 +59,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "dragon",
@@ -90,9 +78,9 @@
      "who": "boy",
      "do": "run",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     },
     {
      "who": "dragon",
@@ -103,13 +91,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "narrator",
@@ -133,20 +115,14 @@
     },
     {
      "who": "boy",
-     "do": "think",
-     "mood": "puzzled",
-     "look": "camera",
+     "do": "reach_up",
+     "mood": "amazed",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "bounce",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "dragon",
@@ -168,9 +144,13 @@
      "who": "boy",
      "do": "walk",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon",
+     "at": [
+      -0.95,
+      0.9
+     ]
     },
     {
      "who": "dragon",
@@ -178,16 +158,14 @@
      "mood": "surprised",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0.95,
+      0.9
+     ]
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",
@@ -206,7 +184,7 @@
    "cast": [
     {
      "who": "dragon",
-     "do": "sleep",
+     "do": "sit",
      "mood": "sleepy",
      "look": "camera",
      "enter": "none",
@@ -231,11 +209,12 @@
    "cast": [
     {
      "who": "boy",
-     "do": "point",
+     "do": "idle",
      "mood": "surprised",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon",
+     "look": "elephant"
     },
     {
      "who": "elephant",
@@ -246,13 +225,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "still",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",
@@ -279,27 +252,22 @@
     {
      "who": "boy",
      "do": "idle",
-     "mood": "happy",
-     "look": "camera",
+     "mood": "worried",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon",
+     "look": "elephant"
     },
     {
      "who": "dragon",
-     "do": "wave",
-     "mood": "happy",
-     "look": "camera",
+     "do": "idle",
+     "mood": "worried",
+     "look": "elephant",
      "enter": "none",
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "bounce",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "elephant",
@@ -310,7 +278,6 @@
   {
    "set": "snow",
    "dur": 3,
-   "camera": "close_up",
    "focus": "elephant",
    "fx": [
     "hearts",
@@ -319,11 +286,29 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "laugh",
+     "do": "idle",
      "mood": "amazed",
-     "look": "camera",
+     "look": "boy",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.7,
+       "mood": "laughing"
+      }
+     ]
+    },
+    {
+     "who": "boy",
+     "do": "idle",
+     "mood": "loving",
+     "holds": "balloon",
+     "then": [
+      {
+       "at": 0.6,
+       "give": "elephant"
+      }
+     ]
     }
    ],
    "props": [],
@@ -332,7 +317,9 @@
      "voice": "elephant",
      "text": "You brought it back to me!"
     }
-   ]
+   ],
+   "shot": "two",
+   "move": "push"
   },
   {
    "set": "snow",
@@ -344,11 +331,11 @@
    "cast": [
     {
      "who": "elephant",
-     "do": "cheer",
+     "do": "idle",
      "mood": "laughing",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     },
     {
      "who": "dragon",
@@ -367,13 +354,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "dragon",
@@ -393,9 +374,9 @@
      "who": "elephant",
      "do": "walk",
      "mood": "happy",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "holds": "balloon"
     },
     {
      "who": "dragon",
@@ -414,13 +395,7 @@
      "exit": "none"
     }
    ],
-   "props": [
-    {
-     "what": "balloon",
-     "do": "float",
-     "enter": "none"
-    }
-   ],
+   "props": [],
    "say": [
     {
      "voice": "boy",

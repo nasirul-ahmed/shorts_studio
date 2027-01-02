@@ -1,5 +1,5 @@
 {
- "title": "The Snowman Who Wanted a Swim! ⛄",
+ "title": "The Snowman Who Wanted a Beach! ⛄",
  "description": "A snowman dreams of the beach, but the sun is too hot. His friends have a clever idea. A funny story about making wishes work. For children aged 3 to 7.\n\n#Shorts #StopMotion #Cartoon",
  "tags": [
   "stop motion",
@@ -39,7 +39,7 @@
    "say": [
     {
      "voice": "dragon",
-     "text": "Boy! The snowman wants a holiday!"
+     "text": "Boy! The snowman wants a beach holiday!"
     }
    ]
   },
@@ -125,27 +125,33 @@
   {
    "set": "beach",
    "dur": 3,
-   "camera": "close_up",
    "focus": "boy",
    "word": "DRIP!",
    "fx": [],
    "cast": [
     {
      "who": "boy",
-     "do": "look_around",
+     "do": "gasp",
      "mood": "surprised",
-     "look": "camera",
+     "look": "snowman",
      "enter": "none",
      "exit": "none"
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "what": "snowman",
+     "do": "shrink"
+    }
+   ],
    "say": [
     {
      "voice": "boy",
      "text": "Uh oh. He's dripping!"
     }
-   ]
+   ],
+   "shot": "two",
+   "move": "push"
   },
   {
    "set": "beach",
@@ -286,6 +292,40 @@
      "what": "ice_cream",
      "do": "bounce",
      "enter": "none"
+    },
+    {
+     "what": "sun",
+     "do": "still",
+     "at": [
+      2.1,
+      -1.4
+     ],
+     "size": 0.9
+    },
+    {
+     "what": "umbrella",
+     "do": "still",
+     "at": [
+      -2.2,
+      -0.5
+     ]
+    },
+    {
+     "what": "bucket",
+     "do": "still",
+     "at": [
+      -0.5,
+      1.6
+     ]
+    },
+    {
+     "what": "ball",
+     "do": "still",
+     "at": [
+      0.6,
+      1.6
+     ],
+     "size": 0.8
     }
    ],
    "say": [
@@ -299,7 +339,7 @@
    "set": "snow",
    "dur": 4.5,
    "camera": "crane_down",
-   "word": "SPLASH!",
+   "word": "PARTY!",
    "fx": [
     "snowfall",
     "bubbles"
@@ -332,12 +372,46 @@
      "what": "balloon",
      "do": "float",
      "enter": "none"
+    },
+    {
+     "what": "sun",
+     "do": "still",
+     "at": [
+      2.1,
+      -1.4
+     ],
+     "size": 0.9
+    },
+    {
+     "what": "umbrella",
+     "do": "still",
+     "at": [
+      -2.2,
+      -0.5
+     ]
+    },
+    {
+     "what": "bucket",
+     "do": "still",
+     "at": [
+      -0.5,
+      1.6
+     ]
+    },
+    {
+     "what": "ball",
+     "do": "still",
+     "at": [
+      0.6,
+      1.6
+     ],
+     "size": 0.8
     }
    ],
    "say": [
     {
      "voice": "bear",
-     "text": "Last one in the snow pool is a pickle!"
+     "text": "Last one to the beach party is a pickle!"
     }
    ]
   },
@@ -380,6 +454,40 @@
      "what": "snowman",
      "do": "spin",
      "enter": "none"
+    },
+    {
+     "what": "sun",
+     "do": "still",
+     "at": [
+      2.1,
+      -1.4
+     ],
+     "size": 0.9
+    },
+    {
+     "what": "umbrella",
+     "do": "still",
+     "at": [
+      -2.2,
+      -0.5
+     ]
+    },
+    {
+     "what": "bucket",
+     "do": "still",
+     "at": [
+      -0.5,
+      1.6
+     ]
+    },
+    {
+     "what": "ball",
+     "do": "still",
+     "at": [
+      0.6,
+      1.6
+     ],
+     "size": 0.8
     }
    ],
    "say": [
@@ -420,6 +528,40 @@
      "what": "snowman",
      "do": "bounce",
      "enter": "none"
+    },
+    {
+     "what": "sun",
+     "do": "still",
+     "at": [
+      2.1,
+      -1.4
+     ],
+     "size": 0.9
+    },
+    {
+     "what": "umbrella",
+     "do": "still",
+     "at": [
+      -2.2,
+      -0.5
+     ]
+    },
+    {
+     "what": "bucket",
+     "do": "still",
+     "at": [
+      -0.5,
+      1.6
+     ]
+    },
+    {
+     "what": "ball",
+     "do": "still",
+     "at": [
+      0.6,
+      1.6
+     ],
+     "size": 0.8
     }
    ],
    "say": [

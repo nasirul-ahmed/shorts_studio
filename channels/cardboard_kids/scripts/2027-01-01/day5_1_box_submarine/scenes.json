@@ -239,24 +239,24 @@
    "cast": [
     {
      "who": "boy",
-     "do": "run",
-     "mood": "happy",
+     "do": "pull",
+     "mood": "determined",
      "look": "camera",
      "enter": "none",
      "exit": "none"
     },
     {
      "who": "dragon",
-     "do": "run",
-     "mood": "happy",
+     "do": "pull",
+     "mood": "determined",
      "look": "camera",
      "enter": "none",
      "exit": "none"
     },
     {
      "who": "cat",
-     "do": "run",
-     "mood": "happy",
+     "do": "pull",
+     "mood": "determined",
      "look": "camera",
      "enter": "none",
      "exit": "none"
@@ -279,7 +279,6 @@
   {
    "set": "underwater",
    "dur": 3,
-   "camera": "close_up",
    "focus": "dragon",
    "word": "POP!",
    "fx": [
@@ -308,7 +307,9 @@
      "voice": "dragon",
      "text": "We did it!"
     }
-   ]
+   ],
+   "shot": "full",
+   "move": "push"
   },
   {
    "set": "underwater",
@@ -344,7 +345,7 @@
     },
     {
      "what": "golden_box",
-     "do": "open",
+     "do": "float",
      "enter": "none"
     }
    ],
@@ -409,7 +410,11 @@
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.5,
+      0.6
+     ]
     },
     {
      "who": "boy",
@@ -417,19 +422,34 @@
      "mood": "amazed",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.5,
+      0.6
+     ]
     }
    ],
    "props": [
     {
      "what": "golden_box",
      "do": "open",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      0,
+      0.2
+     ]
     },
     {
      "what": "star",
      "do": "bounce",
-     "enter": "none"
+     "enter": "pop_up",
+     "at": [
+      0,
+      0.95,
+      0.2
+     ],
+     "delay": 0.7,
+     "size": 0.7
     }
    ],
    "say": [

@@ -244,7 +244,6 @@
   {
    "set": "garden",
    "dur": 4.0,
-   "camera": "close_up",
    "focus": "boy",
    "fx": [
     "hearts"
@@ -253,10 +252,16 @@
     {
      "who": "boy",
      "do": "idle",
-     "mood": "happy",
-     "look": "camera",
+     "mood": "loving",
+     "look": "cat",
      "enter": "none",
      "exit": "none"
+    },
+    {
+     "who": "cat",
+     "do": "idle",
+     "mood": "shy",
+     "look": "boy"
     }
    ],
    "props": [],
@@ -265,7 +270,9 @@
      "voice": "boy",
      "text": "That's okay. We like you just like this."
     }
-   ]
+   ],
+   "shot": "two",
+   "move": "push"
   },
   {
    "set": "garden",
@@ -319,11 +326,17 @@
    "cast": [
     {
      "who": "cat",
-     "do": "laugh",
-     "mood": "laughing",
-     "look": "camera",
+     "do": "cover_mouth",
+     "mood": "surprised",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.1,
+       "do": "laugh",
+       "mood": "laughing"
+      }
+     ]
     },
     {
      "who": "boy",

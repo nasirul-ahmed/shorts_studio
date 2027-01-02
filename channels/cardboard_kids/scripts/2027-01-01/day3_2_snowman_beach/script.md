@@ -1,4 +1,4 @@
-# The Snowman Who Wanted a Swim! ⛄
+# The Snowman Who Wanted a Beach! ⛄
 
 A snowman dreams of the beach, but the sun is too hot. His friends have a clever idea. A funny story about making wishes work.
 

@@ -146,11 +146,16 @@
     },
     {
      "who": "dragon",
-     "do": "sneeze",
+     "do": "idle",
      "mood": "surprised",
-     "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "then": [
+      {
+       "at": 1.5,
+       "do": "sneeze"
+      }
+     ]
     },
     {
      "who": "frog",
@@ -252,7 +257,7 @@
    "props": [
     {
      "what": "balloon",
-     "do": "still",
+     "do": "fall",
      "enter": "none"
     }
    ],
@@ -325,7 +330,11 @@
      "mood": "proud",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0,
+      0.8
+     ]
     },
     {
      "who": "bear",
@@ -333,7 +342,11 @@
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.6,
+      0.8
+     ]
     },
     {
      "who": "boy",
@@ -341,14 +354,22 @@
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.6,
+      0.8
+     ]
     }
    ],
    "props": [
     {
      "what": "balloon",
      "do": "float",
-     "enter": "none"
+     "enter": "none",
+     "at": [
+      -0.8,
+      -0.2
+     ]
     }
    ],
    "say": [
@@ -373,7 +394,11 @@
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      0,
+      0.8
+     ]
     },
     {
      "who": "boy",
@@ -381,7 +406,11 @@
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      1.5,
+      0.8
+     ]
     },
     {
      "who": "bear",
@@ -389,7 +418,11 @@
      "mood": "laughing",
      "look": "camera",
      "enter": "none",
-     "exit": "none"
+     "exit": "none",
+     "at": [
+      -1.5,
+      0.8
+     ]
     }
    ],
    "props": [],
