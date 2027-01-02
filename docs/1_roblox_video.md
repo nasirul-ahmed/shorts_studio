@@ -51,7 +51,7 @@ Without `--ai` it uses Claude if it can, else Ollama. A small AI on your PC make
 It checks every word, records the voices and draws a few pictures of each shot.
 
 - **It says "The screenplay has mistakes":** copy the message into [5_fix_errors.md](prompts/roblox/5_fix_errors.md) and send it. Paste the new JSON into `story.json` and run `look` again. This is normal. Two or three rounds can happen.
-- **It prints the time of each shot and then `Open ...look.jpg`:** the story is accepted. Check the line that says how many seconds it is: **54 or less**, because the ending adds 4.5 seconds. The program doesn't stop a film that is too long.
+- **It prints the time of each shot and then `Open ...look.jpg`:** the story is accepted. Check the line that says how many seconds it is: **54 or less** for a normal Short, **175 or less** for a long one (up to 3 minutes), because the ending adds 4.5 seconds. The program doesn't stop a film that is too long.
 - **It prints a `tip:`:** the film works, but something will look weak, for example nobody runs at "RUN!". `fix` can solve it.
 - **It prints a `note:`:** something may be hidden or too close. Look at that shot.
 

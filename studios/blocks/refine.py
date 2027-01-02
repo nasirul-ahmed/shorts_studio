@@ -89,7 +89,7 @@ Think about every shot before you write it:
 6. Camera: mostly leave it out. If the line is about two things, both must be in it ("mid ghost cat"). Never "close" on somebody with another person standing right beside them.
 7. Music follows the story: quiet before a scare, "chase" when they run, "mystery" when something is strange, "funny" when the joke lands.
 8. Avoid continuity mistakes: nothing may change during a cut unless the viewer sees it happen. Two shots in the same place: everybody stays on their own side, left or right, and near the same spot. Nobody appears or disappears without enter or exit. Things in hands, clothes, time of day and weather stay the same.
-9. Rhythm: fast moments 2.5-3 seconds, big moments 4-5. Together at most 54 seconds.
+9. Rhythm: fast moments 2.5-3 seconds, big moments 4-5. Keep the whole film about as long as it is now, and never over 175 seconds.
 
 WHAT THE STUDIO FOUND IN THIS STORY. Solve all of it:
 {chr(10).join('- ' + x for x in found) or '- nothing. Still go through the nine questions'}

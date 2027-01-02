@@ -1,0 +1,1919 @@
+{
+ "style": "avatar",
+ "cast": {
+  "finn": {
+   "kind": "ghost_kid",
+   "size": 0.85,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 5,
+    "speed": 0.95
+   }
+  },
+  "keeper": {
+   "kind": "shadow",
+   "size": 1.25,
+   "name": false
+  },
+  "teddy": {
+   "kind": "teddy",
+   "name": false
+  },
+  "ball": {
+   "kind": "ball",
+   "name": false
+  },
+  "pizza": {
+   "kind": "pizza",
+   "name": false
+  }
+ },
+ "sets": {
+  "hallway": {
+   "place": "hallway",
+   "time": "day"
+  },
+  "lost": {
+   "place": "haunted_hallway",
+   "time": "night",
+   "add": [
+    {
+     "thing": "suitcase",
+     "at": [
+      -3,
+      -3
+     ]
+    },
+    {
+     "thing": "guitar",
+     "at": [
+      3,
+      -5
+     ]
+    },
+    {
+     "thing": "crate",
+     "at": [
+      3,
+      -9
+     ]
+    },
+    {
+     "thing": "drum",
+     "at": [
+      -3,
+      -8
+     ]
+    }
+   ]
+  },
+  "room": {
+   "place": "haunted_bedroom",
+   "time": "night",
+   "add": [
+    {
+     "thing": "crate",
+     "id": "box1",
+     "at": [
+      -3,
+      0.4
+     ]
+    },
+    {
+     "thing": "camera",
+     "id": "cam",
+     "at": "on box1"
+    }
+   ]
+  },
+  "yard": {
+   "place": "school",
+   "time": "day"
+  }
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "dur": 3.5,
+   "set": "hallway",
+   "music": "mystery",
+   "on": {
+    "kai": {
+     "at": [
+      -1.5,
+      0.3
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -1
+     ],
+     "mood": "nervous",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      1.5,
+      0.3
+     ],
+     "mood": "excited",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "look_around",
+     "at": 0.5
+    }
+   ],
+   "say": [
+    {
+     "voice": "kai",
+     "text": "Everything you lose at our school goes behind one door.",
+     "off_screen": true
+    }
+   ]
+  },
+  {
+   "id": "S2",
+   "dur": 4,
+   "set": "hallway",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.5,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -1
+     ],
+     "mood": "worried",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      1.5,
+      0.3
+     ],
+     "mood": "worried",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "determined",
+     "at": "word going"
+    },
+    {
+     "who": "kai",
+     "does": "nod",
+     "at": "word in"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "I lost my grandpa's camera. I'm going in.",
+     "mood": "sad",
+     "to": "milo"
+    }
+   ],
+   "camera": "mid kai push"
+  },
+  {
+   "id": "S3",
+   "dur": 3.5,
+   "set": "hallway",
+   "music": "mystery",
+   "on": {
+    "kai": {
+     "at": [
+      -1.5,
+      0.3
+     ],
+     "mood": "determined",
+     "face": "zuri"
+    },
+    "zuri": {
+     "at": [
+      0,
+      0.1
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.5,
+      -0.3
+     ],
+     "mood": "mischievous",
+     "face": "zuri"
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "hand_up",
+     "at": 0.1
+    },
+    {
+     "who": "zuri",
+     "does": "count",
+     "at": "word one"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Remember the rule. Everybody takes only one thing.",
+     "mood": "worried",
+     "to": "kai"
+    }
+   ],
+   "camera": "mid zuri kai milo push"
+  },
+  {
+   "id": "S4",
+   "dur": 3,
+   "set": "lost",
+   "music": "magic",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.5
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -0.6
+     ],
+     "mood": "surprised",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    },
+    "ball": {
+     "at": [
+      1.1,
+      1.8
+     ]
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "look_around",
+     "at": 0.1
+    },
+    {
+     "who": "zuri",
+     "does": "look_up",
+     "at": 0.3
+    },
+    {
+     "who": "milo",
+     "does": "gasp",
+     "at": 0.5
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Whoa. It's all here.",
+     "mood": "surprised",
+     "to": "milo"
+    }
+   ],
+   "camera": "full kai zuri milo push"
+  },
+  {
+   "id": "S5",
+   "dur": 4,
+   "set": "lost",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "milo"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -0.9
+     ],
+     "mood": "worried",
+     "face": "milo"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0.4
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    },
+    "ball": {
+     "at": [
+      1.1,
+      1.8
+     ]
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "jump",
+     "at": 0.1
+    },
+    {
+     "who": "milo",
+     "does": "point",
+     "at": "word ball",
+     "to": "ball"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "My teddy! My ball! My pizza from last year!",
+     "mood": "excited"
+    }
+   ],
+   "camera": "full milo teddy ball zuri push"
+  },
+  {
+   "id": "S6",
+   "dur": 3,
+   "set": "lost",
+   "music": "funny",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      -0.2
+     ],
+     "mood": "confused",
+     "face": "milo"
+    },
+    "zuri": {
+     "at": [
+      -0.2,
+      0.9
+     ],
+     "mood": "angry",
+     "face": "milo"
+    },
+    "milo": {
+     "at": [
+      1.6,
+      0.2
+     ],
+     "mood": "embarrassed",
+     "face": "camera"
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    },
+    "ball": {
+     "at": [
+      1.1,
+      1.8
+     ]
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "hands_on_hips",
+     "at": 0.1
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "One thing, Milo!",
+     "mood": "angry",
+     "to": "milo"
+    }
+   ],
+   "camera": "mid zuri milo push"
+  },
+  {
+   "id": "S7",
+   "dur": 3.5,
+   "set": "lost",
+   "music": "sneaky",
+   "on": {
+    "kai": {
+     "at": [
+      -1.6,
+      -0.2
+     ],
+     "mood": "neutral",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -0.2,
+      -0.4
+     ],
+     "mood": "neutral",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      1.5,
+      0.3
+     ],
+     "mood": "mischievous",
+     "face": "camera"
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    },
+    "ball": {
+     "at": [
+      1.1,
+      1.8
+     ]
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "pick_up",
+     "at": 0.2,
+     "thing": "ball"
+    },
+    {
+     "who": "milo",
+     "does": "whisper",
+     "at": "word notice"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Nobody will notice two.",
+     "mood": "mischievous"
+    }
+   ],
+   "camera": "full milo teddy ball push"
+  },
+  {
+   "id": "S8",
+   "dur": 3,
+   "set": "lost",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.5
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -0.5
+     ],
+     "mood": "worried",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0.4
+     ],
+     "mood": "nervous",
+     "face": "camera",
+     "hold": "ball"
+    },
+    "keeper": {
+     "at": [
+      0.75,
+      -5
+     ],
+     "mood": "evil",
+     "face": "camera"
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    }
+   },
+   "do": [
+    {
+     "fx": "dark",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "does": "appear",
+     "at": 0.6
+    },
+    {
+     "who": "keeper",
+     "does": "loom",
+     "at": 1.4
+    },
+    {
+     "who": "milo",
+     "mood": "terrified",
+     "at": 1.5
+    },
+    {
+     "who": "kai",
+     "mood": "shocked",
+     "at": 1.7
+    }
+   ],
+   "say": [],
+   "camera": "full kai zuri milo keeper push",
+   "transition": "flicker"
+  },
+  {
+   "id": "S9",
+   "dur": 3,
+   "set": "lost",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.5
+     ],
+     "mood": "terrified",
+     "face": "zuri"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -0.5
+     ],
+     "mood": "terrified",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0.4
+     ],
+     "mood": "terrified",
+     "face": "zuri",
+     "hold": "ball"
+    },
+    "keeper": {
+     "at": [
+      0.75,
+      -3.6
+     ],
+     "mood": "evil",
+     "face": "camera"
+    },
+    "pizza": {
+     "at": [
+      -0.9,
+      2.1
+     ]
+    },
+    "teddy": {
+     "at": [
+      2.1,
+      1.5
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "zuri",
+     "does": "look_back",
+     "at": 0
+    },
+    {
+     "who": "zuri",
+     "does": "run",
+     "to": [
+      0,
+      2.2
+     ],
+     "at": "word run"
+    },
+    {
+     "who": "kai",
+     "does": "run",
+     "to": [
+      -1.5,
+      3
+     ],
+     "at": "word run"
+    },
+    {
+     "who": "milo",
+     "does": "run",
+     "to": [
+      1.5,
+      3
+     ],
+     "at": "word run"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Somebody noticed! Run!",
+     "mood": "terrified",
+     "to": "kai"
+    }
+   ],
+   "camera": "full kai zuri milo"
+  },
+  {
+   "id": "S10",
+   "dur": 4,
+   "set": "lost",
+   "music": "chase",
+   "on": {
+    "kai": {
+     "at": [
+      -1.3,
+      0.5
+     ],
+     "mood": "panicked"
+    },
+    "zuri": {
+     "at": [
+      0,
+      -0.5
+     ],
+     "mood": "panicked"
+    },
+    "milo": {
+     "at": [
+      1.4,
+      0.4
+     ],
+     "mood": "terrified",
+     "hold": "ball"
+    },
+    "keeper": {
+     "at": [
+      0,
+      -4
+     ],
+     "mood": "evil"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "run",
+     "at": 0
+    },
+    {
+     "who": "zuri",
+     "does": "run",
+     "at": 0
+    },
+    {
+     "who": "milo",
+     "does": "run",
+     "at": 0
+    },
+    {
+     "who": "keeper",
+     "does": "chase",
+     "at": 0,
+     "to": "milo"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "I only wanted my ball!",
+     "mood": "terrified"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "dur": 4,
+   "set": "room",
+   "music": "tense",
+   "on": {
+    "kai": {
+     "at": [
+      -1.8,
+      0.5
+     ],
+     "mood": "panicked",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "terrified",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "terrified",
+     "face": "camera",
+     "hold": "ball"
+    },
+    "finn": {
+     "at": "bed",
+     "mood": "sad",
+     "pose": "sit",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "hush",
+     "at": "word quiet"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "In here! Stay quiet!",
+     "mood": "panicked",
+     "to": "zuri"
+    }
+   ],
+   "camera": "full kai zuri milo push"
+  },
+  {
+   "id": "S12",
+   "dur": 3.5,
+   "set": "room",
+   "music": "mystery",
+   "on": {
+    "finn": {
+     "at": "bed",
+     "mood": "shy",
+     "pose": "sit",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "does": "look_up",
+     "at": 0.2
+    }
+   ],
+   "say": [
+    {
+     "who": "finn",
+     "text": "Did you come for me?",
+     "mood": "shy"
+    }
+   ],
+   "camera": "mid finn push"
+  },
+  {
+   "id": "S13",
+   "dur": 5,
+   "set": "room",
+   "music": "mystery",
+   "on": {
+    "kai": {
+     "at": [
+      -1.8,
+      0.5
+     ],
+     "mood": "shocked",
+     "face": "finn"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "surprised",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "surprised",
+     "face": "finn",
+     "hold": "ball"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "does": "enter",
+     "at": 0,
+     "from": [
+      3.3,
+      1.4
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Who are you?",
+     "mood": "shocked",
+     "to": "finn"
+    },
+    {
+     "who": "finn",
+     "text": "Finn. I got lost on my first day.",
+     "mood": "shy",
+     "to": "kai"
+    }
+   ],
+   "camera": "full kai zuri milo finn push"
+  },
+  {
+   "id": "S14",
+   "dur": 4,
+   "set": "room",
+   "music": "sad",
+   "on": {
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "crying",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "does": "look_down",
+     "at": 0.3
+    }
+   ],
+   "say": [
+    {
+     "who": "finn",
+     "text": "I waited and waited. Nobody came.",
+     "mood": "crying"
+    }
+   ],
+   "camera": "close finn push"
+  },
+  {
+   "id": "S15",
+   "dur": 4.5,
+   "set": "room",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "at": [
+      -1.8,
+      0.5
+     ],
+     "mood": "sad",
+     "face": "finn"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "sad",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "sad",
+     "face": "camera",
+     "hold": "ball"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "milo",
+     "does": "drop",
+     "at": "word ball"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "I came back for a ball. Nobody came back for you.",
+     "mood": "sad",
+     "to": "finn"
+    }
+   ],
+   "camera": "mid milo finn zuri push"
+  },
+  {
+   "id": "S16",
+   "dur": 3.5,
+   "set": "room",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "at": [
+      -1.8,
+      0.5
+     ],
+     "mood": "excited",
+     "face": "cam"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "take",
+     "at": 0.3,
+     "thing": "cam"
+    },
+    {
+     "who": "kai",
+     "does": "show",
+     "at": "after line 1"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Grandpa's camera!",
+     "mood": "excited"
+    }
+   ],
+   "camera": "full kai cam push"
+  },
+  {
+   "id": "S17",
+   "dur": 4,
+   "set": "room",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "mood": "happy",
+     "face": "zuri"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "worried",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "confused",
+     "at": "word only"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Kai. Only one thing.",
+     "mood": "sad",
+     "to": "kai"
+    }
+   ],
+   "camera": "mid zuri kai push"
+  },
+  {
+   "id": "S18",
+   "dur": 3.5,
+   "set": "room",
+   "music": "sad",
+   "on": {
+    "kai": {
+     "mood": "sad",
+     "face": "camera"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "sad",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "sad",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "sad",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "look_down",
+     "at": 0.2
+    },
+    {
+     "who": "kai",
+     "does": "look_at",
+     "at": 1.7,
+     "to": "finn"
+    }
+   ],
+   "say": [],
+   "camera": "close kai push"
+  },
+  {
+   "id": "S19",
+   "dur": 5,
+   "set": "room",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "mood": "relieved",
+     "face": "finn"
+    },
+    "zuri": {
+     "at": [
+      -0.6,
+      -0.3
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      0.7,
+      -0.3
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      2,
+      0.3
+     ],
+     "mood": "surprised",
+     "face": "kai"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "put_down",
+     "at": 0.3
+    },
+    {
+     "who": "kai",
+     "does": "walk",
+     "at": "word come",
+     "to": [
+      0,
+      1.4
+     ]
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "Grandpa always said, people first. Come on, Finn.",
+     "mood": "determined",
+     "to": "finn"
+    }
+   ],
+   "camera": "full kai finn milo push"
+  },
+  {
+   "id": "S20",
+   "dur": 3.5,
+   "set": "room",
+   "music": "warm",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      1.4
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      -0.5
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "milo": {
+     "at": [
+      1.05,
+      -0.2
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      2.2,
+      0.4
+     ],
+     "mood": "shocked",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "mood": "excited",
+     "at": "after line 1"
+    }
+   ],
+   "say": [
+    {
+     "who": "finn",
+     "text": "You pick me?",
+     "mood": "shocked",
+     "to": "kai"
+    }
+   ],
+   "camera": "close finn push"
+  },
+  {
+   "id": "S21",
+   "dur": 4,
+   "set": "room",
+   "music": "scary",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      1.4
+     ],
+     "mood": "shocked",
+     "face": "keeper"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      -0.5
+     ],
+     "mood": "terrified",
+     "face": "keeper"
+    },
+    "milo": {
+     "at": [
+      1.05,
+      -0.2
+     ],
+     "mood": "terrified",
+     "face": "camera"
+    },
+    "finn": {
+     "at": [
+      2.2,
+      0.4
+     ],
+     "mood": "terrified",
+     "face": "keeper"
+    },
+    "keeper": {
+     "at": [
+      -2.2,
+      0.2
+     ],
+     "mood": "evil",
+     "face": "kai"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "does": "enter",
+     "at": 0.6,
+     "from": "door"
+    },
+    {
+     "who": "milo",
+     "does": "point",
+     "at": "word found",
+     "to": "keeper"
+    }
+   ],
+   "say": [
+    {
+     "who": "milo",
+     "text": "Um, it found us.",
+     "mood": "terrified",
+     "to": "kai"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "mid",
+     "on": [
+      "milo"
+     ],
+     "move": "push"
+    },
+    {
+     "shot": "full",
+     "on": [
+      "kai",
+      "zuri",
+      "milo",
+      "finn",
+      "keeper"
+     ],
+     "at": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "dur": 5,
+   "set": "room",
+   "music": "tense",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      1.4
+     ],
+     "mood": "determined",
+     "face": "keeper"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      -0.5
+     ],
+     "mood": "nervous",
+     "face": "keeper"
+    },
+    "milo": {
+     "at": [
+      1.05,
+      -0.2
+     ],
+     "mood": "nervous",
+     "face": "keeper"
+    },
+    "finn": {
+     "at": [
+      2.2,
+      0.4
+     ],
+     "mood": "surprised",
+     "face": "kai"
+    },
+    "keeper": {
+     "at": [
+      -2.2,
+      0.2
+     ],
+     "mood": "angry",
+     "face": "camera"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "hand_up",
+     "at": 0.2
+    },
+    {
+     "who": "keeper",
+     "mood": "surprised",
+     "at": "word friend"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "One thing each. I choose my friend.",
+     "mood": "determined",
+     "to": "keeper"
+    }
+   ],
+   "camera": [
+    {
+     "shot": "full",
+     "on": [
+      "kai",
+      "keeper",
+      "finn"
+     ],
+     "move": "push",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "dur": 3.5,
+   "set": "room",
+   "music": "magic",
+   "on": {
+    "kai": {
+     "at": [
+      0,
+      1.4
+     ],
+     "mood": "determined",
+     "face": "keeper"
+    },
+    "zuri": {
+     "at": [
+      -0.9,
+      -0.5
+     ],
+     "mood": "surprised",
+     "face": "keeper"
+    },
+    "milo": {
+     "at": [
+      1.05,
+      -0.2
+     ],
+     "mood": "surprised",
+     "face": "keeper"
+    },
+    "finn": {
+     "at": [
+      2.2,
+      0.4
+     ],
+     "mood": "surprised",
+     "face": "kai"
+    },
+    "keeper": {
+     "at": [
+      -2.2,
+      0.2
+     ],
+     "mood": "neutral",
+     "face": "camera"
+    },
+    "ball": {
+     "at": [
+      1.2,
+      1.1
+     ]
+    }
+   },
+   "do": [
+    {
+     "who": "keeper",
+     "does": "bow",
+     "at": 0.4
+    },
+    {
+     "who": "keeper",
+     "does": "vanish",
+     "at": 2.1
+    },
+    {
+     "who": "kai",
+     "mood": "relieved",
+     "at": 2.4
+    },
+    {
+     "who": "milo",
+     "mood": "relieved",
+     "at": 2.6
+    },
+    {
+     "who": "finn",
+     "mood": "happy",
+     "at": 2.5
+    }
+   ],
+   "say": [],
+   "camera": [
+    {
+     "shot": "full",
+     "on": [
+      "kai",
+      "keeper",
+      "finn"
+     ],
+     "move": "push",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "dur": 4,
+   "set": "yard",
+   "music": "happy",
+   "on": {
+    "zuri": {
+     "at": [
+      -2,
+      -0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -0.7,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "finn": {
+     "at": [
+      0.8,
+      0.5
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2.1,
+      -0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "does": "look_up",
+     "at": 0.1
+    },
+    {
+     "who": "finn",
+     "does": "jump",
+     "at": "word missed"
+    }
+   ],
+   "say": [
+    {
+     "who": "finn",
+     "text": "Is that the sun? I missed it!",
+     "mood": "excited"
+    }
+   ],
+   "camera": "full kai finn zuri milo push",
+   "transition": "flash"
+  },
+  {
+   "id": "S25",
+   "dur": 4,
+   "set": "yard",
+   "music": "warm",
+   "on": {
+    "zuri": {
+     "at": [
+      -1.9,
+      -0.8
+     ],
+     "mood": "worried",
+     "face": "kai"
+    },
+    "kai": {
+     "at": [
+      -0.7,
+      0.5
+     ],
+     "mood": "sad",
+     "face": "camera"
+    },
+    "finn": {
+     "at": [
+      0.8,
+      0.5
+     ],
+     "mood": "neutral",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      2,
+      -0.8
+     ],
+     "mood": "worried",
+     "face": "kai"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "mood": "relieved",
+     "at": "after line 1"
+    }
+   ],
+   "say": [
+    {
+     "who": "kai",
+     "text": "It was only a camera.",
+     "mood": "sad",
+     "to": "finn"
+    }
+   ],
+   "camera": "mid kai finn push"
+  },
+  {
+   "id": "S26",
+   "dur": 5,
+   "set": "yard",
+   "music": "triumph",
+   "on": {
+    "zuri": {
+     "at": [
+      -1.9,
+      -0.8
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "kai": {
+     "at": [
+      -0.7,
+      0.5
+     ],
+     "mood": "sad",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      0.8,
+      0.5
+     ],
+     "mood": "mischievous",
+     "face": "kai"
+    },
+    "milo": {
+     "at": [
+      2,
+      -0.8
+     ],
+     "mood": "happy",
+     "face": "finn"
+    }
+   },
+   "do": [
+    {
+     "who": "finn",
+     "does": "take",
+     "at": 0.3,
+     "thing": "camera"
+    },
+    {
+     "who": "finn",
+     "does": "show",
+     "at": 1.2
+    },
+    {
+     "who": "kai",
+     "mood": "shocked",
+     "at": 1.1
+    },
+    {
+     "who": "zuri",
+     "mood": "surprised",
+     "at": 1.3
+    },
+    {
+     "who": "milo",
+     "mood": "surprised",
+     "at": 1.3
+    }
+   ],
+   "say": [
+    {
+     "who": "finn",
+     "text": "One thing each. I took one too.",
+     "mood": "mischievous",
+     "to": "kai"
+    }
+   ],
+   "camera": "mid kai finn push"
+  },
+  {
+   "id": "S27",
+   "dur": 4,
+   "set": "yard",
+   "music": "warm",
+   "on": {
+    "zuri": {
+     "at": [
+      -1.9,
+      -0.8
+     ],
+     "mood": "happy",
+     "face": "finn"
+    },
+    "kai": {
+     "at": [
+      -0.7,
+      0.5
+     ],
+     "mood": "crying",
+     "face": "finn"
+    },
+    "finn": {
+     "at": [
+      0.8,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2,
+      -0.8
+     ],
+     "mood": "happy",
+     "face": "finn"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "hug",
+     "to": "finn",
+     "at": 0.3,
+     "for": 3
+    },
+    {
+     "fx": "hearts",
+     "at": 1
+    },
+    {
+     "who": "zuri",
+     "does": "clap",
+     "at": 1
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "at": 1.2
+    }
+   ],
+   "say": [],
+   "camera": "full kai finn zuri milo push"
+  },
+  {
+   "id": "S28",
+   "dur": 4,
+   "set": "yard",
+   "music": "happy",
+   "on": {
+    "zuri": {
+     "at": [
+      -1.9,
+      -0.8
+     ],
+     "mood": "excited",
+     "face": "camera"
+    },
+    "kai": {
+     "at": [
+      -0.7,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "finn": {
+     "at": [
+      0.8,
+      0.5
+     ],
+     "mood": "happy",
+     "face": "camera"
+    },
+    "milo": {
+     "at": [
+      2,
+      -0.8
+     ],
+     "mood": "excited",
+     "face": "camera"
+    }
+   },
+   "do": [
+    {
+     "who": "kai",
+     "does": "wave",
+     "at": 0.3
+    },
+    {
+     "who": "milo",
+     "does": "cheer",
+     "at": 0.4
+    },
+    {
+     "fx": "flash",
+     "at": "after line 1"
+    },
+    {
+     "fx": "confetti",
+     "at": "after line 1 + 0.2"
+    }
+   ],
+   "say": [
+    {
+     "who": "zuri",
+     "text": "Everybody say: found!",
+     "mood": "excited"
+    }
+   ],
+   "camera": "full kai finn zuri milo push"
+  }
+ ]
+}

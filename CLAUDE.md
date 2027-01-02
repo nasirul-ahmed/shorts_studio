@@ -103,7 +103,7 @@ If a trend needs a new place, see "Worlds" and the end of `GUIDE.md`.
 - Daily automatic videos are **off**. Don't run `schedule on`, `live` or `make` unless the owner asks.
 - New Kai videos are 3D block films made with a template. See "Making a 3D film".
 - Post about one video a day on each channel.
-- Length follows the story: 30-59 seconds in total, with the ending.
+- Length follows the story: 30-59 seconds in total, with the ending. A Kai film can be up to 3 minutes when the owner asks for a longer one.
 - Before planning stories, check what is trending on YouTube now, and check that the idea isn't already copied everywhere. Use the topic, never someone's story.
 - Every week, write scripts ahead for both channels: 7 days x 3 stand-alone videos each (42 in all), saved in `channels\<channel>\scripts\<first day>\` with a `WEEK.md` list. Copy the format of `2027-01-01`. Writing them doesn't mean filming them: film one only when the owner asks.
 - Kai videos are never a continuing story. Each must make sense alone.

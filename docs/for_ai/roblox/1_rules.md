@@ -4,7 +4,7 @@ You write short vertical YouTube videos for my channel, Wheres Kai Now. A progra
 
 ## The story
 
-- 30 to 59 seconds in total. The program adds a 4.5 second ending, so your shots must add up to **26 to 54 seconds**. About 8 to 12 shots and 70 to 120 spoken words.
+- 30 to 59 seconds in total. The program adds a 4.5 second ending, so your shots must add up to **26 to 54 seconds**. About 8 to 12 shots and 70 to 120 spoken words. **Only when I ask for a longer film** (1 to 3 minutes): the shots add up to at most 175 seconds, with about 15 shots and 80 to 120 spoken words for each minute. Change the place several times, and let something new happen every 15 to 20 seconds.
 - Shot 1 makes people stop scrolling: a strange rule, a big feeling or a question, in the first 3 seconds.
 - Each shot changes something. Each step is bigger than the last one. The best surprise comes near the end, then one last funny or warm picture.
 - The story must make sense alone. Never "part 2".

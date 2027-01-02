@@ -92,7 +92,7 @@ def continuity(ep):
 def advise(ep):
     """Things the engine can film but that won't look good. Not mistakes: `studio fix` gives this list to the AI, and `look` prints it."""
     out, still, held, last = [], 0, {}, {}; shots = [s for s in ep.get("shots", []) if directed(s)]; total = sum(float(s.get("dur", 4)) for s in ep.get("shots", []))
-    if total > 54: out.append(f"the shots add up to {total:g} seconds. 54 is the most, because the ending adds 4.5")
+    if total > 175: out.append(f"the shots add up to {total:g} seconds. 175 is the most, because the ending adds 4.5 and a Short can be 3 minutes")
     if len(shots) > 4 and len({s.get("dur") for s in shots}) == 1: out.append(f"every shot is {shots[0].get('dur')} seconds. Make fast moments shorter (2.5-3) and big moments longer")
     for s in shots:
         i, on, do = f"shot {s['id']}", s.get("on") if isinstance(s.get("on"), dict) else {}, rows(s.get("do")); moves = {a.get("who") for a in do if a.get("does")}; words_ = sum(len(q["text"].split()) for q in s.get("say", []))
